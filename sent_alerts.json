@@ -1,13 +1,4 @@
 [
-  "bc28f0c1511af36491b031408f2ebdf4890e1409cdddf0d138deb691137acb00",
-  "https://www.infosecurity-magazine.com/news/ghostmap-bug-android-phones-stuck",
-  "slug_ghostmap_bug_leaves_android_phones_stuck",
-  "4c418d955a724ad14d92c75a21b122c9c5dbddd4e59800715f4ec5863e06fca8",
-  "https://cisoseries.com/cybersecurity-news-november-5-2026",
-  "slug_cybersecurity_news_blood_bank_fridge_hacks",
-  "09d9323cdfde315a382287ad153001a2c3dd9925bd6a4f212da73ed50e7bbaf8",
-  "https://www.vulncheck.com/blog/microsoft-secret-hunter",
-  "slug_same_attacker_different_door_our_canaries",
   "c24dc62865bc341a3432c2112ce3b1e1ce92f1a6ac266dd70b50c52d14ac9f2c",
   "https://www.vulncheck.com/blog/cisco-fmc-auth-bypass-cve-2026-20079",
   "slug_cve202620079_cisco_fmc_authentication_bypass_rce",
@@ -998,5 +989,14 @@
   "37634dacb6d0a53bc4305372deec89ab03e42363dac2addc01e0a29262491117",
   "https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce",
   "slug_easy_file_uploader_joomla_itx27s_right",
-  "CVE_CVE-2026-107904"
+  "CVE_CVE-2026-107904",
+  "6f44eddd4b3c382e75f5422dbe67061572287fecc8914334aa1a50d4b63a508f",
+  "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension",
+  "slug_hackers_use_hidden_chrome_extension_read",
+  "5cb40c17d43eb04155282446ee1e735fa37f951f4147c4846900fc4ded8c3277",
+  "https://www.vulncheck.com/blog/ai-has-changed-vulncheck",
+  "slug_ai_has_changed_vulncheckvulncheckx27s_initial_access",
+  "53974b1d055ce07422d706fc08e504e02e2d45c9756598688a68465c8c072e87",
+  "https://gbhackers.com/boston-scientific-data-breach",
+  "slug_boston_scientific_data_breach_hackers_steal"
 ]
