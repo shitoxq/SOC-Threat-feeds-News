@@ -1,14 +1,4 @@
 [
-  "slug_exploring_risks_impacts_ai_vulnerability_discovery",
-  "f706af1fff93f857ffc466baf208da696ae711d25d8de3d1a437b945e0b1f7d0",
-  "https://www.infosecurity-magazine.com/news/chinese-nation-activity-falls",
-  "slug_chinese_nationstate_threat_activity_falls_sharply",
-  "8794c2fe6ee9e53a6c6fdd65c8730f4825751dc01dcd0c5dcd340f7079e4678e",
-  "https://cisoseries.com/is-our-dated-hiring-process-creating-vulnerabilities",
-  "slug_our_dated_hiring_process_creating_vulnerabilities",
-  "78dba48bcdf2229a1dbdf292c4ee969f72886ad84894e368a5b1a2d786400ad6",
-  "https://www.vulncheck.com/blog/anthropic-glasswing-cves",
-  "slug_tracking_cves_attributed_anthropic_researchers_project",
   "bc28f0c1511af36491b031408f2ebdf4890e1409cdddf0d138deb691137acb00",
   "https://www.infosecurity-magazine.com/news/ghostmap-bug-android-phones-stuck",
   "slug_ghostmap_bug_leaves_android_phones_stuck",
@@ -998,5 +988,15 @@
   "7143ece2eea88c6c5774d15d173d574f9cc7ea5fdcdb60b477ab048597bec9b6",
   "https://www.vulncheck.com/blog/coturn-banner-grab-memory-leak",
   "slug_threat_hunting_using_memory_leaks_banner",
-  "CVE_CVE-2026-104074"
+  "CVE_CVE-2026-104074",
+  "db9e1de7767d7da018c824da6dd57493bd2a40ecd1a8e1ac4b99d5c436a86735",
+  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
+  "slug_college_board_confirms_data_breach_after",
+  "20285e4b5762caef17e3ff02ecae7724a051612f8fde11d342549fdb3dacc600",
+  "https://cybersecuritynews.com/kenya-ecitizen-data-breach",
+  "slug_kenya_ecitizen_data_breach_hackers_reportedly",
+  "37634dacb6d0a53bc4305372deec89ab03e42363dac2addc01e0a29262491117",
+  "https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce",
+  "slug_easy_file_uploader_joomla_itx27s_right",
+  "CVE_CVE-2026-107904"
 ]
