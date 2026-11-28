@@ -1,15 +1,4 @@
 [
-  "CVE_CVE-2023-46604",
-  "CVE_CVE-2023-38646",
-  "CVE_CVE-2025-55182",
-  "1768a9006845b285e4813cf112db43f3e49b56b6eab252983052d0253984100c",
-  "https://www.infosecurity-magazine.com/news/zyxel-gs1900-patch-missed-flaw",
-  "slug_zyxel_switch_patch_missed_behind_wave",
-  "5e37a7773575224ce4c808e0869cac832457f0d9e428d60eb3a12bc45e52b250",
-  "https://cisoseries.com/cybersecurity-news-november-6-2026",
-  "slug_cybersecurity_news_norway_aid_agency_attack",
-  "088c90ff4e7dbcd8578e3cbfb8bf229c66dde5bf9a0bf8ccf9770b30e2975ded",
-  "https://www.vulncheck.com/blog/vulnerability-and-exploitation-risks-of-ai",
   "slug_exploring_risks_impacts_ai_vulnerability_discovery",
   "f706af1fff93f857ffc466baf208da696ae711d25d8de3d1a437b945e0b1f7d0",
   "https://www.infosecurity-magazine.com/news/chinese-nation-activity-falls",
@@ -998,5 +987,16 @@
   "slug_new_sys010_malware_uses_fake_facebook",
   "56a74088527af9689187a09795e7ecad007bee4958b0859056d2b26c32d53d03",
   "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting",
-  "slug_drupal_installer_patch_left_gap_attackers"
+  "slug_drupal_installer_patch_left_gap_attackers",
+  "6be3124bcdc031e194c046feb92e8ffd6f3a4db3127af4c2b8d07b4c777b33f8",
+  "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat",
+  "slug_qdir_desktopok_windows_utilities_compromised_push",
+  "f5bc410ea0a9423e5ab0f539b83395ce33c77030876abe9b281bc77fd9753b47",
+  "https://cybersecuritynews.com/critical-erlang-otp-flaw",
+  "slug_critical_erlangotp_could_let_hackers_impersonate",
+  "CVE_CVE-2026-124286",
+  "7143ece2eea88c6c5774d15d173d574f9cc7ea5fdcdb60b477ab048597bec9b6",
+  "https://www.vulncheck.com/blog/coturn-banner-grab-memory-leak",
+  "slug_threat_hunting_using_memory_leaks_banner",
+  "CVE_CVE-2026-104074"
 ]
