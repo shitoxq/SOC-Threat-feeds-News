@@ -1,13 +1,4 @@
 [
-  "slug_hackers_begin_exploiting_openssh_sshole_authentication",
-  "a821996a2d0f5a0e43407402faf1f4833713d8e25a6afcc6558ce0986d90eec8",
-  "https://www.vulncheck.com/blog/network-edge-device-report-2026",
-  "slug_2026_state_exploitation_exploiting_network_edgewhats",
-  "bf237ef595e3779a1301062d3a13a8152ef26d1a5f0349a6f30f5e19787605a5",
-  "https://gbhackers.com/armorsteal-malware-attack",
-  "slug_armorsteal_malware_steals_passwords_crypto_wallet",
-  "58a49828244205471a6ee53805903c4e9f1b636dfc941e8c8813d1305859810b",
-  "https://thehackernews.com/2026/11/us-agencies-warn-refrigeration.html",
   "slug_us_agencies_warn_refrigeration_controller_attacks",
   "a95801d27b69ac971b0dee0bedfba77a0f98e10ab95979581f1aa6d2cfb268c4",
   "https://cybersecuritynews.com/react-server-components-vulnerability-patch",
@@ -998,5 +989,14 @@
   "slug_telegram_warns_iphone_users_widespread_cyberattacks",
   "7ec221399d11acafb0f7514b7da682dff47e8d7f90ed122f38ab05cc8318a363",
   "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak",
-  "slug_fifa_hacked_cybercriminals_claim_access_sensitive"
+  "slug_fifa_hacked_cybercriminals_claim_access_sensitive",
+  "09d9323cdfde315a382287ad153001a2c3dd9925bd6a4f212da73ed50e7bbaf8",
+  "https://www.vulncheck.com/blog/microsoft-secret-hunter",
+  "slug_same_attacker_different_door_our_canaries",
+  "7dabe43f33be574016f55bb599129aa2e33347a328efdcdd79c3560386f67eb7",
+  "https://gbhackers.com/fake-facebook-ads",
+  "slug_hackers_use_fake_facebook_ads_spread",
+  "bcb2efb976b5b5b212e9eb3044b1100556037afdad1c9c43fbcc42baea5d72a2",
+  "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers",
+  "slug_chinese_north_korean_state_hackers_add"
 ]
