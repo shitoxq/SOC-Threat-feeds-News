@@ -1,13 +1,4 @@
 [
-  "c24dc62865bc341a3432c2112ce3b1e1ce92f1a6ac266dd70b50c52d14ac9f2c",
-  "https://www.vulncheck.com/blog/cisco-fmc-auth-bypass-cve-2026-20079",
-  "slug_cve202620079_cisco_fmc_authentication_bypass_rce",
-  "CVE_CVE-2026-20079",
-  "2ef198a55c57b3ca30480bff8c1a8610fdf34d2bf3cdf5b80abaabd34179fe60",
-  "https://securityboulevard.com/2026/11/agent-vs-agent-can-cyber-defense-keep-up-at-machine-speed",
-  "slug_agent_vs_agent_can_cyber_defense",
-  "ee9d2ca62ad99883e856eb0c6166e5fbabdea2e3d6c29f5484e363d87363bd6a",
-  "https://cybersecuritynews.com/openssh-sshole-flaw-exploited",
   "slug_hackers_begin_exploiting_openssh_sshole_authentication",
   "a821996a2d0f5a0e43407402faf1f4833713d8e25a6afcc6558ce0986d90eec8",
   "https://www.vulncheck.com/blog/network-edge-device-report-2026",
@@ -998,5 +989,14 @@
   "slug_ai_has_changed_vulncheckvulncheckx27s_initial_access",
   "53974b1d055ce07422d706fc08e504e02e2d45c9756598688a68465c8c072e87",
   "https://gbhackers.com/boston-scientific-data-breach",
-  "slug_boston_scientific_data_breach_hackers_steal"
+  "slug_boston_scientific_data_breach_hackers_steal",
+  "8a4d4e90c57635d4eb02e5871358f631d07e29ae20539287b8a8341c2a186001",
+  "https://www.vulncheck.com/blog/credential-harvesting",
+  "slug_attackers_exploit_cves_harvest_credentialscredentialharvesting_attempts",
+  "3ddefc84bfe6b02d65aa73f52e73b966c11beda40a0962b719c60139aafeaafd",
+  "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks",
+  "slug_telegram_warns_iphone_users_widespread_cyberattacks",
+  "7ec221399d11acafb0f7514b7da682dff47e8d7f90ed122f38ab05cc8318a363",
+  "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak",
+  "slug_fifa_hacked_cybercriminals_claim_access_sensitive"
 ]
