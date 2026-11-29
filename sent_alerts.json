@@ -1,13 +1,4 @@
 [
-  "slug_us_agencies_warn_refrigeration_controller_attacks",
-  "a95801d27b69ac971b0dee0bedfba77a0f98e10ab95979581f1aa6d2cfb268c4",
-  "https://cybersecuritynews.com/react-server-components-vulnerability-patch",
-  "slug_critical_react_server_components_lets_hackers",
-  "bcbc0a3ccc03e12eac56e4c729c042fde86e6fc6a0916c8eebd02ad34de5b98a",
-  "https://www.vulncheck.com/blog/n8n-needs-more-kev",
-  "slug_n8n_should_have_more_than_one",
-  "CVE_CVE-2025-68613",
-  "CVE_CVE-2026-21858",
   "99ca2ce9ce5fc1e7f33e8d0bc434b25185d752aff65d793e56dedc574f01efb4",
   "https://thehackernews.com/2026/11/bitter-hackers-deploy-new-paprat.html",
   "slug_bitter_hackers_deploy_new_paprat_backdoor",
@@ -998,5 +989,14 @@
   "slug_hackers_use_fake_facebook_ads_spread",
   "bcb2efb976b5b5b212e9eb3044b1100556037afdad1c9c43fbcc42baea5d72a2",
   "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers",
-  "slug_chinese_north_korean_state_hackers_add"
+  "slug_chinese_north_korean_state_hackers_add",
+  "2f79971f3e529c2227c0e0bf8c317a3ca6eda678e1aff4450204d862ea4b6550",
+  "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
+  "slug_hackers_got_into_air_force_cloud",
+  "ad61c53a6fad252cf9632a04ce7a98db10c935ce74ac6dc858199728fb0ea805",
+  "https://www.vulncheck.com/blog/control-web-panel-pre-auth-module-dispatch-rce",
+  "slug_cwp2shell_login_page_that_never_says",
+  "b0bb8d683e00ecff3aa967e66dc27a8a14d1f37c5ad113d2eb48a59d8016468d",
+  "https://gbhackers.com/secret-gmail-access",
+  "slug_hackers_hide_malware_google_sheets_secretly"
 ]
