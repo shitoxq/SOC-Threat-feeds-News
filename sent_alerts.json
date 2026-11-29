@@ -1,15 +1,4 @@
 [
-  "ee5e2ceda03abe1e3e50107e66b55dd1b6946aaa557a689bc746ce443472aac7",
-  "https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html",
-  "slug_hackers_exploit_qubolex27s_trusted_aws_access",
-  "896bc9c4d2ed439e669e82f7956d17e0ba4223debad70011b4469ccbffe29aa8",
-  "https://www.bleepingcomputer.com/news/security/russian-cloud-firm-beget-rebuilds-from-scratch-after-data-wiper-attack",
-  "slug_russian_cloud_firm_beget_rebuilds_from",
-  "5258c52aba9d036076b774bcea3e78fecd77e5236bb9d211ff0f6eb2525012c8",
-  "https://cybersecuritynews.com/abe-office-malware",
-  "slug_new_abe_office_malware_bypasses_chrome",
-  "2ba6cb1be9af9cf5c4949d27312809f69218f914960dcb1a9478518527a1d653",
-  "https://thehackernews.com/2026/11/hackers-compromise-etherspheres-bee-js.html",
   "slug_hackers_compromise_etherspherex27s_beejs_swarm_desktop",
   "5fa4642d1d14b30c1783273f985c20019687ecd80927d85ccbec622bf2c7b92e",
   "https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed",
@@ -998,5 +987,16 @@
   "slug_new_balance_japan_data_breach_exposes",
   "088c90ff4e7dbcd8578e3cbfb8bf229c66dde5bf9a0bf8ccf9770b30e2975ded",
   "https://www.vulncheck.com/blog/vulnerability-and-exploitation-risks-of-ai",
-  "slug_exploring_risks_impacts_ai_vulnerability_discovery"
+  "slug_exploring_risks_impacts_ai_vulnerability_discovery",
+  "bf90a82d9b9573abad89d9aab5ed364c267595bdb588503abca9a098d1647997",
+  "https://www.vulncheck.com/blog/php2shell-vulnerabilities",
+  "slug_php2shell_vulnerabilities_cve2026109618_cve2026109619two_critical_vulnerabilities",
+  "CVE_CVE-2026-109618",
+  "CVE_CVE-2026-109619",
+  "700b56017b5bdd671955f79689ba7015d7f57a4526cd2bed78794a923b1759e4",
+  "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised",
+  "slug_week_review_exploited_microsoft_entra_connect",
+  "25722a03df89a0848c034e06ffa87304c86980dd79c4a1edc4674903ba75c3da",
+  "https://ipurple.team/2026/08/11/mandatory-user-profile",
+  "slug_mandatory_user_profile"
 ]
