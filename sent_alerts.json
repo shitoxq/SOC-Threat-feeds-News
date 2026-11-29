@@ -1,13 +1,4 @@
 [
-  "99ca2ce9ce5fc1e7f33e8d0bc434b25185d752aff65d793e56dedc574f01efb4",
-  "https://thehackernews.com/2026/11/bitter-hackers-deploy-new-paprat.html",
-  "slug_bitter_hackers_deploy_new_paprat_backdoor",
-  "6fcafe6c8ffb348738271e16ca347f552200b3a77005b3d8c82770d92bba3404",
-  "https://www.bleepingcomputer.com/news/security/us-bans-mexc-crypto-exchange-over-sanctions-evasion-cybercrime-links",
-  "slug_us_bans_mexc_crypto_exchange_over",
-  "30475340df776b9ff6791a99ab30cf8acedcec5c89be97d9747210d6e06e0e1c",
-  "https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million",
-  "slug_revolve_puts_data_breach_victim_count",
   "ee5e2ceda03abe1e3e50107e66b55dd1b6946aaa557a689bc746ce443472aac7",
   "https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html",
   "slug_hackers_exploit_qubolex27s_trusted_aws_access",
@@ -998,5 +989,14 @@
   "slug_cwp2shell_login_page_that_never_says",
   "b0bb8d683e00ecff3aa967e66dc27a8a14d1f37c5ad113d2eb48a59d8016468d",
   "https://gbhackers.com/secret-gmail-access",
-  "slug_hackers_hide_malware_google_sheets_secretly"
+  "slug_hackers_hide_malware_google_sheets_secretly",
+  "11e970eaa6595aa1514e0236f4da3186e3a38866d38b0f0bc93310e4d70a4fee",
+  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records",
+  "slug_new_balance_japan_suffers_breach_exposing",
+  "7e6a488670055b698300749d8a6a0f3d3027f54535646cf0d2de7efd1cadc57d",
+  "https://cybersecuritynews.com/new-balance-japan-data-breach",
+  "slug_new_balance_japan_data_breach_exposes",
+  "088c90ff4e7dbcd8578e3cbfb8bf229c66dde5bf9a0bf8ccf9770b30e2975ded",
+  "https://www.vulncheck.com/blog/vulnerability-and-exploitation-risks-of-ai",
+  "slug_exploring_risks_impacts_ai_vulnerability_discovery"
 ]
