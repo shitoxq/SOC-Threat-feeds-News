@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-125350",
-  "303462b7c9a401596c897dced383cf730fa67e9a818d5db7bff1d75a0b598145",
-  "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses",
-  "slug_sega_newsletter_data_breach_exposes_22",
-  "80ab3626e5aefe2b96fa765b3a7a4949f5d6048d74216a4a589297842604db75",
-  "https://cybersecuritynews.com/revstealer-uses-100-domains",
-  "slug_revstealer_uses_100_domains_hijacked_youtube",
-  "f0d40b6eb5cac62ee86cf717f406d05317d47708def4f82c98769f895c4ecee0",
-  "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html",
   "slug_nable_takes_ncentral_cloud_offline_after",
   "b024199ea3b9c78497997d4933f515b81e19b7ebd08c4b65f169d08b4866ac6d",
   "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published",
@@ -998,5 +989,14 @@
   "slug_flight_centre_travel_group_warns_customer",
   "30c32e408bf70bc21f42c4302706cea081d8b6d13841cf8f75ab79766499b591",
   "https://ipurple.team/2026/08/04/provisioning-packages",
-  "slug_provisioning_packages"
+  "slug_provisioning_packages",
+  "f050259bd330d896d46e3a4d7014a05d7ad48136d4fc60cf45691709a64ce81d",
+  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "slug_android_malware_targets_182_banks_uses",
+  "615a16f1c20bfe6b021d0d06771afc7717deb9751902c2b638e7993ef60b9291",
+  "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
+  "slug_easydns_data_breach_exposes_customer_personal",
+  "6ddd15b27a265270eb1dd6c985a8f48c51d0d20a7d00d4a82ff6a42c0b57c79d",
+  "https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support",
+  "slug_grapheneos_holds_off_pixel_11_support"
 ]
