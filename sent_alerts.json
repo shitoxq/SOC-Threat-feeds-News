@@ -1,13 +1,4 @@
 [
-  "slug_binance_warns_ios_sandbox_escape_that",
-  "3d246f2dc682166bf7124d2d772dbcf9b66fc3ba21c821dd0ca2c02d567513ca",
-  "https://www.bleepingcomputer.com/news/security/ransomware-recovery-is-now-a-client-retention-metric",
-  "slug_ransomware_recovery_now_client_retention_metric",
-  "94c412da59b5b679c5855cccda727d49991ccff076155ad2717d97fa62389416",
-  "https://cybersecuritynews.com/north-korean-hackers-3",
-  "slug_north_korean_hackers_target_drone_technology",
-  "db01d072adb842da9f5aad746996ccc62cdcf6a34da7fd4ece962950c6b90920",
-  "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html",
   "slug_attackers_exploit_ahsaycbs_deploy_sandboxevading_python",
   "CVE_CVE-2026-105133",
   "CVE_CVE-2026-105134",
@@ -998,5 +989,14 @@
   "slug_boston_scientific_data_breach_exposes_177000",
   "0de6e8ffad49ea45dcf9d70a9fef575e283d806bcaeeb7579bf95368d9bb66a8",
   "https://www.vulncheck.com/blog/zbt-endlessdoors",
-  "slug_endlessdoors_phoning_home_pick_uptwenty_router"
+  "slug_endlessdoors_phoning_home_pick_uptwenty_router",
+  "98a346af275e20e12f7cdfeb091548ea75cb5a5e2e3408701c8358511335410b",
+  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "slug_new_weight2shell_attack_hides_ai_backdoors",
+  "eb8ff9fb39094fde70b1dc6a46591a206bdc29bf79390a1386c3a1303054fa04",
+  "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes",
+  "slug_new_google_authenticator_update_locks_ios",
+  "ded00584fcba450f66b8bb22a41ae5efd45fad3de8b628141d50381f77b838fb",
+  "https://cybersecuritynews.com/google-confirms-account-suspension-error",
+  "slug_google_confirms_account_suspension_error_expands"
 ]
