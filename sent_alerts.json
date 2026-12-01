@@ -1,13 +1,4 @@
 [
-  "slug_attackers_exploit_ahsaycbs_deploy_sandboxevading_python",
-  "CVE_CVE-2026-105133",
-  "CVE_CVE-2026-105134",
-  "4d844152923c736724adc8df7b477aa382a5367f4dbe81f739d07b6bb567acd7",
-  "https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers",
-  "slug_critical_xen_orchestra_auth_bypass_exploited",
-  "9f6f483f0ccf40c08a8cdd462dc2653b7230524e13d3b84cb3769685c34172ec",
-  "https://cybersecuritynews.com/sap-proxygate-and-icm2shell-flaws",
-  "slug_hackers_can_exploit_sap_proxygate_icm2shell",
   "98e4d72a559c644ff867299dbd91b2f8aba5f396a272b1b71dc7a495c11a3f70",
   "https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html",
   "slug_git_patches_that_lets_malicious_repositories",
@@ -998,5 +989,14 @@
   "slug_new_google_authenticator_update_locks_ios",
   "ded00584fcba450f66b8bb22a41ae5efd45fad3de8b628141d50381f77b838fb",
   "https://cybersecuritynews.com/google-confirms-account-suspension-error",
-  "slug_google_confirms_account_suspension_error_expands"
+  "slug_google_confirms_account_suspension_error_expands",
+  "b6dcf4536bc0a74ffe800609cb2b316bc0c5277abce86600d555a88cdc8fa027",
+  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+  "slug_greedyrat_botnet_turns_hijacked_android_tv",
+  "e5d498ee3950c6d4f30730ee7e42923694787e1613a908e883c0ea88408e17f5",
+  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
+  "slug_turnitin_confirms_student_data_exposed_education",
+  "f426a482b0e64e374cbee0a3eca70b9e219db1e8d4599bae83fa78d6a4944711",
+  "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw",
+  "slug_hackers_could_exploit_critical_rabbitmq_gain"
 ]
