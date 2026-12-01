@@ -1,13 +1,4 @@
 [
-  "12e10543ab563fddc87647c91d53777ed5f01237be25af71d41b8a4b76c08084",
-  "https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html",
-  "slug_sglang_rce_exploit_breaches_near_ai",
-  "57a6c8e304dfd2761397da7a17c5e6612b3af609c4411632d201bda14b2d8c39",
-  "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges",
-  "slug_railway_breach_leads_740000_fraudulent_ai",
-  "0e0561c6b4300f8060980fd5a6cee12e3a306a8206be571a51c062b72e414887",
-  "https://cybersecuritynews.com/toyota-data-breach-claim",
-  "slug_byod_ransomware_group_allegedly_claims_toyota",
   "85ce9be08e6465936d9503168f9e196f3243428a5582eb0899de23c30aeb08c9",
   "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
   "slug_cisco_broadworks_openwave_actively_exploited_despite",
@@ -998,5 +989,14 @@
   "slug_google_lets_users_opt_out_ai",
   "6d6531a65ffe98cce637376320701447ba7c198098b65682a0d11a8cac39d9c5",
   "https://www.securityweek.com/easydns-data-breach-impacts-customer-information",
-  "slug_easydns_data_breach_impacts_customer_information"
+  "slug_easydns_data_breach_impacts_customer_information",
+  "c703e7c4e607a05082b39ace1bca99363184a702dddd25d56beaf93775c0f9b1",
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "slug_whatsapp_force_iphone_users_update_ios",
+  "2edff55d7444571a3c438fe934f06280bc631a4c289cda768b92ebd8df9faa63",
+  "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected",
+  "slug_japanx27s_largest_power_company_jera_hacked",
+  "737f096f6c52ef89434f2036a157607bd56e9bacce793b91037f1febd85b7d69",
+  "https://cybersecuritynews.com/entra-id-mfa-verification",
+  "slug_microsoft_add_extra_validation_step_entra"
 ]
