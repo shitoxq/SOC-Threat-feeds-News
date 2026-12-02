@@ -1,14 +1,4 @@
 [
-  "85ce9be08e6465936d9503168f9e196f3243428a5582eb0899de23c30aeb08c9",
-  "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
-  "slug_cisco_broadworks_openwave_actively_exploited_despite",
-  "CVE_CVE-2026-20320",
-  "3e4e8ffada55b704f149c3709c7dc5a853c4bde2c620a0935b10ca73613fa25c",
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments",
-  "slug_hackers_exploit_trusted_aws_access_breach",
-  "5d08c4e467d2c297eb0b95354d99875f1378d772bd76d7746c0c4b5a3beaaecc",
-  "https://cybersecuritynews.com/best-compliance-automation",
-  "slug_top_10_best_compliance_automation_software",
   "452012a5ab466238f0d93e380465ce8ba39abe29e0f1d91091c0682f096d8efd",
   "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html",
   "slug_hackers_exploit_critical_xen_orchestra_auth",
@@ -998,5 +988,15 @@
   "slug_japanx27s_largest_power_company_jera_hacked",
   "737f096f6c52ef89434f2036a157607bd56e9bacce793b91037f1febd85b7d69",
   "https://cybersecuritynews.com/entra-id-mfa-verification",
-  "slug_microsoft_add_extra_validation_step_entra"
+  "slug_microsoft_add_extra_validation_step_entra",
+  "3821056ce961c81f0188e71b7c96f27676687e262034725169632eeebb04fd3e",
+  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+  "slug_microsoft_details_aiassisted_isp_attack_that",
+  "ac11b4272146420205ec246bbbb9d2a1b49d1ae61c95927f99100224f479788a",
+  "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
+  "slug_fake_2fa_ai_apps_microsoft_store",
+  "acbc0f69b57a972542cd179f4f74828c4540eec82b212f8cc1e1ddf1db3803a4",
+  "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw",
+  "slug_cisa_flags_rejetto_hfs_used_hackers",
+  "CVE_CVE-2026-61500"
 ]
