@@ -1,14 +1,4 @@
 [
-  "452012a5ab466238f0d93e380465ce8ba39abe29e0f1d91091c0682f096d8efd",
-  "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html",
-  "slug_hackers_exploit_critical_xen_orchestra_auth",
-  "d630fc1c0bc98812360f9dc94cd736ee537d1a7ea0a8f5fdf7383890728bdeb8",
-  "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132061-and-kb5131087-cumulative-updates-released",
-  "slug_windows_11_kb5132061_amp_kb5131087_cumulative",
-  "f6a27a94993c2f9e13b72728d39c14d0bf7610553f8144ddcd0a5fa2107fb842",
-  "https://cybersecuritynews.com/best-audit-management-software",
-  "slug_top_10_best_audit_management_software",
-  "d8637e378806af0b6063819219a872d1d727c9e72c0ee5aa0ce63049cd389965",
   "https://thehackernews.com/2026/11/hackers-target-qlik-sense-servers-with.html",
   "slug_hackers_target_qlik_sense_servers_reverse",
   "5e323827c0692e3d7550560af2977bfc0d9f80dbaa83cfad55526ebce7b80dc7",
@@ -998,5 +988,15 @@
   "acbc0f69b57a972542cd179f4f74828c4540eec82b212f8cc1e1ddf1db3803a4",
   "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw",
   "slug_cisa_flags_rejetto_hfs_used_hackers",
-  "CVE_CVE-2026-61500"
+  "CVE_CVE-2026-61500",
+  "b2659a44053d01c898ba9ce5744c848bc2db95047c1d8d1ee28e9aacd479df7a",
+  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+  "slug_new_tzrat_android_malware_silently_hijacks",
+  "a201ff6868516883ff286b77ac37c371855bae2292fb5c158ace1a1a0fff5082",
+  "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions",
+  "slug_whatsapp_blocks_logins_iphones_running_older",
+  "74b6d9502ace73363ab86cf5bb97a91aaccfd226a539408550314183d9a8ff78",
+  "https://cybersecuritynews.com/gemini-cli-security-flaw",
+  "slug_critical_gemini_cli_vulnerability_lets_hackers",
+  "CVE_CVE-2026-85259"
 ]
