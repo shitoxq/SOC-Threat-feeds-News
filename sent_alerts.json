@@ -1,13 +1,4 @@
 [
-  "b4b549aacbc41c785d5486f1807cf831d896bb3793bb397da240e5ee7bd1c0d6",
-  "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html",
-  "slug_microsoft_patches_1259_including_exploited_outlook",
-  "e9b1651e2709b7ea14f395fd455f4fa11f87f6bf842add147b7e66e43b4f2ad8",
-  "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts",
-  "slug_notion_says_fireworks_breach_exposed_customer",
-  "6c193b8df2c8157cbd05dcfe4d2f809e79c4fc79825ad969a11b4c297d47bf3e",
-  "https://cybersecuritynews.com/hackers-could-abuse-microsoft-entra-ai-agents",
-  "slug_hackers_could_abuse_microsoft_entra_ai",
   "54d780c30fec13d20874fd3a9a056bab4f423a997a15954b521df8a82a351a12",
   "https://www.bleepingcomputer.com/news/security/baker-tilly-notifies-clients-of-data-breach-at-third-party-provider",
   "slug_baker_tilly_notifies_clients_data_breach",
@@ -998,5 +989,14 @@
   "slug_uk_announces_ransomware_payment_ban_public",
   "92638475d7d41766c2a1f2afc4eda3a7736871fe9b90ed9a1240a074caa88f49",
   "https://cybersecuritynews.com/russian-apt29-linked-hackers",
-  "slug_russian_apt29linked_hackers_turn_hotel_wifi"
+  "slug_russian_apt29linked_hackers_turn_hotel_wifi",
+  "9065187bebf123cfbc2bddebaebb232e9e5cb9b66401039d7c2cc49e3687bb73",
+  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "slug_lunex_stealer_targets_european_hospitality_firms",
+  "bd8b221d65ad4468cab58b3349ae0412d0fc14f66f8341a37b950e7e137d7774",
+  "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence",
+  "slug_reclaiming_soc_capacity_how_get_more",
+  "2ae17f797359b78309773d95d3db8ec8acdb79f52b9e0e1e16828d127bebe99c",
+  "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders",
+  "slug_github_history_exposes_two_years_chinese"
 ]
