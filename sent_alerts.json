@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
-  "slug_critical_zoom_workplace_could_allow_unauthenticated",
-  "CVE_CVE-2026-108186",
-  "7123cd190c188339d05d02625c9c7ffdd801a73b9e06a54369e5a1dc3e7af93d",
-  "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million",
-  "slug_maersk_confirms_data_breach_whitearmor_ransomware",
-  "fde43478c2022c5da00dd85e7670c3050e6f0d15276f3c9b968224c8091e104b",
-  "https://www.securityweek.com/critical-xen-orchestra-flaws-exploited-in-attacks",
-  "slug_critical_xen_orchestra_exploited_attacks",
   "b4b549aacbc41c785d5486f1807cf831d896bb3793bb397da240e5ee7bd1c0d6",
   "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html",
   "slug_microsoft_patches_1259_including_exploited_outlook",
@@ -998,5 +989,14 @@
   "slug_new_tzrat_android_malware_silently_livestreams",
   "660b8aa5205755cf2ab22833604353b9e706c6cd1fb94bc80c54971fa798eafa",
   "https://cybersecuritynews.com/android-17-security-updates",
-  "slug_google_strengthens_android_17_protect_phones"
+  "slug_google_strengthens_android_17_protect_phones",
+  "51d23bbd57d3e9bb1fbef32216a31a5887d55a050d62efac45360562fb366517",
+  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+  "slug_patches_take_weeks_herex27s_what_do",
+  "8f2edfabdc100619d41804815875b674d68ac96068783a8f8e0a53471337f4b9",
+  "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs",
+  "slug_uk_announces_ransomware_payment_ban_public",
+  "92638475d7d41766c2a1f2afc4eda3a7736871fe9b90ed9a1240a074caa88f49",
+  "https://cybersecuritynews.com/russian-apt29-linked-hackers",
+  "slug_russian_apt29linked_hackers_turn_hotel_wifi"
 ]
