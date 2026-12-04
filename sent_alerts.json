@@ -1,14 +1,4 @@
 [
-  "54d780c30fec13d20874fd3a9a056bab4f423a997a15954b521df8a82a351a12",
-  "https://www.bleepingcomputer.com/news/security/baker-tilly-notifies-clients-of-data-breach-at-third-party-provider",
-  "slug_baker_tilly_notifies_clients_data_breach",
-  "abafeacc4cc3959772d9bb8ee919817a7979b2a677f946779699e17875b80368",
-  "https://cybersecuritynews.com/hackers-could-exploit-mcp-server",
-  "slug_hackers_could_exploit_mcp_server_supply",
-  "5ac8fa0ed61346f7abcd5bb2e89241f451398b98d4083331d3c191ddfb90f566",
-  "https://www.securityweek.com/asus-zoom-release-security-patches",
-  "slug_asus_zoom_release_security_patches",
-  "b1fc427f51ef7a02649c1c794d08b9b215281aa61217249cda566c99413a49f7",
   "https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
   "slug_attacker_used_4837_hijacked_github_accounts",
   "99798711eb74097d76dafaccac802ab00892df71fe767109ac98e180b1f5a965",
@@ -998,5 +988,15 @@
   "slug_reclaiming_soc_capacity_how_get_more",
   "2ae17f797359b78309773d95d3db8ec8acdb79f52b9e0e1e16828d127bebe99c",
   "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders",
-  "slug_github_history_exposes_two_years_chinese"
+  "slug_github_history_exposes_two_years_chinese",
+  "dcfb10888b4cb3bf10dc726d5d94de87266c05f079eaa11270f805aa830693b5",
+  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "slug_critical_21yearold_linux_kernel_lets_attackers",
+  "CVE_CVE-2026-139281",
+  "31511d391d9f2540c81a41b762021ecd6c2e0e255bc8daefab03093275ff717c",
+  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+  "slug_doordash_discloses_data_breach_caused_aipowered",
+  "3413d9847cca5470e0c0f4053f9dcc21ed289c4499582cc37d8703c479784015",
+  "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested",
+  "slug_gta_vi_pc_port_developer_reportedly"
 ]
