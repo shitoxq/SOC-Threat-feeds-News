@@ -1,14 +1,4 @@
 [
-  "897c1c6b0f49846c4620bcc969ece882c8f640ada7112d9e5b8d6579c4a272f5",
-  "https://thehackernews.com/2026/11/threatsday-59-linux-kernel-bugs-falcon.html",
-  "slug_threatsday_59_linux_kernel_bugs_falcon",
-  "65f3f63f46e66dd3b467213e5a1386a7c10b02ed4193611777f592d92111bd05",
-  "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges",
-  "slug_new_windows_signdrop_zeroday_gives_hackers",
-  "9d8d559ff64d3a5c9ace81ef67ccc7049bb10adccac70e004ef065487bbd4ce2",
-  "https://cybersecuritynews.com/malware-infrastructure-disrupted",
-  "slug_europol_takes_down_235_servers_257",
-  "c892fb218fc51be125533f1ee39519b44a02eea9b10caa148aa87e447cac5eb3",
   "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
   "slug_new_signdrop_zeroday_exploit_turns_windows",
   "b4029f5fdfeb9c892c7acd9c0f5fab479f89303317dc173950cf89637348f0b8",
@@ -998,5 +988,15 @@
   "slug_hackers_use_820_youtube_videos_spread",
   "6300a6cf7d7c2c73a064d30e4c7b3c92e0555c5753cfd36b52e934de350a2d7f",
   "https://cybersecuritynews.com/4everable2shell-flaw",
-  "slug_hackers_exploit_nable_ncentral_4everable2shell_gain"
+  "slug_hackers_exploit_nable_ncentral_4everable2shell_gain",
+  "b28747164e9327a58aaa6e8da94e3d161e31468b6f32ce3983b380aa66f3b0c4",
+  "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+  "slug_github_commit_history_exposes_80409_espionage",
+  "4d6752de58a46c4544adc8049d108613bda513af796ea0c97b0f7cbee0f00929",
+  "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents",
+  "slug_critical_jetbrains_teamcity_exploited_hijack_build",
+  "CVE_CVE-2026-136858",
+  "52c2bb33996ebaf08439d17d59fda03d7588e5b2851262e2bc3b029d2e1cfe1a",
+  "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models",
+  "slug_deepseek_may_restrict_opensource_ai_models"
 ]
