@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
-  "slug_attacker_used_4837_hijacked_github_accounts",
-  "99798711eb74097d76dafaccac802ab00892df71fe767109ac98e180b1f5a965",
-  "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations",
-  "slug_active_screenconnect_attacks_breach_msps_impact",
-  "b80c44e0e732e0b235a8f60b4975e3077348ee2097709967777d78af51df71fc",
-  "https://cybersecuritynews.com/best-gdpr-compliance-software",
-  "slug_top_10_best_gdpr_compliance_software",
-  "c776eb51cbacc6fa91c682a94ebf94f3c698ffe17fc58f5b60378d25ee9bdd80",
   "https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html",
   "slug_critical_preauth_mongodb_cve2026118383_can_crash",
   "CVE_CVE-2026-118383",
@@ -998,5 +989,14 @@
   "slug_doordash_discloses_data_breach_caused_aipowered",
   "3413d9847cca5470e0c0f4053f9dcc21ed289c4499582cc37d8703c479784015",
   "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested",
-  "slug_gta_vi_pc_port_developer_reportedly"
+  "slug_gta_vi_pc_port_developer_reportedly",
+  "1d81972618967979a5ac2338f3acd771f76c61387f325987e374e88d28053dc4",
+  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "slug_new_unpatched_zimbra_lets_hackers_keep",
+  "22d9284f36ddf391b97b1ef08d0b3d8ec5d69ad395f68afad7dde47b2d45789d",
+  "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+  "slug_woolworths_discloses_data_breach_affecting_14",
+  "2e7de590978fab97178a47def1a7fe573dde286d40a8b4010e2e32db3b691036",
+  "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws",
+  "slug_critical_veeam_backup_replication_let_hackers"
 ]
