@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html",
-  "slug_critical_preauth_mongodb_cve2026118383_can_crash",
-  "CVE_CVE-2026-118383",
-  "fcc57de80bcbc5283817d9cd044bb4908ce4e8fe256d00d1f397c2fb5edfae9d",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-kb5132061-installation-issues-0x80070306-0x800f0989-0x800f0993-errors",
-  "slug_microsoft_confirms_windows_security_updates_installation",
-  "f67cf9faad0cd05814ba3e8b9f9a5ca10d933944b4eab21f09fc4b30b2316e30",
-  "https://cybersecuritynews.com/hackers-target-ai-coding-tools",
-  "slug_hackers_target_ai_coding_tools_steal",
   "897c1c6b0f49846c4620bcc969ece882c8f640ada7112d9e5b8d6579c4a272f5",
   "https://thehackernews.com/2026/11/threatsday-59-linux-kernel-bugs-falcon.html",
   "slug_threatsday_59_linux_kernel_bugs_falcon",
@@ -998,5 +989,14 @@
   "slug_woolworths_discloses_data_breach_affecting_14",
   "2e7de590978fab97178a47def1a7fe573dde286d40a8b4010e2e32db3b691036",
   "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws",
-  "slug_critical_veeam_backup_replication_let_hackers"
+  "slug_critical_veeam_backup_replication_let_hackers",
+  "aed08a179ce440aa9683a516983a2f48e505716bede0ff91fb799b1fe284ea61",
+  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+  "slug_hackers_target_russia_belarus_eagerbee_backdoor",
+  "033c4846d81a1b377099840acae3aed40eb9e7c4798ffbee8ed4c897881b6cd8",
+  "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware",
+  "slug_hackers_use_820_youtube_videos_spread",
+  "6300a6cf7d7c2c73a064d30e4c7b3c92e0555c5753cfd36b52e934de350a2d7f",
+  "https://cybersecuritynews.com/4everable2shell-flaw",
+  "slug_hackers_exploit_nable_ncentral_4everable2shell_gain"
 ]
