@@ -1,13 +1,4 @@
 [
-  "6abd62e4f49f309c04d1126f14148f2ac2af862777a1701719345d04f1d960e5",
-  "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials",
-  "slug_hackers_compromise_4800_github_accounts_steal",
-  "44ef18b7215e81137d965dbfbab97f028b4adcd5fe87e0b19ea0cb143c2448f7",
-  "https://cybersecuritynews.com/microsoft-365-massive-outage-fixes-fail-as-restored-servers-keep-going-unresponsive",
-  "slug_microsoft_365_massive_outage_fixes_fail",
-  "96d21dc534c051cb0f29d1744dd1c2f5728e232665b89f4e5c3e9609688e4436",
-  "https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html",
-  "slug_citrix_patches_12_netscaler_secure_access",
   "CVE_CVE-2026-120868",
   "80787513604626539d2dbe88b4ed512968ac06c6bedadbe460fc6ffa63eac372",
   "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide",
@@ -998,5 +989,14 @@
   "79bb9b9d622f0859fdc4467cc22280c48fe1e8ab27fa1ef0d748879a3d0f9dc1",
   "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability",
   "slug_cisa_warns_microsoft_azure_api_authorization",
-  "CVE_CVE-2026-139934"
+  "CVE_CVE-2026-139934",
+  "400e7dc88988082ef9ea701bb68c8b50ee92d8f07e882779f7866ad37d6a1ec6",
+  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+  "slug_google_chrome_distrust_p256_ca_keys",
+  "ec6c699e25ddba5f7d120329b4d609a894742eecdc138a5ff9cd65ac207ffdbd",
+  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
+  "slug_openemr_healthcare_software_bugs_exploited_credential",
+  "152587f3aae15581833a41bd5352385e801673a13ddfff22af58916bb4b3902f",
+  "https://cybersecuritynews.com/g-skills-official-website-hacked",
+  "slug_gskills_official_website_hacked_deliver_windows"
 ]
