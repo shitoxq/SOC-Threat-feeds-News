@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
-  "slug_new_signdrop_zeroday_exploit_turns_windows",
-  "b4029f5fdfeb9c892c7acd9c0f5fab479f89303317dc173950cf89637348f0b8",
-  "https://www.bleepingcomputer.com/news/security/police-dismantles-gootloader-castlerat-stealc-malware-infrastructure",
-  "slug_police_dismantle_gootloader_castlerat_stealc_malware",
-  "956ac4ed339c3f554bf80a5875e4482f68ca66ed6bf797433d78b048f38e6556",
-  "https://cybersecuritynews.com/n-able-n-central-zero-day-exploits",
-  "slug_new_nable_ncentral_zeroday_exploits_target",
-  "83f9d15e0e3302c8a9c39ec9e9b0d7fd95efb259eac14606c96ce42a0ab43d5c",
   "https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html",
   "slug_critical_red_hat_quay_lets_attackers",
   "7434649087922c0548e2de3696ae4d6e3f08e2f324f2537f01b2890bb59ba702",
@@ -998,5 +989,14 @@
   "CVE_CVE-2026-136858",
   "52c2bb33996ebaf08439d17d59fda03d7588e5b2851262e2bc3b029d2e1cfe1a",
   "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models",
-  "slug_deepseek_may_restrict_opensource_ai_models"
+  "slug_deepseek_may_restrict_opensource_ai_models",
+  "6dcd4befc65ad7fc3c854e3cc617ae1fdbf2d52c721ae7d165c5c2de1f51704c",
+  "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "slug_artex_was_taken_down_but_7596",
+  "dc6c0bc0d480b26c0b943c9ee1cc9ad2bad26581c938287ec4d6f2e986552672",
+  "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads",
+  "slug_gskill_website_hacked_distribute_malware_software",
+  "9dabed8d79f2b915046c558689c267efdf09e50462d9ad8c35124f1d9f589c6d",
+  "https://cybersecuritynews.com/phantomscan-malware",
+  "slug_phantomscan_malware_abuses_signed_canon_utility"
 ]
