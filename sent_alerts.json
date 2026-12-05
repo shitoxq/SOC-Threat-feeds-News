@@ -1,13 +1,4 @@
 [
-  "slug_fbi_says_north_korean_hackers_stole",
-  "99b6dbedc6234c7fb6aed0a3d3ff8284395976023a1cca0cd1a3d14f2d0e8c2c",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-november-security-updates-cause-printing-issues",
-  "slug_microsoft_says_november_security_updates_cause",
-  "326b380c11e9f84653c8caa6e96a01e7868e27dad8e7325316eb49e564da9121",
-  "https://cybersecuritynews.com/new-typoprompting-attacks",
-  "slug_new_typoprompting_attacks_turn_mistyped_ai",
-  "d8cc2172e29e81d09fbb89cde9eaa285ffcbda93c8f5827b528880d87378bbfe",
-  "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
   "slug_postgresql_patches_52_including_22yearold_bug",
   "CVE_CVE-2026-6460",
   "f171629b63a7babe05ac8b8461e18a09584ab020f2caca1577091ddc6ffbfaf2",
@@ -998,5 +989,14 @@
   "slug_ctm360_fake_google_play_app_store",
   "2a061ab754e9d6561c25be3d6b07f797278a3291510c8833def2a0478a21eb4e",
   "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
-  "slug_other_news_exploited_veeam_bugs_aiassisted"
+  "slug_other_news_exploited_veeam_bugs_aiassisted",
+  "3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1",
+  "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "slug_fbi_warns_hackers_using_autonomous_ai",
+  "ae099fd7257aee448983623248a9640a9f703e6a5f7b610d976c8f8239cfe856",
+  "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk",
+  "slug_acquia_data_breach_puts_customer_credentials",
+  "08897543409bb26104e4a7a4d44892ae1cf7fca62702c2ade4598e2482fa360a",
+  "https://www.vulncheck.com/blog/openemr-under-siege",
+  "slug_openemr_electronic_health_record_platform_under"
 ]
