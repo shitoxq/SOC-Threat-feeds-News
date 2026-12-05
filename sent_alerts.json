@@ -1,15 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html",
-  "slug_critical_red_hat_quay_lets_attackers",
-  "7434649087922c0548e2de3696ae4d6e3f08e2f324f2537f01b2890bb59ba702",
-  "https://www.bleepingcomputer.com/news/security/new-worm-like-sckit-malware-targets-msps-in-screenconnect-attacks",
-  "slug_new_wormlike_x27sckitx27_malware_targets_msps",
-  "b904269902ce98e488e1ef681e1e9b887be7e00f0a8fd2582eee3ed6516b248b",
-  "https://cybersecuritynews.com/microsoft-teams-outagenorth-america",
-  "slug_microsoft_teams_outage_hits_users_north",
-  "5f110aa5732b2dc45743bffb4ec8f01edfbc6771aac0ad2c4c0722b2c5e49093",
-  "https://thehackernews.com/2026/11/hackers-exploit-n-central-flaws-to.html",
-  "slug_hackers_exploit_ncentral_infect_21_servers",
   "6abd62e4f49f309c04d1126f14148f2ac2af862777a1701719345d04f1d960e5",
   "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials",
   "slug_hackers_compromise_4800_github_accounts_steal",
@@ -998,5 +987,16 @@
   "slug_gskill_website_hacked_distribute_malware_software",
   "9dabed8d79f2b915046c558689c267efdf09e50462d9ad8c35124f1d9f589c6d",
   "https://cybersecuritynews.com/phantomscan-malware",
-  "slug_phantomscan_malware_abuses_signed_canon_utility"
+  "slug_phantomscan_malware_abuses_signed_canon_utility",
+  "161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd",
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+  "slug_cisa_warns_3_critical_pingidm_azure",
+  "CVE_CVE-2026-80325",
+  "ae222cd99fc68e817d1b123d189432a093e5b736aede6c20ea7accc134cdc463",
+  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
+  "slug_google_chrome_block_ecdsa_p256_ca",
+  "79bb9b9d622f0859fdc4467cc22280c48fe1e8ab27fa1ef0d748879a3d0f9dc1",
+  "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability",
+  "slug_cisa_warns_microsoft_azure_api_authorization",
+  "CVE_CVE-2026-139934"
 ]
