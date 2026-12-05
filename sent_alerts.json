@@ -1,14 +1,4 @@
 [
-  "slug_postgresql_patches_52_including_22yearold_bug",
-  "CVE_CVE-2026-6460",
-  "f171629b63a7babe05ac8b8461e18a09584ab020f2caca1577091ddc6ffbfaf2",
-  "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper",
-  "slug_check_point_gateways_hacked_via_php2shell",
-  "3c60cf1894a92116e4f38009aa9db9352b75b1924741253ed8107dc92f6b4b97",
-  "https://cybersecuritynews.com/hackers-use-sansar-linux-malware",
-  "slug_hackers_use_sansar_linux_malware_hide",
-  "7f22b6cf300a8942da8fe9a0870fb66247b6fc42f4b0085fe3387cbc76540282",
-  "https://thehackernews.com/2026/11/silentair-hijacks-asian-telecom.html",
   "slug_silentair_hijacks_asian_telecom_networks_intercept",
   "1b4785a1c9f30cfa8328bdffc2b68c43f886866c702e8e5f725d7ad2f055261d",
   "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access",
@@ -998,5 +988,15 @@
   "slug_acquia_data_breach_puts_customer_credentials",
   "08897543409bb26104e4a7a4d44892ae1cf7fca62702c2ade4598e2482fa360a",
   "https://www.vulncheck.com/blog/openemr-under-siege",
-  "slug_openemr_electronic_health_record_platform_under"
+  "slug_openemr_electronic_health_record_platform_under",
+  "c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15",
+  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+  "slug_hackers_exploit_10_veeam_openemr_vulnerabilities",
+  "CVE_CVE-2026-58072",
+  "90ab452b86fb6579ed1b6d216d510d555bbca5f1c26b8b5a3fbe8ded75d3e325",
+  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers",
+  "slug_mixpanel_discloses_new_security_breach_impacting",
+  "d8ddb310c8c2e11a00cd2987b07273df5ac5935fc2412ef7063bd930049667c0",
+  "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban",
+  "slug_uk_advances_targeted_ransomware_payment_ban"
 ]
