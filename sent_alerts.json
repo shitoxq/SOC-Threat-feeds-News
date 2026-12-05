@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-120868",
-  "80787513604626539d2dbe88b4ed512968ac06c6bedadbe460fc6ffa63eac372",
-  "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide",
-  "slug_massive_microsoft_365_outage_disrupts_outlook",
-  "b8a63a8c0c77416a43af36c60629891ee284398d3ef477cc9fa9d294b391b784",
-  "https://cybersecuritynews.com/massive-microsoft-365-outage",
-  "slug_massive_microsoft_365_outage_impacts_exchange",
-  "d32b5f97fc676bf8272f9f6b95d6e0c8472686ed16071e93e6db39669ab36383",
-  "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html",
   "slug_fbi_says_north_korean_hackers_stole",
   "99b6dbedc6234c7fb6aed0a3d3ff8284395976023a1cca0cd1a3d14f2d0e8c2c",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-november-security-updates-cause-printing-issues",
@@ -998,5 +989,14 @@
   "slug_openemr_healthcare_software_bugs_exploited_credential",
   "152587f3aae15581833a41bd5352385e801673a13ddfff22af58916bb4b3902f",
   "https://cybersecuritynews.com/g-skills-official-website-hacked",
-  "slug_gskills_official_website_hacked_deliver_windows"
+  "slug_gskills_official_website_hacked_deliver_windows",
+  "c35a2012f81e600195b31b8ad8407a81c655006195a31f4b2ed5503d267bce35",
+  "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+  "slug_state_cybersecurity_age_ai",
+  "67437944d09646a51f053b95e8f2bfc2a29f82d271ea2bddf8af7a95814f6ee0",
+  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams",
+  "slug_ctm360_fake_google_play_app_store",
+  "2a061ab754e9d6561c25be3d6b07f797278a3291510c8833def2a0478a21eb4e",
+  "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
+  "slug_other_news_exploited_veeam_bugs_aiassisted"
 ]
