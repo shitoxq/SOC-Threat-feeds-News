@@ -1,13 +1,4 @@
 [
-  "4f3fa919241a106d6546c76d78dcd4b1d0e9feae36ce336f2bfe01c17233bd06",
-  "https://www.securityweek.com/silentair-hackers-intercept-calls-sms-from-inside-mobile-networks",
-  "slug_silentair_hackers_intercept_calls_sms_from",
-  "2b1a51c62db6caf6b7980237937255c7fdd673a7ce146660ea91c5356da2a01a",
-  "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
-  "slug_after_7months_glasswing_overwelms_maintainers_underwhelming",
-  "e577b898eca3316fd935fc7a4df7581c97404779a3c38de8336c453132c69549",
-  "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-  "slug_attackers_exploit_unrealircd_that_enables_serverlevel",
   "CVE_CVE-2026-114713",
   "95ab10b6a5fa1cd15d313b40d40a3151e598af3359b0b81aabeea616a888b862",
   "https://cybersecuritynews.com/fbi-reveals-hackers-artex-ai-usage",
@@ -998,5 +989,14 @@
   "slug_aws_launches_opensource_credential_daemon_protect",
   "0f352410e4015c0015992d2374951fc5ca9a5176312c0c18cba267b6ff53c377",
   "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast",
-  "slug_week_review_sap_tightlipped_its_github"
+  "slug_week_review_sap_tightlipped_its_github",
+  "47bb5fe1e9f7122c3949600ec72c668fe5ce0498164ea482115e3c0d0969c950",
+  "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+  "slug_monash_ivf_data_breach_exposes_fertility",
+  "da6a6aee817912704e114f1fe3180ca2780138d792350e8422282bf81be84c76",
+  "https://www.vulncheck.com/blog/nvidia-gen3c-unauth-pickle-rce",
+  "slug_nvidia_gen3c_unauthenticated_rce_via_pickle",
+  "c1cf02f582aea1a81a38e5d801e4f67be64235ea6b0ee72e9d622f48a6654295",
+  "https://gbhackers.com/microsoft-edge-merkle-tree-certificates",
+  "slug_microsoft_edge_introduce_merkle_tree_certificates"
 ]
