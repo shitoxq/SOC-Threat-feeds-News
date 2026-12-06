@@ -1,13 +1,4 @@
 [
-  "slug_operation_endgame_takes_down_gootloader_castlerat",
-  "a5f7a5d903c7d49d7035f84b339738cd83bef20a32237965a933cf20d21a2acd",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates",
-  "slug_microsoft_confirms_windows_activation_failures_after",
-  "cb849dba965d8086417ca60d72085decd7774729b63bd553a7c4cdddb2a6e647",
-  "https://www.securityweek.com/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach",
-  "slug_other_news_new_cisa_director_nominee",
-  "69d1a63879fd152b3ec7ee2e666f0ba12fe3b0a54d2ab668c2bdd0f0547ed489",
-  "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html",
   "slug_hackers_exploit_php2shell_check_point_gateways",
   "08ca763e0dd61e6f21358af58571cac76749276a084c121fa75352d1ab307ee0",
   "https://cybersecuritynews.com/check-point-0-day-vulnerability",
@@ -998,5 +989,14 @@
   "slug_aimy_captchaless_form_guard_antibot_plugin",
   "33c5a962288cf32baef50ff18947ee12b9610919632c71e2e54c557f505927a6",
   "https://gbhackers.com/new-phantomnet-backdoor",
-  "slug_hackers_deploy_new_phantomnet_backdoor_target"
+  "slug_hackers_deploy_new_phantomnet_backdoor_target",
+  "abeb774025fb08b32367329469e21e1eb0c6008f316ce51b084f8043c9feafbb",
+  "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks",
+  "slug_fbi_warns_hackers_using_artex_ai",
+  "cb62f7559c4f6ae9494e1cf1ef6167f30e7079f6f738aa3d9caf2f53c36b1820",
+  "https://www.vulncheck.com/blog/state-of-exploitation-1h-2026",
+  "slug_vulncheck_state_exploitation_1h2026key_trends_findings",
+  "3022ea968bb3cf92339082422d0b72431caf9a8729d949cc20f0084955f1271b",
+  "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions",
+  "slug_hackers_use_1075_youtube_videos_spread"
 ]
