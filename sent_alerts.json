@@ -1,13 +1,4 @@
 [
-  "slug_silentair_hijacks_asian_telecom_networks_intercept",
-  "1b4785a1c9f30cfa8328bdffc2b68c43f886866c702e8e5f725d7ad2f055261d",
-  "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access",
-  "slug_check_point_warns_zeroday_exploited_root",
-  "0e1fee9abba42b1ee756da53e57f1517e20ec997a370cff7357ce4634ea47a81",
-  "https://cybersecuritynews.com/break-into-microsoft-sql-servers",
-  "slug_hackers_use_2700_passwords_break_into",
-  "d25f99854f909af54099cfc40f5de8da9f0d19bbfb833557978ef6ead30cca94",
-  "https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html",
   "slug_operation_endgame_takes_down_gootloader_castlerat",
   "a5f7a5d903c7d49d7035f84b339738cd83bef20a32237965a933cf20d21a2acd",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates",
@@ -998,5 +989,14 @@
   "slug_mixpanel_discloses_new_security_breach_impacting",
   "d8ddb310c8c2e11a00cd2987b07273df5ac5935fc2412ef7063bd930049667c0",
   "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban",
-  "slug_uk_advances_targeted_ransomware_payment_ban"
+  "slug_uk_advances_targeted_ransomware_payment_ban",
+  "3b5794ee90db264ced630a6fa807b9f9f3c3d113d93a7065eb67ad1ec5513597",
+  "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
+  "slug_f5_bets_700_million_ai_agent",
+  "1eb7892752fbb3017096d90ce76f720cc285d3b8edb6570a7c9a54243005190b",
+  "https://www.vulncheck.com/blog/aimy-captcha-less-form-guard-object-injection",
+  "slug_aimy_captchaless_form_guard_antibot_plugin",
+  "33c5a962288cf32baef50ff18947ee12b9610919632c71e2e54c557f505927a6",
+  "https://gbhackers.com/new-phantomnet-backdoor",
+  "slug_hackers_deploy_new_phantomnet_backdoor_target"
 ]
