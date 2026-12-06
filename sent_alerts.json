@@ -1,15 +1,4 @@
 [
-  "slug_hackers_exploit_php2shell_check_point_gateways",
-  "08ca763e0dd61e6f21358af58571cac76749276a084c121fa75352d1ab307ee0",
-  "https://cybersecuritynews.com/check-point-0-day-vulnerability",
-  "slug_cisa_warns_check_point_0day_vulnerability",
-  "CVE_CVE-2026-123039",
-  "b291b300ac5dc98b0ea92c062ad267d39b83b4670e020903e2717376233b62ff",
-  "https://www.securityweek.com/microsoft-struggles-to-restore-email-and-other-services-in-a-global-outage",
-  "slug_microsoft_struggles_restore_email_other_services",
-  "3323708eedc1652bcfad6ed983ddfc6f951dc31e4cc2e3ba922e53bbee89b5cd",
-  "https://cybersecuritynews.com/uber-confirms-data-breach",
-  "slug_uber_confirms_data_breach_hackers_stole",
   "4f3fa919241a106d6546c76d78dcd4b1d0e9feae36ce336f2bfe01c17233bd06",
   "https://www.securityweek.com/silentair-hackers-intercept-calls-sms-from-inside-mobile-networks",
   "slug_silentair_hackers_intercept_calls_sms_from",
@@ -998,5 +987,16 @@
   "slug_vulncheck_state_exploitation_1h2026key_trends_findings",
   "3022ea968bb3cf92339082422d0b72431caf9a8729d949cc20f0084955f1271b",
   "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions",
-  "slug_hackers_use_1075_youtube_videos_spread"
+  "slug_hackers_use_1075_youtube_videos_spread",
+  "081f991a134abbe52bc59369ba427be63d27024dcb731b2756ec578cd3233abf",
+  "https://www.vulncheck.com/blog/wp2shell",
+  "slug_wp2shell_vulnerabilities_cve202660137_cve202663030two_new_wordpress",
+  "CVE_CVE-2026-60137",
+  "CVE_CVE-2026-63030",
+  "0708f600701c20b1118f6698b60f3f7409893c6f7c6e3733f7a4c0a1af5c91cc",
+  "https://gbhackers.com/aws-launches-open-source-credential-daemon",
+  "slug_aws_launches_opensource_credential_daemon_protect",
+  "0f352410e4015c0015992d2374951fc5ca9a5176312c0c18cba267b6ff53c377",
+  "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast",
+  "slug_week_review_sap_tightlipped_its_github"
 ]
