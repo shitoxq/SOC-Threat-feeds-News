@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-114713",
-  "95ab10b6a5fa1cd15d313b40d40a3151e598af3359b0b81aabeea616a888b862",
-  "https://cybersecuritynews.com/fbi-reveals-hackers-artex-ai-usage",
-  "slug_fbi_reveals_how_hackers_use_artex",
-  "08b01f91df934d0dbfc541ad1d2e60675253f6ae11563d8c0308f21783681182",
-  "https://www.vulncheck.com/blog/cache-me-if-you-can",
-  "slug_cache_me_if_you_can_unpacking",
-  "CVE_CVE-2026-42589",
-  "3634e34b7392b62bb52fda4fa9908cd0bcd4ff44b3080743d908879844b8c309",
   "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft",
   "slug_us_disrupts_north_korean_campaign_behind",
   "accce921ba27824f8cfd2fbd2cbe84ca4ce517b03f12414aecf61062e8d62b32",
@@ -998,5 +989,14 @@
   "slug_nvidia_gen3c_unauthenticated_rce_via_pickle",
   "c1cf02f582aea1a81a38e5d801e4f67be64235ea6b0ee72e9d622f48a6654295",
   "https://gbhackers.com/microsoft-edge-merkle-tree-certificates",
-  "slug_microsoft_edge_introduce_merkle_tree_certificates"
+  "slug_microsoft_edge_introduce_merkle_tree_certificates",
+  "b7db315819e26481f40aafa5194ffd837f4569ed83c511c4df4ea79090ff5830",
+  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
+  "slug_artexpot_honeypot_exploits_artex_ai_hack",
+  "2b1a51c62db6caf6b7980237937255c7fdd673a7ce146660ea91c5356da2a01a",
+  "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
+  "slug_after_7months_glasswing_overwelms_maintainers_underwhelming",
+  "3819a84b8e355b9b4d88594ace88d07c848fc44b88f91cb0d13fb103e22d7c80",
+  "https://gbhackers.com/exploit-geovision-camera-software",
+  "slug_hackers_exploit_geovision_camera_software_deploy"
 ]
