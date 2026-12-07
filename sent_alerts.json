@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-55040",
-  "CVE_CVE-2026-63520",
-  "1be5a76ecbe6d747e053b76e7c782cf5355969d3851d3177ddd847377aaba0c3",
-  "https://gbhackers.com/hackers-llm-api-keys-artex-ai-agents",
-  "slug_hackers_use_stolen_llm_api_keys",
-  "bdf2df440d90268fa398e6ca573b96d772166cb396eeadc0854f3d2d9dc89c54",
-  "https://www.helpnetsecurity.com/2026/11/13/europol-dark-web-arrests-cybercrime",
-  "slug_354_dark_web_vendors_buyers_arrested",
-  "628fc3790860a7c67fa37485106e36c4dd8d31c69e8b63c9fe64e2e7882e73e5",
   "https://www.vulncheck.com/blog/death-by-20k-pocs",
   "slug_death_20000_pocsvulnchecks_research_team_shares",
   "30818f652a899320f7639258cea0486b5a56db2ab894bb83485c662cab0e1d59",
@@ -998,5 +989,14 @@
   "slug_teamviewer_urges_customers_patch_max_severity",
   "3231376088f0b837364b771b8db10c366786466ebb8dc2478be00c44bfe59ced",
   "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
-  "slug_mixpanel_resets_credentials_response_cyberattack"
+  "slug_mixpanel_resets_credentials_response_cyberattack",
+  "c70e756845d948e9cdbc32106a7b38e2f34615654df41b85fe9073daabb2788f",
+  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "slug_aiassisted_hacker_breaches_apereo_cas_servers",
+  "8e3ff0d3df948cf949517e90aa0c71117ad44d1686a20cd3807548069d942fc9",
+  "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
+  "slug_hackers_flood_github_fake_windows_apps",
+  "ee1cd3a8b6ace67354eb011d4b6cbb1103113497d37979acc34aa971c9160bf5",
+  "https://cybersecuritynews.com/payment-certificate",
+  "slug_hackers_use_stolen_payment_certificate_process"
 ]
