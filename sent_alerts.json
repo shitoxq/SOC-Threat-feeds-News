@@ -1,14 +1,4 @@
 [
-  "slug_cursor_reveals_how_leaked_fireworks_ai",
-  "05a5a1aee543e61cea3cfbc3a097f7773276c420dcefb48f9381511dd9e2707d",
-  "https://www.vulncheck.com/blog/zbt-darklantern-speakingstone",
-  "slug_chinese_implants_supply_chainin_our_previous",
-  "e18d79091a65140908d44d404e751bbefc2a6d7e789c32783d612c06fb074df8",
-  "https://gbhackers.com/blacknevas-ransomware-attacks-vmware-esxi-servers",
-  "slug_blacknevas_ransomware_attacks_vmware_esxi_servers",
-  "dc77f70d96e38d2e02192fdf301144e9e3cc261b447a7cae965fe3b202a5d21e",
-  "https://www.vulncheck.com/blog/cve-2026-63520-sharepoint-unsafe-type-rce",
-  "slug_exploiting_sharepoint_cve202655040_cve202663520_rce_chainbuilding",
   "CVE_CVE-2026-55040",
   "CVE_CVE-2026-63520",
   "1be5a76ecbe6d747e053b76e7c782cf5355969d3851d3177ddd847377aaba0c3",
@@ -998,5 +988,15 @@
   "slug_microsoft_warns_exchange_server_zeroday_exploited",
   "e5ed90565a4d1ffa3b91018d829786c1b83eee76f9f268b574203d80fb50d9cb",
   "https://cybersecuritynews.com/parrot-os-7-5-released",
-  "slug_parrot_os_75_released_new_hacking"
+  "slug_parrot_os_75_released_new_hacking",
+  "7ba5cdccf5e30270126459cf4b6dec175037f066a5bfc1ac0837ce61b457aff0",
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+  "slug_new_microsoft_exchange_zeroday_cve2026145693_under",
+  "CVE_CVE-2026-145693",
+  "8386c7726849126c1f4eac732f1fefd878894439bb37e8b511281795767d9b68",
+  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+  "slug_teamviewer_urges_customers_patch_max_severity",
+  "3231376088f0b837364b771b8db10c366786466ebb8dc2478be00c44bfe59ced",
+  "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
+  "slug_mixpanel_resets_credentials_response_cyberattack"
 ]
