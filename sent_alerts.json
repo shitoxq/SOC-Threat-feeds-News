@@ -1,13 +1,4 @@
 [
-  "slug_same_target_different_playbooks_two_attackers",
-  "d1bdf107facfbb1c795f3a6e1189bf72fcf4c553c35ffe9ca0eeaef669ac64d5",
-  "https://www.helpnetsecurity.com/2026/11/13/fake-gta-6-download-scam",
-  "slug_fake_gta_6_download_goes_after",
-  "eb20fd93cfe3be494f41fb84126fe94885fdc4998249e77cf026d6dc00845175",
-  "https://ipurple.team/2026/11/11/scriptblock-smuggling",
-  "slug_scriptblock_smuggling",
-  "e926c40e646ac78df2d9cc59e15acef254b125753c0487e8397584c5a6176cd6",
-  "https://cybersecuritynews.com/cursor-data-breach",
   "slug_cursor_reveals_how_leaked_fireworks_ai",
   "05a5a1aee543e61cea3cfbc3a097f7773276c420dcefb48f9381511dd9e2707d",
   "https://www.vulncheck.com/blog/zbt-darklantern-speakingstone",
@@ -998,5 +989,14 @@
   "08b01f91df934d0dbfc541ad1d2e60675253f6ae11563d8c0308f21783681182",
   "https://www.vulncheck.com/blog/cache-me-if-you-can",
   "slug_cache_me_if_you_can_unpacking",
-  "CVE_CVE-2026-42589"
+  "CVE_CVE-2026-42589",
+  "3b2f098769486fa452fcaa5fbb6f77413222e298542add72028bbeaca5b08d93",
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "slug_patchwork_hackers_target_123_organizations_espionage",
+  "f4cd269b76c4346f62b4338f7666d0f8d61ea0b79fc1f245f55db83c3a56d830",
+  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
+  "slug_microsoft_warns_exchange_server_zeroday_exploited",
+  "e5ed90565a4d1ffa3b91018d829786c1b83eee76f9f268b574203d80fb50d9cb",
+  "https://cybersecuritynews.com/parrot-os-7-5-released",
+  "slug_parrot_os_75_released_new_hacking"
 ]
