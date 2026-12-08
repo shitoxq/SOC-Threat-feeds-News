@@ -1,13 +1,4 @@
 [
-  "https://www.vulncheck.com/blog/death-by-20k-pocs",
-  "slug_death_20000_pocsvulnchecks_research_team_shares",
-  "30818f652a899320f7639258cea0486b5a56db2ab894bb83485c662cab0e1d59",
-  "https://www.helpnetsecurity.com/2026/11/13/fbi-north-korean-fake-zoom-calls",
-  "slug_stolen_webcam_clips_900_victims_feed",
-  "dfe4997e89e4ada96271d1ba22b13965d6312018565e7080eadd4c3b810be5e4",
-  "https://ipurple.team/2026/10/22/custom-extensions",
-  "slug_custom_extensions",
-  "d5585df40181d87d8a2f8949ffca3455429d8ce6354cf971c14ca7c6294e0061",
   "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
   "slug_cursor_says_stolen_fireworks_ai_key",
   "435bd94b9a602296659790bbdbea37c863470d0ec0c9fa571380a430f7c4ff3c",
@@ -998,5 +989,14 @@
   "slug_hackers_flood_github_fake_windows_apps",
   "ee1cd3a8b6ace67354eb011d4b6cbb1103113497d37979acc34aa971c9160bf5",
   "https://cybersecuritynews.com/payment-certificate",
-  "slug_hackers_use_stolen_payment_certificate_process"
+  "slug_hackers_use_stolen_payment_certificate_process",
+  "940dbabdc7e32f79e8401170efca59cea046ce4cdd0775f71968642e36f0294b",
+  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+  "slug_recap_exchange_0day_iphone_exploit_kits",
+  "900f3d1f311fe0aa02ca3ec4c527635311da40b4525b334e2b5de7eb8cd8c1df",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+  "slug_hackers_exploit_nvidia_driver_nhn_cloud",
+  "ed877d209c2ead2872346060a66544cd5221f8284971ba85819a7fd3523d7255",
+  "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand",
+  "slug_nestl\u00e9_faces_80_million_ransom_demand"
 ]
