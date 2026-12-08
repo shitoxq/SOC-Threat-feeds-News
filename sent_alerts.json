@@ -1,13 +1,4 @@
 [
-  "06523011a689844611e1c026edc7a1737d4eb9b4ef449ff06f640731988d1dc1",
-  "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider",
-  "slug_tsmc_employee_data_breach_linked_cloud",
-  "e05b2f0337110f8f7cde0d27904e09ca178011f6d6516a33a059c24721433541",
-  "https://cybersecuritynews.com/supermarket-refrigeration-systems-0-day",
-  "slug_researchers_find_six_0days_allowing_unauthorized",
-  "25650ccc1da1c220b9459ea9a33a64f7b4c9217c57c3cfe9a00e2986e7b5ccc7",
-  "https://www.vulncheck.com/blog/siftrank_canaries",
-  "slug_siftranking_canary_intelligencecanary_intelligence_captures_thousands",
   "7bf6d5eb186443ef0d21f76e7a86cd8a914d7e6334a881ecb3e6c6d0b06f8dce",
   "https://www.vulncheck.com/blog/2026-vulncheck-exploit-intelligence-report",
   "slug_introducing_2026_vulncheck_exploit_intelligence_reportindepth",
@@ -998,5 +989,14 @@
   "slug_cisa_orders_feds_mitigate_exploited_exchange",
   "c1424b4f696c665a19927017d74a1a35914fcda51c85820092a9a14ac1415991",
   "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027",
-  "slug_10_leading_microsoft_defender_xdr_alternatives"
+  "slug_10_leading_microsoft_defender_xdr_alternatives",
+  "b0cc228482dbf0935c83fd1084fabbfd5272dccf695cc9ecdc5899f44f3aeb8c",
+  "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+  "slug_5_ai_attacks_2026_what_test",
+  "66e45b108d3df6ff46003575e702870109d302ef4c6780ef49cc22d86080b90a",
+  "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers",
+  "slug_australia_post_discloses_data_breach_affecting",
+  "733d6a3a53a5f808c505586ff0bdcb1f8ac1337d746e41ab33c9f9bff8c666d5",
+  "https://cybersecuritynews.com/fake-pdf-reader",
+  "slug_hackers_use_fake_pdf_reader_steal"
 ]
