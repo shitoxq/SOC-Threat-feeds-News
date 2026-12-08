@@ -1,14 +1,4 @@
 [
-  "7bf6d5eb186443ef0d21f76e7a86cd8a914d7e6334a881ecb3e6c6d0b06f8dce",
-  "https://www.vulncheck.com/blog/2026-vulncheck-exploit-intelligence-report",
-  "slug_introducing_2026_vulncheck_exploit_intelligence_reportindepth",
-  "01148a3ceeaea932ac550d97632c4a9e61b5e69941c801067b3da5090e2810e1",
-  "https://www.helpnetsecurity.com/2026/11/15/week-in-review-secret-stealer-hits-github-repos-claude-code-turned-into-remote-controlled-implant",
-  "slug_week_review_secret_stealer_hits_github",
-  "7d96c85341cf3b2bcf45add157d1b01210a93b104ad368ab9759c5426b342365",
-  "https://ipurple.team/2026/09/21/dump-encoding-library",
-  "slug_dump_encoding_library",
-  "a6a20519109be054045489caf66ea769d428fa34dc753eee41d43847506224a3",
   "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks",
   "slug_fbi_warns_artex_ai_hacking_tool",
   "e525e7ac54448ecd534e3c4305417d69151bf5ab662b3c6f76543c8cd4956301",
@@ -998,5 +988,15 @@
   "slug_australia_post_discloses_data_breach_affecting",
   "733d6a3a53a5f808c505586ff0bdcb1f8ac1337d746e41ab33c9f9bff8c666d5",
   "https://cybersecuritynews.com/fake-pdf-reader",
-  "slug_hackers_use_fake_pdf_reader_steal"
+  "slug_hackers_use_fake_pdf_reader_steal",
+  "cb0be675e5d0824c4dfacb6cc1b331832997426b1fb403ca5084a2844eeb7e38",
+  "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+  "slug_linux_issues_2300_cve_notices_2",
+  "CVE_CVE-2026-143532",
+  "4d2292de07735eda09eb149a6f3c80e53e3bbd572b6565b8fdf50b8cd8e5ab60",
+  "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
+  "slug_extendthemes_supply_chain_attack_creates_rogue",
+  "05c3327daa22798ed084b60091d145692f20c9a1c02ea9c1592ee8e9c03ee699",
+  "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday",
+  "slug_microsoft_december_2026_patch_tuesday_fixes"
 ]
