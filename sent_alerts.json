@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-  "slug_cursor_says_stolen_fireworks_ai_key",
-  "435bd94b9a602296659790bbdbea37c863470d0ec0c9fa571380a430f7c4ff3c",
-  "https://www.vulncheck.com/blog/cisco-sd-wan-manager-vulns",
-  "slug_herding_cats_recent_cisco_sdwan_manager",
-  "CVE_CVE-2026-20127",
-  "770f84d95fac0c7c431843e9b7be658326d0f84ea096cd5cfc4278afd181f0e4",
-  "https://gbhackers.com/fbi-warns-artex-ai-framework",
-  "slug_fbi_warns_hackers_weaponizing_artex_ai",
   "06523011a689844611e1c026edc7a1737d4eb9b4ef449ff06f640731988d1dc1",
   "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider",
   "slug_tsmc_employee_data_breach_linked_cloud",
@@ -998,5 +989,14 @@
   "slug_hackers_exploit_nvidia_driver_nhn_cloud",
   "ed877d209c2ead2872346060a66544cd5221f8284971ba85819a7fd3523d7255",
   "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand",
-  "slug_nestl\u00e9_faces_80_million_ransom_demand"
+  "slug_nestl\u00e9_faces_80_million_ransom_demand",
+  "5f3a79a9483b4e39487718ed14577b947cfb06026eb53ffd91c29c61a197f71d",
+  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+  "slug_detection_gap_aidriven_attackers_exploitingand_how",
+  "56e86a91b08b26541fe241f4d73156a96cf77a80473a5aa0a70ff8985d67308b",
+  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday",
+  "slug_cisa_orders_feds_mitigate_exploited_exchange",
+  "c1424b4f696c665a19927017d74a1a35914fcda51c85820092a9a14ac1415991",
+  "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027",
+  "slug_10_leading_microsoft_defender_xdr_alternatives"
 ]
