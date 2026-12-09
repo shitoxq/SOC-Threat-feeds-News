@@ -1,14 +1,4 @@
 [
-  "https://www.vulncheck.com/blog/economic-value-lead-time",
-  "slug_what_28_days_faster_vulnerability_intelligence",
-  "7a897f15bfeb2486e9f57417dc6ab4136e967504b24a625f512386e3a089a490",
-  "https://gbhackers.com/japan-cyberattack-ai-security-vulnerabilities",
-  "slug_japan_hit_record_cyberattack_surge_hackers",
-  "9a0761487294f5ebd53e5dce4b693631e7e87cfcd7887e212a3b9d39656f9ea1",
-  "https://www.helpnetsecurity.com/2026/11/13/microsoft-teams-device-code-phishing",
-  "slug_how_attackers_turned_teams_meeting_booking",
-  "a20f57985f7ba5a1d73ec77afe4233849d2475d8c5c71732589eb93de17b83e7",
-  "https://cybersecuritynews.com/best-caasm-tools",
   "slug_top_10_best_cyber_asset_attack",
   "afccb2950c0f74aabeede061cd9e431db3f0458e4af0d6c10a5531336e9d6c87",
   "https://www.vulncheck.com/blog/making-java-gadgets",
@@ -998,5 +988,15 @@
   "slug_aiassisted_hackers_stole_auth_secrets_apereo",
   "ef9599fb29a5b1af8c1a1acd72f16a5505ca0f9eb5603f81c1c7086a94d857be",
   "https://cybersecuritynews.com/cloudflare-nebius-partnership",
-  "slug_cloudflare_nebius_partner_secure_ai_applications"
+  "slug_cloudflare_nebius_partner_secure_ai_applications",
+  "bfb90c4e807ad617f3d6e3991395acbda02fa10fdd333af9306f1b2a20e9fd4f",
+  "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+  "slug_top_5_predictions_ai_penetration_testing",
+  "9903682a66cc9f4ddf0567f28a5b3178fce0a8c0836276fe8ec308a3bc1113ee",
+  "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+  "slug_emperador_ransomware_uses_new_systemkiller_tool",
+  "a5674862fea2f7b4f0c26a4905fff67c8121c4611f29ca01e3a991209a4ff45b",
+  "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce",
+  "slug_nemesiis_microsoft_iis_rce_exploitation_observed",
+  "CVE_CVE-2026-142748"
 ]
