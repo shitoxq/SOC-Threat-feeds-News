@@ -1,13 +1,4 @@
 [
-  "slug_top_10_best_cyber_asset_attack",
-  "afccb2950c0f74aabeede061cd9e431db3f0458e4af0d6c10a5531336e9d6c87",
-  "https://www.vulncheck.com/blog/making-java-gadgets",
-  "slug_making_serialization_gadgets_hand_javalearn_how",
-  "50150c5327db3f263e1bab26e2d037478159deaffae002e1436de2a2b2ce8eee",
-  "https://gbhackers.com/rbvm-buyers-guide",
-  "slug_10_riskbased_vulnerability_management_tools_2026",
-  "d6a0c3df6c7fff40e930551d8ba0fc12d9365fc03422dd9ebb5ed951b2e5d812",
-  "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
   "slug_amazon_uncovers_ai_agent_campaign_targeting",
   "b644e2010a0630fa1cadc5d4a370276afae9c23fe7630bea73105a7662637ded",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures",
@@ -998,5 +989,14 @@
   "a5674862fea2f7b4f0c26a4905fff67c8121c4611f29ca01e3a991209a4ff45b",
   "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce",
   "slug_nemesiis_microsoft_iis_rce_exploitation_observed",
-  "CVE_CVE-2026-142748"
+  "CVE_CVE-2026-142748",
+  "73e283f9ebc992674afa9769d0fcdf9f277146c945336056b19881effe01e66d",
+  "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+  "slug_hackers_poison_wordpress_plugin_notification_feeds",
+  "8f29a31c73e5d63398af3b8ecc30326525854defc6e5074ea083dd9ff252a40d",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates",
+  "slug_microsoft_resolves_sql_server_issues_caused",
+  "2bfe22abcf5cf860ab917976b62ea8c92f9df371c6eca6b001fdd15914859722",
+  "https://cybersecuritynews.com/fake-payment-documents-farfli-rat",
+  "slug_hackers_use_fake_payment_documents_install"
 ]
