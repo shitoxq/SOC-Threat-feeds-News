@@ -1,13 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks",
-  "slug_fbi_warns_artex_ai_hacking_tool",
-  "e525e7ac54448ecd534e3c4305417d69151bf5ab662b3c6f76543c8cd4956301",
-  "https://www.vulncheck.com/blog/exploitation-activity-targeting-japan",
-  "slug_exploitation_flows_targeting_japanlast_week_we",
-  "2709e0a7b4d2a77b54b86c17900bb2f83484ca63e9a61b2f63a9879e6f2ef44e",
-  "https://gbhackers.com/hackers-use-falcon-c2-framework",
-  "slug_hackers_use_falcon_c2_framework_hijack",
-  "b3829597ab40e1153953e630ef1a36e27c5a16466383e99e11916e2df4030f96",
   "https://www.vulncheck.com/blog/economic-value-lead-time",
   "slug_what_28_days_faster_vulnerability_intelligence",
   "7a897f15bfeb2486e9f57417dc6ab4136e967504b24a625f512386e3a089a490",
@@ -998,5 +989,14 @@
   "slug_extendthemes_supply_chain_attack_creates_rogue",
   "05c3327daa22798ed084b60091d145692f20c9a1c02ea9c1592ee8e9c03ee699",
   "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday",
-  "slug_microsoft_december_2026_patch_tuesday_fixes"
+  "slug_microsoft_december_2026_patch_tuesday_fixes",
+  "7fdfd15714b3131790e38c457e47381965a323fd12c855f3a9df670137c1d6ce",
+  "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+  "slug_google_releases_android_18_beta_1",
+  "aca43a42acb27f65f99609bae6ac268c611d526535b57265d72bb268c356866e",
+  "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
+  "slug_aiassisted_hackers_stole_auth_secrets_apereo",
+  "ef9599fb29a5b1af8c1a1acd72f16a5505ca0f9eb5603f81c1c7086a94d857be",
+  "https://cybersecuritynews.com/cloudflare-nebius-partnership",
+  "slug_cloudflare_nebius_partner_secure_ai_applications"
 ]
