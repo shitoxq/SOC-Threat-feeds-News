@@ -1,13 +1,4 @@
 [
-  "slug_amazon_uncovers_ai_agent_campaign_targeting",
-  "b644e2010a0630fa1cadc5d4a370276afae9c23fe7630bea73105a7662637ded",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures",
-  "slug_microsoft_pushes_windows_emergency_updates_fix",
-  "e8259e1ec3708a988f1fdb4721cbabc47842f50eb7b0f1627cdb963f6acdc347",
-  "https://cybersecuritynews.com/microsoft-outage-incident-report",
-  "slug_microsoft_reveals_how_hidden_windows_bug",
-  "a863217f46213f9487e009921451d33ad0304af967cea2283f07b0f2628f99b6",
-  "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
   "slug_google_finds_hackers_using_ai_agents",
   "dd1f91326b0e713a5b7f9c0fbba3214969f239b08232165c7cea2e532abe46dd",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage",
@@ -998,5 +989,14 @@
   "slug_microsoft_resolves_sql_server_issues_caused",
   "2bfe22abcf5cf860ab917976b62ea8c92f9df371c6eca6b001fdd15914859722",
   "https://cybersecuritynews.com/fake-payment-documents-farfli-rat",
-  "slug_hackers_use_fake_payment_documents_install"
+  "slug_hackers_use_fake_payment_documents_install",
+  "be42a82a217addd4a94f90ec3268a65302bf4964fd0267408b94f87db91184a6",
+  "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+  "slug_russialinked_caspian_raven_hackers_target_36",
+  "67cd38fafcd474881c7396311ec766d44a0b400419bfe18638407ff13f6b9c6d",
+  "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+  "slug_hashicorp_confirms_terraform_cloud_breach_suspends",
+  "ff7088f64647d8515444d0a064c92bc179b0086fdfe03a59eeb707ac8b40c1ef",
+  "https://cybersecuritynews.com/nemesiis-flaw-under-attack",
+  "slug_critical_nemesiis_under_widespread_attack_hackers"
 ]
