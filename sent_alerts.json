@@ -1,13 +1,4 @@
 [
-  "slug_google_finds_hackers_using_ai_agents",
-  "dd1f91326b0e713a5b7f9c0fbba3214969f239b08232165c7cea2e532abe46dd",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage",
-  "slug_microsoft_says_monthsold_bug_caused_global",
-  "68e8a12fb0b7b4a568fe6727f508ca54a10c73d32fe575011e9fce6df48ad417",
-  "https://cybersecuritynews.com/patch-management-tools",
-  "slug_15_best_patch_management_tools_2027",
-  "e021b9febf9ed0b72381678ae1e4f38416a2854947429d039f6506c3c5ee0c2c",
-  "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
   "slug_weekly_recap_nable_0days_windows_0days",
   "4a6f74b2f2cec2957f49135bee8f0c5870fe8f72d60ae41a7aff9b213d9bf195",
   "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages",
@@ -998,5 +989,14 @@
   "slug_hashicorp_confirms_terraform_cloud_breach_suspends",
   "ff7088f64647d8515444d0a064c92bc179b0086fdfe03a59eeb707ac8b40c1ef",
   "https://cybersecuritynews.com/nemesiis-flaw-under-attack",
-  "slug_critical_nemesiis_under_widespread_attack_hackers"
+  "slug_critical_nemesiis_under_widespread_attack_hackers",
+  "7e27685ee0760e88e6eb9ccfdafdc650787eb76ca163bf48e52e3ca9a058eeab",
+  "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+  "slug_hackerx27s_toolkit_already_your_endpoints_this",
+  "40b940b71921c36d27ee6d8cb2f080f6f85607cfde852943a81273188414290c",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates",
+  "slug_microsoft_fixes_printing_issues_triggered_security",
+  "c1f5cc24809c4c4a16e8c1d857d7a625891ef22ee81ef6f88059866fc5f573e6",
+  "https://cybersecuritynews.com/nestle-data-breach",
+  "slug_nestl\u00e9_confirms_data_breach_affecting_employee"
 ]
