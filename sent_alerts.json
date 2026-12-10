@@ -1,14 +1,4 @@
 [
-  "slug_weekly_recap_nable_0days_windows_0days",
-  "4a6f74b2f2cec2957f49135bee8f0c5870fe8f72d60ae41a7aff9b213d9bf195",
-  "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages",
-  "slug_fandango_says_hackers_stole_payment_card",
-  "c32c1f7680c0316f0aed1a706a023d43acc8342bd992f0bdd2349c15f265356f",
-  "https://cybersecuritynews.com/claude-code-vs-code-extension",
-  "slug_researchers_reveal_how_claude_code_vs",
-  "c4086de05142b1d96dc6abdf45a86ccca6c3ecb2902b35f2ced2d37e4be178b2",
-  "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
-  "slug_retadup_worm_resurfaces_7_years_after",
   "b6a6574d8a217709a3b5475689c1460d5d99fae693d66398e9c54b82834aadfe",
   "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware",
   "slug_optimizely_supply_chain_attack_infects_major",
@@ -998,5 +988,15 @@
   "slug_microsoft_fixes_printing_issues_triggered_security",
   "c1f5cc24809c4c4a16e8c1d857d7a625891ef22ee81ef6f88059866fc5f573e6",
   "https://cybersecuritynews.com/nestle-data-breach",
-  "slug_nestl\u00e9_confirms_data_breach_affecting_employee"
+  "slug_nestl\u00e9_confirms_data_breach_affecting_employee",
+  "6c191db69bb73537d7d6294eb10153d0e760ac4b6ecc451202799ff03c8512f2",
+  "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+  "slug_two_new_linux_tcpip_bugs_give",
+  "478d622510d4f8900dc6b3831dff556390ca3e1129a3a3aa3639ea9f5f7dcafa",
+  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks",
+  "slug_fortinet_warns_critical_fortimanager_exploited_attacks",
+  "CVE_CVE-2026-147577",
+  "8ddf9245466f83daea7b7b09ceab1d20ca216660caad8c561a28449e7de82d95",
+  "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges",
+  "slug_exploitation_nemesiis_net_framework_surges"
 ]
