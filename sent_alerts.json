@@ -1,14 +1,4 @@
 [
-  "b6a6574d8a217709a3b5475689c1460d5d99fae693d66398e9c54b82834aadfe",
-  "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware",
-  "slug_optimizely_supply_chain_attack_infects_major",
-  "37578d656063a93dff4c812044581705418af0318a5cd7eb5afdf9f95cac7a24",
-  "https://cybersecuritynews.com/optimizely-websites-hijacked",
-  "slug_hackers_infect_178_major_websites_via",
-  "64d59e5e3ac8caa011479b109b3f63b6273bd0f6e77f7a66cd16658dddf3bf07",
-  "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-  "slug_hijacked_optimizely_scripts_served_card_skimmer",
-  "37dfb9dd86d3051ad8cc75d2e45965f9b69221788eff62b0241c21be1400904a",
   "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people",
   "slug_uber_notifies_drivers_data_breach_affecting",
   "043f914aa534463862b7d74e886321be8d73da76edb38eff13f3aa70c6b91717",
@@ -998,5 +988,15 @@
   "CVE_CVE-2026-147577",
   "8ddf9245466f83daea7b7b09ceab1d20ca216660caad8c561a28449e7de82d95",
   "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges",
-  "slug_exploitation_nemesiis_net_framework_surges"
+  "slug_exploitation_nemesiis_net_framework_surges",
+  "7439ef6d511e00b43fa8f060faf2e6760e6bdde7cc8a0bb38c76883908363bea",
+  "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+  "slug_palo_alto_networks_warns_exploited_panos",
+  "CVE_CVE-2026-0342",
+  "52b9d112bf64b3248136ed027eeb500be563cc5c82c80de0f1c0301e0bf78315",
+  "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
+  "slug_exposed_ransomware_server_reveals_238_compromised",
+  "9da5ccc5469444613c2435680eceed2aa49d7462e7ea9dfa31da7362158af713",
+  "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws",
+  "slug_cisa_warns_hackers_exploiting_six_security"
 ]
