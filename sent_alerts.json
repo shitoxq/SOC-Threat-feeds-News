@@ -1,14 +1,4 @@
 [
-  "slug_court_clears_brothers_25_million_ethereum",
-  "e56e2fc0565c16ebdf2a51e78c47b12beff5e69797b6542b95b0c6f31c198830",
-  "https://cybersecuritynews.com/gemini-4-argon-ai-agents-hack-website",
-  "slug_google_gemini_4_argon_ai_agents",
-  "e5492f9867506c1763a92226a47c0040d7bbb2c6a01e7ebc7f704d255be77f82",
-  "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-  "slug_oracle_patch_11_java_today_critical",
-  "CVE_CVE-2026-114938",
-  "5a10d07ea77b08677af691d7909073527273254427df07af1247c09a252c4fdf",
-  "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model",
   "slug_researchers_hijack_hugging_face_account_popular",
   "997c49b5de742930e47ba7ac29314f438f9fd05a581053598a0f82da7b05e84a",
   "https://cybersecuritynews.com/malicious-ios-scripts-now-behind-1-in-5-advertiser-suspensions-as-coruna-exploit-kit-hides-inside-ad-landing-pages",
@@ -998,5 +988,15 @@
   "f10df89ae1c656a80472d15d5c7179959177e93930c7379be6d0b464a1bacc6e",
   "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
   "slug_linux_kernel_targeted_llmassisted_attacks_added",
-  "CVE_CVE-2026-52910"
+  "CVE_CVE-2026-52910",
+  "c88ce3ac6b979191e5cf27d05dc751d1d8177f2b214693abb47041a20180dbd2",
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "slug_hackers_begin_probing_microsoft_iis2bleed_nemesiis",
+  "CVE_CVE-2026-145705",
+  "f445af6f383ca39bdb03866d29d87c5b70d0424a83422940b41f277f32b194fb",
+  "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days",
+  "slug_f5_warns_bigip_apm_ai_security",
+  "f463c1025204a2f09a79c46d7a41037ffa2727f619cda100957c1e6c637f50de",
+  "https://cybersecuritynews.com/artex-ai",
+  "slug_crowdstrike_warns_chinese_hackers_using_artex"
 ]
