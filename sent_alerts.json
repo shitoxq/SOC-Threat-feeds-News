@@ -1,14 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people",
-  "slug_uber_notifies_drivers_data_breach_affecting",
-  "043f914aa534463862b7d74e886321be8d73da76edb38eff13f3aa70c6b91717",
-  "https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks",
-  "slug_cursor_supply_chain_attack_started_fireworks",
-  "7d8a94de5f64d8dd628d4dd4be859a1254f8fc4848345d3fe581be40559e31d1",
-  "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-  "slug_nable_patches_17_ncentral_attackers_exploit",
-  "19845655e1a8d2fb9f4e925cc2f898f7456cd3e22bfc200fb63a243d35330e1e",
-  "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges",
   "slug_court_clears_brothers_25_million_ethereum",
   "e56e2fc0565c16ebdf2a51e78c47b12beff5e69797b6542b95b0c6f31c198830",
   "https://cybersecuritynews.com/gemini-4-argon-ai-agents-hack-website",
@@ -998,5 +988,15 @@
   "slug_exposed_ransomware_server_reveals_238_compromised",
   "9da5ccc5469444613c2435680eceed2aa49d7462e7ea9dfa31da7362158af713",
   "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws",
-  "slug_cisa_warns_hackers_exploiting_six_security"
+  "slug_cisa_warns_hackers_exploiting_six_security",
+  "92816ec7acd8d8489e004f0cfb25e98a22c1dca06f43a2fb4a7ef633f363e0ff",
+  "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+  "slug_citrix_patches_six_critical_netscaler_that",
+  "8312c799c9d3b160a8473a3f358c4a01e1dea03d5b2682a3e52cfab92da2d7b2",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates",
+  "slug_microsoft_confirms_windows_hello_issues_after",
+  "f10df89ae1c656a80472d15d5c7179959177e93930c7379be6d0b464a1bacc6e",
+  "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
+  "slug_linux_kernel_targeted_llmassisted_attacks_added",
+  "CVE_CVE-2026-52910"
 ]
