@@ -1,14 +1,4 @@
 [
-  "slug_researchers_hijack_hugging_face_account_popular",
-  "997c49b5de742930e47ba7ac29314f438f9fd05a581053598a0f82da7b05e84a",
-  "https://cybersecuritynews.com/malicious-ios-scripts-now-behind-1-in-5-advertiser-suspensions-as-coruna-exploit-kit-hides-inside-ad-landing-pages",
-  "slug_malicious_ios_scripts_now_behind_1",
-  "4f9516b8f5d72d7aacdd2019c89a70ba5b7d120f880fe9df41ffddb86f861d17",
-  "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-  "slug_trigram_campaign_impersonates_about_50_ai",
-  "089a26d26696ca1b8a4f15ef4ae8d36e184664fe7e16a99775305e2032736b83",
-  "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool",
-  "slug_flipper_devices_launches_399_flipper_one",
   "5666c77aebcbd69d34ef23bb04d521202611fbe9c2d9c9d12798a02f57232534",
   "https://cybersecuritynews.com/mssp-threat-intelligence-soc-capacity",
   "slug_how_fiveanalyst_mssp_increased_soc_capacity",
@@ -998,5 +988,15 @@
   "slug_f5_warns_bigip_apm_ai_security",
   "f463c1025204a2f09a79c46d7a41037ffa2727f619cda100957c1e6c637f50de",
   "https://cybersecuritynews.com/artex-ai",
-  "slug_crowdstrike_warns_chinese_hackers_using_artex"
+  "slug_crowdstrike_warns_chinese_hackers_using_artex",
+  "05135b739b79bc5b3ed9981e41f596e94686518b81eb8ccde0e45097e21ae501",
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+  "slug_hackers_exploit_critical_vite_deploy_havoc",
+  "CVE_CVE-2026-140097",
+  "4a7d4242ceb4b10303de54ecc5e72ca7c4ea05134e74fbeecb22041e9d4b02d0",
+  "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers",
+  "slug_ryanair_data_breach_payment_provider_impacts",
+  "6928b3b4aa515f69f432069bd434d01f83d95ec33090b08e76dc72ef34cea494",
+  "https://cybersecuritynews.com/phantompulse-rat",
+  "slug_phantompulse_rat_adds_inprocess_powershell_encrypted"
 ]
