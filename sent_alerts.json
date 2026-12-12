@@ -1,13 +1,4 @@
 [
-  "5666c77aebcbd69d34ef23bb04d521202611fbe9c2d9c9d12798a02f57232534",
-  "https://cybersecuritynews.com/mssp-threat-intelligence-soc-capacity",
-  "slug_how_fiveanalyst_mssp_increased_soc_capacity",
-  "6bab39afba048d48cb977b3c7ea49658ba95d039105dff5cdeec3fff2f1cde5f",
-  "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
-  "slug_researchers_claim_two_rce_exploits_that",
-  "e53ed293c7ab77efbf338f066f93729174c158034073bccf831039e3c79b66b5",
-  "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications",
-  "slug_critical_java4shell_allows_rce_attacks_major",
   "fbb5369b65cd3536df3e85330873024835f0a477b3a91d3e67504884b5808aa6",
   "https://cybersecuritynews.com/graphdoor-sharepoint-backdoor",
   "slug_hackers_abuse_microsoft_sharepoint_github_hide",
@@ -998,5 +989,14 @@
   "slug_ryanair_data_breach_payment_provider_impacts",
   "6928b3b4aa515f69f432069bd434d01f83d95ec33090b08e76dc72ef34cea494",
   "https://cybersecuritynews.com/phantompulse-rat",
-  "slug_phantompulse_rat_adds_inprocess_powershell_encrypted"
+  "slug_phantompulse_rat_adds_inprocess_powershell_encrypted",
+  "b9586032f91b190c7dc3a52e4a365d2f70e85518948986de205c481de1b89a34",
+  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+  "slug_github_confirms_enterprise_customer_data_exposure",
+  "fc447ed0d236572b07cd70d3463c7819b35b6a63e8f1ff39d7c3edb0bc00efbd",
+  "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution",
+  "slug_unpatched_critical_orjson_python_library_allow",
+  "bb7db1dde36a164bd7118171ce39ffe672e6b1933fe9190bbc73c1e0a89d776b",
+  "https://cybersecuritynews.com/pgadmin-4",
+  "slug_pgadmin_4_discloses_14_security_including"
 ]
