@@ -1,13 +1,4 @@
 [
-  "f1fea468105089bb777ef711f42470b71101f276c879f53875710217c523971e",
-  "https://cybersecuritynews.com/stolen-fortigate-vpn-credentials",
-  "slug_hackers_use_stolen_fortigate_vpn_credentials",
-  "eeab189c347513181f34ff4f3eeace5dc417447761b145a6a5dfbcbac39fe6d3",
-  "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
-  "slug_hackers_exploiting_critical_puppet_rce_affecting",
-  "CVE_CVE-2026-115731",
-  "67fb8342564fdb872420f0b0a039b2e5e26ccaeed8707dce9d78248334c7e63c",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security",
   "slug_microsoft_announces_windows_server_2028_hardened",
   "2b4a94934779c5dd382a0757b3f57fccc1b2acacf958c78eb0ac51264e7f6f4e",
   "https://cybersecuritynews.com/anthropic-cuts-critical-vulnerability-disclosure-deadline",
@@ -998,5 +989,14 @@
   "slug_aipowered_cyberattacks_can_be_disrupted_tetris",
   "898a9e6a3901848ed7143064258f7a8dc5f1d3838d468d6be03d14441c5a9643",
   "https://cybersecuritynews.com/ryanair-confirms-data-breach",
-  "slug_ryanair_confirms_data_breach_exposing_personal"
+  "slug_ryanair_confirms_data_breach_exposing_personal",
+  "483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "slug_nemesiis_hackers_use_artex_ai_hunt",
+  "87ab1ad6eb468abc6d67b5392210a5ce9c5e572a3e6c949799155b0556943148",
+  "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
+  "slug_police_seize_chaos_ransomware_sites_confirm",
+  "32cbb410e537d5e03f3cd0fcc9c634e1e764eec3337917a68fa6b1b7b495b0dc",
+  "https://cybersecuritynews.com/deloitte-confirms-data-breach",
+  "slug_deloitte_confirms_data_breach_exposing_us"
 ]
