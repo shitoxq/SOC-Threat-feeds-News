@@ -1,15 +1,4 @@
 [
-  "slug_microsoft_announces_windows_server_2028_hardened",
-  "2b4a94934779c5dd382a0757b3f57fccc1b2acacf958c78eb0ac51264e7f6f4e",
-  "https://cybersecuritynews.com/anthropic-cuts-critical-vulnerability-disclosure-deadline",
-  "slug_anthropic_reduces_vulnerability_disclosure_deadline_from",
-  "16d1e418da7ea1b76c1da0a8c2ed408b55a89e5c36435283c9a09c14095531e6",
-  "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-  "slug_new_eggstreme_malware_variant_goes_silent",
-  "2f0e5fdb0863109af43b2d8a92a063d6157aa9705deb50fd2daea6089f922714",
-  "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials",
-  "slug_microsofts_agent_framework_pypi_package_compromised",
-  "e43ee09ff5f8589cf5985844b96a1265155f99bee59f34bb550e55f4c4a791ec",
   "https://cybersecuritynews.com/hackers-use-ghostmap-ebpf-rootkit",
   "slug_hackers_use_ghostmap_ebpf_rootkit_hide",
   "90f84e48047fe43a9ea12d1e451e4063a37d6656d789ad7e4f15f5fbc81c89d2",
@@ -998,5 +987,16 @@
   "slug_police_seize_chaos_ransomware_sites_confirm",
   "32cbb410e537d5e03f3cd0fcc9c634e1e764eec3337917a68fa6b1b7b495b0dc",
   "https://cybersecuritynews.com/deloitte-confirms-data-breach",
-  "slug_deloitte_confirms_data_breach_exposing_us"
+  "slug_deloitte_confirms_data_breach_exposing_us",
+  "1522aea5f2ad1804d47fb3661078734198e44e1e3d179f3681b8134276530daa",
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "slug_microsoft_details_shadowwraith_windows_backdoor_that",
+  "cbda86b3e5946192e7664c60e3419f1fbfdeef8df962aaddae6d3c4875cd72c4",
+  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+  "slug_eve_online_data_breach_exposes_playersx27",
+  "c95550e2238b42ca4909c767e83d17454f4aa9f29392ac9bc66526e48c355fba",
+  "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws",
+  "slug_critical_citrix_netscaler_console_could_let",
+  "CVE_CVE-2026-141122",
+  "CVE_CVE-2026-141123"
 ]
