@@ -1,13 +1,4 @@
 [
-  "https://cybersecuritynews.com/hackers-use-hidden-cron-jobs",
-  "slug_hackers_use_hidden_cron_jobs_reinstall",
-  "04e49dcbdb74573337afa5ecc35cbbbeba68aa7e36a9fce9c51b4d9485c13293",
-  "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-  "slug_10yearold_nginx_http2_lets_unauthenticated_attackers",
-  "CVE_CVE-2026-123007",
-  "a799be44dacf0d3801ea090862986f7d6a746a0307ad6a2eea683173b12f25e8",
-  "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms",
-  "slug_ukraine_fbi_arrest_ransomware_gang_members",
   "c41c2d04fcbe2bfd72f89b565ca637075fd3a1f817ffdbf8db078021085f211a",
   "https://cybersecuritynews.com/eggstreme-malware",
   "slug_chinese_hackers_upgrade_eggstreme_malware_silent",
@@ -998,5 +989,14 @@
   "slug_2026_rise_known_exploited_vulnerabilitiesexploring_rise",
   "2cc53d96aef583b959b7de3e75423069be08372d551f00ad33b2a35c413463fd",
   "https://gbhackers.com/weaponize-artex-ai-framework",
-  "slug_hackers_weaponize_artex_ai_framework_breach"
+  "slug_hackers_weaponize_artex_ai_framework_breach",
+  "69e168621df9b11b8fb1f7cf595951690b1f2ecf862332d9ac12cbfb02b60f4f",
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+  "slug_chinalinked_hackers_use_nepaltibet_flood_lures",
+  "080271c49ac434a427bed1fa4c3f26ccecf7485dd47bcdbeaafbeb3a970a9770",
+  "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops",
+  "slug_microsoft_365_outage_leaves_users_stuck",
+  "e84b3f00f96165ca36ce600ab84c724716fc17820ec2e2e3b3a1c4f6d28ce72c",
+  "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption",
+  "slug_ibm_eyes_30_billion_quantum_business"
 ]
