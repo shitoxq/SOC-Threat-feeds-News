@@ -1,13 +1,4 @@
 [
-  "https://cybersecuritynews.com/hackers-use-ghostmap-ebpf-rootkit",
-  "slug_hackers_use_ghostmap_ebpf_rootkit_hide",
-  "90f84e48047fe43a9ea12d1e451e4063a37d6656d789ad7e4f15f5fbc81c89d2",
-  "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-  "slug_new_attack_bypasses_tpm_lockout_crack",
-  "a48675d4d122af38618f2296f71de6ba682c9b9783af5219597a92fe2ceea890",
-  "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks",
-  "slug_apache_warns_roller_rce_vulnerability_exploited",
-  "f25157d6f11d18a13258b72377d2bcd4ffcd62c5b8e9ab2294dbc2e677ae8002",
   "https://cybersecuritynews.com/hackers-use-hidden-cron-jobs",
   "slug_hackers_use_hidden_cron_jobs_reinstall",
   "04e49dcbdb74573337afa5ecc35cbbbeba68aa7e36a9fce9c51b4d9485c13293",
@@ -998,5 +989,14 @@
   "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws",
   "slug_critical_citrix_netscaler_console_could_let",
   "CVE_CVE-2026-141122",
-  "CVE_CVE-2026-141123"
+  "CVE_CVE-2026-141123",
+  "6f49c27b88ccdff0fcbf855b5e40230eaf8374c6f5aae490ded976566e1dd425",
+  "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban",
+  "slug_other_news_cyber_command_hack_celebrity",
+  "b6da537a97750e0f28e1ff528bc56e6b5e2d7d05e968b07227bcc276b4279f68",
+  "https://www.vulncheck.com/blog/exploitation-on-the-rise",
+  "slug_2026_rise_known_exploited_vulnerabilitiesexploring_rise",
+  "2cc53d96aef583b959b7de3e75423069be08372d551f00ad33b2a35c413463fd",
+  "https://gbhackers.com/weaponize-artex-ai-framework",
+  "slug_hackers_weaponize_artex_ai_framework_breach"
 ]
