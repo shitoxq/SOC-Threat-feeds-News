@@ -1,14 +1,4 @@
 [
-  "c41c2d04fcbe2bfd72f89b565ca637075fd3a1f817ffdbf8db078021085f211a",
-  "https://cybersecuritynews.com/eggstreme-malware",
-  "slug_chinese_hackers_upgrade_eggstreme_malware_silent",
-  "4ab4f5e03685767a0a27b7d9fc27b733513f92ea8211c6d54bcdbb0ff2caeee9",
-  "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
-  "slug_f5_warns_6_critical_bigip_can",
-  "15c72b037d4b5333138c10514d8de4ffee71befb30d5c91bfde490dfa0fd11d0",
-  "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack",
-  "slug_data_breach_impacts_40_irish_credit",
-  "c1800d310c22606a33a20f135211f087144835d6bbb8a8c4b507907425fa12fc",
   "https://cybersecuritynews.com/splunk-patches-vulnerabilities",
   "slug_splunk_patches_critical_99_rce_authentication",
   "CVE_CVE-2026-131253",
@@ -998,5 +988,15 @@
   "slug_microsoft_365_outage_leaves_users_stuck",
   "e84b3f00f96165ca36ce600ab84c724716fc17820ec2e2e3b3a1c4f6d28ce72c",
   "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption",
-  "slug_ibm_eyes_30_billion_quantum_business"
+  "slug_ibm_eyes_30_billion_quantum_business",
+  "04a7fa8c539cb096096eb4548eb896a2977762ecde4c6d9eece48d1a724ccb9c",
+  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
+  "slug_cloudflare_stop_its_1111_dns_service",
+  "7aad24c779209caa7e0e543055746247efbd15dcc65a4bb6a64e9943bb0b358a",
+  "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure",
+  "slug_authorities_dismantle_chaos_ransomware_infrastructure",
+  "5b6aee217180bf1a0c6f6616d5149f37b17ca305e99f34cb90a735068ff6169d",
+  "https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root",
+  "slug_pass_hash_unauthenticated_root_xiaomi_mi",
+  "CVE_CVE-2018-14010"
 ]
