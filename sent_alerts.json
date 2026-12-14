@@ -1,14 +1,4 @@
 [
-  "https://cybersecuritynews.com/splunk-patches-vulnerabilities",
-  "slug_splunk_patches_critical_99_rce_authentication",
-  "CVE_CVE-2026-131253",
-  "CVE_CVE-2026-76535",
-  "dcfa8134ceac9ad36d391ec751f393f616b6754a914d8ab0001a06e1984a476f",
-  "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-  "slug_php_fixes_7_critical_including_bugs",
-  "CVE_CVE-2026-115560",
-  "a03a64540c0ef47a3e55e9b01b655b499e2d079c621bacc46440a76dafa47716",
-  "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs",
   "slug_php_security_updates_fix_18_including",
   "9c40ece8f8e17d762725901689626e65a167738852f38092777be071e272e7aa",
   "https://cybersecuritynews.com/vmware-vcenter-authentication-bypass",
@@ -998,5 +988,15 @@
   "5b6aee217180bf1a0c6f6616d5149f37b17ca305e99f34cb90a735068ff6169d",
   "https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root",
   "slug_pass_hash_unauthenticated_root_xiaomi_mi",
-  "CVE_CVE-2018-14010"
+  "CVE_CVE-2018-14010",
+  "bb6442c8551b53fa3a65fb82a061da41a27cc5adf27d49ea619e3209e9bfa3b5",
+  "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+  "slug_avant_data_breach_impacts_close_11",
+  "faf1412add842a70fe5a3f5b4532272f0b1b7a33d38c0a091eb7445ca19e8cb6",
+  "https://www.vulncheck.com/blog/java4shell",
+  "slug_java4shell_cve2026114938_fine_i_guess_well",
+  "CVE_CVE-2026-114938",
+  "22fcb5e832ea94fe863cc3f792222ed3a4e65e6ea3c65f710d1b42b73d543269",
+  "https://gbhackers.com/deploy-shadowwraith-and-frostystash-malware",
+  "slug_russian_hackers_deploy_shadowwraith_frostystash_malware"
 ]
