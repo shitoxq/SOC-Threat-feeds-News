@@ -1,13 +1,4 @@
 [
-  "slug_php_security_updates_fix_18_including",
-  "9c40ece8f8e17d762725901689626e65a167738852f38092777be071e272e7aa",
-  "https://cybersecuritynews.com/vmware-vcenter-authentication-bypass",
-  "slug_critical_vmware_vcenter_let_hackers_bypass",
-  "CVE_CVE-2026-123890",
-  "ea8cebf5d32bea67ec9b45b3a9488b797cb92985bc8d0d0052450b1cd7b841d3",
-  "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
-  "slug_phpaftershell_explained_how_hackers_could_turn",
-  "CVE_CVE-2026-126714",
   "3c83563b2f3b61138cc9aa60f94c59a051ccbf84e696746f988aa398901f1d85",
   "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data",
   "slug_transport_london_breach_exposes_265000_oyster",
@@ -998,5 +989,14 @@
   "CVE_CVE-2026-114938",
   "22fcb5e832ea94fe863cc3f792222ed3a4e65e6ea3c65f710d1b42b73d543269",
   "https://gbhackers.com/deploy-shadowwraith-and-frostystash-malware",
-  "slug_russian_hackers_deploy_shadowwraith_frostystash_malware"
+  "slug_russian_hackers_deploy_shadowwraith_frostystash_malware",
+  "61c2d53483995818eb8f66d8bd9710825cc3ef5fc3f6bda58cf7467b9b83e9f9",
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+  "slug_mitel_issues_revised_micollab_hardening_script",
+  "bbb5f9d765aee0325026069458ba7003c68d139d44eafbd38b371cd435d48e35",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues",
+  "slug_microsoft_releases_emergency_fix_windows_bluetooth",
+  "d45b8e88ebacf164f5e4fce914d11d189a6b8e58a897d9baa81f637d7967df3f",
+  "https://cybersecuritynews.com/10-leading-soar-tools-for-financial-services-in-2027-power-rankings",
+  "slug_10_leading_soar_tools_financial_services"
 ]
