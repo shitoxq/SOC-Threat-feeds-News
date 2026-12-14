@@ -1,13 +1,4 @@
 [
-  "3c83563b2f3b61138cc9aa60f94c59a051ccbf84e696746f988aa398901f1d85",
-  "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data",
-  "slug_transport_london_breach_exposes_265000_oyster",
-  "823a2e0f479c84eba5105779e9c76efb278d0049caa8883ee73fb7e6c0762071",
-  "https://cybersecuritynews.com/criminal-ip-launches-aitem-to-connect-asset-discovery-with-ai-powered-exposure-management",
-  "slug_criminal_ip_launches_aitem_connect_asset",
-  "cc7a5715391457a2474f1dad0012251c9585ac7b4704d92ad465acd473d4704f",
-  "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
-  "slug_threatsday_gpt62_jailbreak_bubbleloader_png_malware",
   "0c4021ed0cdc2b771b03b92a5b005fdf2e67d608934ca5bd782bf933ef107379",
   "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers",
   "slug_hackers_steal_data_16_million_sbc",
@@ -998,5 +989,14 @@
   "slug_microsoft_releases_emergency_fix_windows_bluetooth",
   "d45b8e88ebacf164f5e4fce914d11d189a6b8e58a897d9baa81f637d7967df3f",
   "https://cybersecuritynews.com/10-leading-soar-tools-for-financial-services-in-2027-power-rankings",
-  "slug_10_leading_soar_tools_financial_services"
+  "slug_10_leading_soar_tools_financial_services",
+  "dfe1632f6631d0b22e7902ea7ae6039ee45afcd9b5d03da8b82eca042bb82b75",
+  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+  "slug_researchers_identify_kryptos_logic_supplier_zerodays",
+  "0f408e0e4b01e5d43db42953bc2340146337cfd0f04c7e33c924178cf3261b39",
+  "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails",
+  "slug_microsoft_365_let_hackers_spoof_100",
+  "c5b0a7a1cdb6f5be190afb18fb2c47d78b20a1cc12ff1e70eda42885ddddced7",
+  "https://cybersecuritynews.com/sanctioned-cryptomus",
+  "slug_sanctioned_cryptomus_builds_botnetlike_network_automatically"
 ]
