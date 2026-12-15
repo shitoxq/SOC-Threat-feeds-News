@@ -1,13 +1,4 @@
 [
-  "0c4021ed0cdc2b771b03b92a5b005fdf2e67d608934ca5bd782bf933ef107379",
-  "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers",
-  "slug_hackers_steal_data_16_million_sbc",
-  "59abdd6bc9b66821f617d03820a8e70a59ddf16e417a0ca1fc2174eabcfdd587",
-  "https://cybersecuritynews.com/badbox-3-0-malware",
-  "slug_badbox_30_malware_infects_android_tv",
-  "63edce0941e0edb0a008ee05ffa1dfd8557531a968d9f5798bd55c0b3ce04d88",
-  "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-  "slug_critical_vmware_vcenter_zeroday_lets_network",
   "94b6abb9d2c301cd64f436ea2a3d228e450be38c7b540fd3909383940b838ccf",
   "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september",
   "slug_vmware_patches_vcenter_zeroday_exploited_attacks",
@@ -998,5 +989,14 @@
   "slug_microsoft_365_let_hackers_spoof_100",
   "c5b0a7a1cdb6f5be190afb18fb2c47d78b20a1cc12ff1e70eda42885ddddced7",
   "https://cybersecuritynews.com/sanctioned-cryptomus",
-  "slug_sanctioned_cryptomus_builds_botnetlike_network_automatically"
+  "slug_sanctioned_cryptomus_builds_botnetlike_network_automatically",
+  "89f4fff0c56d76b67676dbf4cd17bf9095d25dd081ac90a04c692d8d666acdf8",
+  "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+  "slug_microsoft_365_let_attackers_spoof_over",
+  "10191d5734cea8cb399f0ba78dd445e9d564b9f52a2d3de6b581843786bd07da",
+  "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info",
+  "slug_barnes_amp_noble_discloses_data_breach",
+  "169ae6acd2979a854964f0c6403316fdb0402848a3a16fa4173128f52ff1ceb1",
+  "https://cybersecuritynews.com/10-leading-microsoft-sentinel-alternatives-for-2027-power-rankings",
+  "slug_10_leading_microsoft_sentinel_alternatives_2027"
 ]
