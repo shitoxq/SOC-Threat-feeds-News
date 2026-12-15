@@ -1,13 +1,4 @@
 [
-  "3f0cae6c7721af8aa66c77a2d5e29d931e21f306e875ba2694cdccae841f0982",
-  "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft",
-  "slug_five_warning_signs_ransomware_breach_before",
-  "52fb495ea1e2d470ce5aabc43b8e1464b7ba90645a1d4010a07051d7b82aa688",
-  "https://cybersecuritynews.com/ai-assisted-powershell",
-  "slug_hackers_use_aiassisted_powershell_toolkit_41",
-  "c7b209f2aed89407eb0e30e59fe706dfcf15164ad089b4177ac11b5e2ba6ddd0",
-  "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-  "slug_linux_kvm_cve202699312_lets_guest_vms",
   "CVE_CVE-2026-99312",
   "c5a74bf61689c064f049e4324551b2bbbb04644e71a9032947f8d6a37ba82796",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-now-automatically-installs-windows-11-26h2-on-personal-and-unmanaged-pcs",
@@ -998,5 +989,14 @@
   "slug_hackers_poison_popup_maker_plugin_feed",
   "69b342848c5d257b7cde3b7999a81d83720faf78ccdd355f6092d307196d6972",
   "https://cybersecuritynews.com/microsoft-365-softseal-flaw",
-  "slug_microsoft_365_softseal_lets_hackers_spoof"
+  "slug_microsoft_365_softseal_lets_hackers_spoof",
+  "4697d64897f313bef5b501c9340fe28b53900dfd68bb47c215028526c23be64c",
+  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "slug_bex_supply_chain_attack_dumps_production",
+  "bcf8c83f3ddda0cbf97b587a2095b8ee55936fdad716b2e465da4d31d7526d6f",
+  "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+  "slug_aipowered_attack_hijacked_deutz_serdia_updates",
+  "333ff6613b5bd838a48ea6422d3432498ab34a477162e7251514593917385429",
+  "https://cybersecuritynews.com/171-fake-github-repositories",
+  "slug_hackers_create_171_fake_github_repositories"
 ]
