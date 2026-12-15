@@ -1,13 +1,4 @@
 [
-  "94b6abb9d2c301cd64f436ea2a3d228e450be38c7b540fd3909383940b838ccf",
-  "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september",
-  "slug_vmware_patches_vcenter_zeroday_exploited_attacks",
-  "de625eaae38a4faa67452de62497e994a6affafea58865f6dcebb3c637282c34",
-  "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt",
-  "slug_newly_patched_vmware_vcenter_exploited_zeroday",
-  "e40617893cabf092a419255ae36022015317a5fc469ec227aec29b8e1902d5dd",
-  "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html",
-  "slug_romulus_clickfix_attacks_deliver_rat_that",
   "3f0cae6c7721af8aa66c77a2d5e29d931e21f306e875ba2694cdccae841f0982",
   "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft",
   "slug_five_warning_signs_ransomware_breach_before",
@@ -998,5 +989,14 @@
   "slug_barnes_amp_noble_discloses_data_breach",
   "169ae6acd2979a854964f0c6403316fdb0402848a3a16fa4173128f52ff1ceb1",
   "https://cybersecuritynews.com/10-leading-microsoft-sentinel-alternatives-for-2027-power-rankings",
-  "slug_10_leading_microsoft_sentinel_alternatives_2027"
+  "slug_10_leading_microsoft_sentinel_alternatives_2027",
+  "8c8f2f3fb2bf405bf19f5661489c7080e0e60f449f708dc0c30cecab51034d2a",
+  "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+  "slug_police_seize_over_300_servers_domains",
+  "476bc72df5865c9622c27e7512b841f7814576eb8a12a79ef47022a66d518c37",
+  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
+  "slug_hackers_poison_popup_maker_plugin_feed",
+  "69b342848c5d257b7cde3b7999a81d83720faf78ccdd355f6092d307196d6972",
+  "https://cybersecuritynews.com/microsoft-365-softseal-flaw",
+  "slug_microsoft_365_softseal_lets_hackers_spoof"
 ]
