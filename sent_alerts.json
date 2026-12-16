@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-  "slug_whatsapp_patches_3_security_including_android",
-  "CVE_CVE-2026-23871",
-  "6ac4c079c01f11167285aaf0b1c5b92c2b34cb88aa5e2643af62e273da138011",
-  "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info",
-  "slug_vendor_data_breach_exposes_chase_visa",
-  "1ce0e23cb1c30f5381e14450f949fb48f9292fbae99963e9565e03599c7dba74",
-  "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit",
-  "slug_other_news_norwegian_energy_firm_cyberattacks",
   "823ccfebdf7ab435a089b021ac132d119d229a228734cd2854f6bbf65dbf5945",
   "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
   "slug_sonicwall_warns_gen_6_firewalls_wonx27t",
@@ -998,5 +989,14 @@
   "slug_microsoft_fixes_windows_hello_issues_caused",
   "1150d8e79625337cda49c93be81a67ba8a40121bfaec2046d02f03a007762277",
   "https://cybersecuritynews.com/firewall-solutions-for-startups-2027",
-  "slug_firewall_solutions_startups_10_leading_options"
+  "slug_firewall_solutions_startups_10_leading_options",
+  "25fccf9df3fabbff63b66e4a3c6b770b59f1236be2b99f50f873d6c73f148dd1",
+  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+  "slug_two_redis_engineersx27_github_accounts_hijacked",
+  "cb1f02828cd5bd7572f8689fd9c0ee9c4eb81d071c4b0fc9be27cc50a9d21643",
+  "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks",
+  "slug_cisa_ransomware_gangs_now_exploiting_vmware",
+  "c69be4079c1efb081d644e397857a467e80c603384d1a0b6287db45a5bf95edf",
+  "https://cybersecuritynews.com/hackers-target-russian-arms-makers",
+  "slug_hackers_target_russian_arms_makers_soldiers"
 ]
