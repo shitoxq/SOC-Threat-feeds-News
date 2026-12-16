@@ -1,14 +1,4 @@
 [
-  "slug_hackers_exploit_critical_vmware_cisco_apache",
-  "CVE_CVE-2026-129448",
-  "d6701e70db092b15d1b97f79fc8f2496b6ec6cce70eafc70574708670c63a5b2",
-  "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132057-update-released-with-28-changes-and-fixes",
-  "slug_windows_11_kb5132057_update_released_28",
-  "05979729c6eb47d0a0e21eff5e6dd793c24b2f233b9ccb978fb9a75b1ca9f4f7",
-  "https://cybersecuritynews.com/legitimate-vpn-software",
-  "slug_hackers_turn_legitimate_vpn_software_into",
-  "3b426a1ae4872b68d25bbba331a65da5910e737396686526cdd4f211ec3c5161",
-  "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
   "slug_gnupg_warns_critical_gpgme_could_expose",
   "CVE_CVE-2026-129975",
   "e972e8964cf86a8a3da1d0283c1cc3b032b171a5be12aaf4553aa773605b27f9",
@@ -998,5 +988,15 @@
   "f007d5da2a05e429c0689146a4635fe272346fa9797cbb4d198d25b24c311932",
   "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack",
   "slug_recently_patched_fortiweb_vulnerability_comes_under",
-  "CVE_CVE-2026-142383"
+  "CVE_CVE-2026-142383",
+  "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "slug_cisco_discloses_actively_exploited_cvss_100",
+  "CVE_CVE-2026-131524",
+  "11522edfc52e6435ffb1c2573eb0dfbf5481caaa99b6b91dd729df1de92b9907",
+  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details",
+  "slug_hostelworld_data_breach_exposes_guest_bookings",
+  "7c40aa2f4a11b837b4de8f99ba2aef43f0c13201c069bf7b6e3e036bdeb3e4d2",
+  "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu",
+  "slug_oracle_patches_797_vulnerabilities_december_2026"
 ]
