@@ -1,14 +1,4 @@
 [
-  "slug_hackers_exploit_critical_cisco_expressway_breach",
-  "CVE_CVE-2026-76466",
-  "0bac7f269a924e7246723274609732d124b694f79cf7936fce3000e9e0096923",
-  "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data",
-  "slug_bell_canada_says_x27agenticx27_hacker_stole",
-  "7da05b7d10eacd7620c5cd246af8d8f90514d05346ee8d332cdd9d739ac843dd",
-  "https://cybersecuritynews.com/critical-apache-tomcat-flaw",
-  "slug_critical_apache_tomcat_lets_remote_attackers",
-  "CVE_CVE-2026-133325",
-  "b44c0a854e15b1852d0ece8a64e0acd1db9eb19271c34c1eeef276701d27db06",
   "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
   "slug_whatsapp_patches_3_security_including_android",
   "CVE_CVE-2026-23871",
@@ -998,5 +988,15 @@
   "slug_phishing_kit_hijacks_2800_microsoft_365",
   "50f5b6b8d32a2a10c3d6cb258b600a50e6415cf253d8073de6902c6dead46343",
   "https://cybersecuritynews.com/virtualbox-7-2-24-update",
-  "slug_oracle_virtualbox_7224_released_fixes_security"
+  "slug_oracle_virtualbox_7224_released_fixes_security",
+  "060ccb7239dabcea1159c1f9e5fd7867d3641852a8d7104b5d53ece813fb9f39",
+  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+  "slug_gitlab_patches_critical_exiftool_that_could",
+  "CVE_CVE-2026-151084",
+  "afd732399c1ceb7471f617d3d57941a74b5e19c295d039af03d61f11c578cc3c",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates",
+  "slug_microsoft_fixes_windows_hello_issues_caused",
+  "1150d8e79625337cda49c93be81a67ba8a40121bfaec2046d02f03a007762277",
+  "https://cybersecuritynews.com/firewall-solutions-for-startups-2027",
+  "slug_firewall_solutions_startups_10_leading_options"
 ]
