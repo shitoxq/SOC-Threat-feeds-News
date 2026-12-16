@@ -1,15 +1,4 @@
 [
-  "823ccfebdf7ab435a089b021ac132d119d229a228734cd2854f6bbf65dbf5945",
-  "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-  "slug_sonicwall_warns_gen_6_firewalls_wonx27t",
-  "64a50c668fe35c31ab1c22f726be4f1764057ca93d702a2850b0746c4699be65",
-  "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws",
-  "slug_f5_releases_emergency_patches_critical_bigip",
-  "d131419aa599d4c75362acf3e454cd35b3703a2bdc52846808556a80dea98570",
-  "https://cybersecuritynews.com/critical-f5-big-ip-vulnerabilities",
-  "slug_6_critical_f5_bigip_vulnerabilities_could",
-  "552b60cb29a0722aae4ac33a120683a38e43ab0877860e0b1d05f566e283f830",
-  "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
   "slug_hackers_exploit_critical_vmware_cisco_apache",
   "CVE_CVE-2026-129448",
   "d6701e70db092b15d1b97f79fc8f2496b6ec6cce70eafc70574708670c63a5b2",
@@ -998,5 +987,16 @@
   "slug_cisa_ransomware_gangs_now_exploiting_vmware",
   "c69be4079c1efb081d644e397857a467e80c603384d1a0b6287db45a5bf95edf",
   "https://cybersecuritynews.com/hackers-target-russian-arms-makers",
-  "slug_hackers_target_russian_arms_makers_soldiers"
+  "slug_hackers_target_russian_arms_makers_soldiers",
+  "9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "slug_new_linux_x27dirty_wrapx27_exploit_lets",
+  "CVE_CVE-2026-145930",
+  "c9aff83086926d7794530766d6bf032c6085fc87a8a158d7525a37c2b3ab34ae",
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+  "slug_cisco_warns_max_severity_asa_ftd",
+  "f007d5da2a05e429c0689146a4635fe272346fa9797cbb4d198d25b24c311932",
+  "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack",
+  "slug_recently_patched_fortiweb_vulnerability_comes_under",
+  "CVE_CVE-2026-142383"
 ]
