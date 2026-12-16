@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-99312",
-  "c5a74bf61689c064f049e4324551b2bbbb04644e71a9032947f8d6a37ba82796",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-now-automatically-installs-windows-11-26h2-on-personal-and-unmanaged-pcs",
-  "slug_microsoft_now_automatically_installs_windows_11",
-  "2b4a78c5639e7b5e66e217b741f1e4d72b37b1c1153ac1db19cfafb15cac6ff9",
-  "https://cybersecuritynews.com/fake-gta-6-pc-launchers",
-  "slug_hackers_use_355_domains_spread_fake",
-  "0b4042589720c6043be8f15212c3ff02caceb4eb28c9f2695b0c55d4e8beacbc",
-  "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
   "slug_bazuka_android_malware_uses_fake_screen",
   "087ffc09c10626b8f7985b10bad1e317ba5b4ce9d15ae433daad1229817ffaa9",
   "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server",
@@ -998,5 +989,14 @@
   "slug_aipowered_attack_hijacked_deutz_serdia_updates",
   "333ff6613b5bd838a48ea6422d3432498ab34a477162e7251514593917385429",
   "https://cybersecuritynews.com/171-fake-github-repositories",
-  "slug_hackers_create_171_fake_github_repositories"
+  "slug_hackers_create_171_fake_github_repositories",
+  "d4fc128c885de35c35c481d3d602d064adacba4f78c30dd9ff2882b27e0ed5c5",
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "slug_apple_ios_273_brings_back_icloud",
+  "73a16a05118eaec89ce6dee188443be6260f034ae215026aadbd6abd0d2e582e",
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
+  "slug_hackers_breach_redsys_payment_gateway_500000",
+  "d55b7e91ecb618d4bde2eec3ae8c89a0531b698af2e1a2ea76e335982552db4b",
+  "https://cybersecuritynews.com/trezor-shipping-data-breach",
+  "slug_trezor_confirms_shipping_partner_data_breach"
 ]
