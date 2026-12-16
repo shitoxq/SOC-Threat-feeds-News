@@ -1,13 +1,4 @@
 [
-  "slug_bazuka_android_malware_uses_fake_screen",
-  "087ffc09c10626b8f7985b10bad1e317ba5b4ce9d15ae433daad1229817ffaa9",
-  "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server",
-  "slug_hackers_use_autonomous_ai_tool_cairn",
-  "c24c233392863517f2ed5c3c50d265ed82ac6632da5b30af066cbe1fd3ddfd82",
-  "https://cybersecuritynews.com/microsoft-attachment-upload-failures",
-  "slug_microsoft_investigates_attachment_upload_failures_new",
-  "c99f552cbbef77a02904205c80d2b25fb655679f47a756e545a2bb4d820d35fe",
-  "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
   "slug_hackers_exploit_critical_cisco_expressway_breach",
   "CVE_CVE-2026-76466",
   "0bac7f269a924e7246723274609732d124b694f79cf7936fce3000e9e0096923",
@@ -998,5 +989,14 @@
   "slug_hackers_breach_redsys_payment_gateway_500000",
   "d55b7e91ecb618d4bde2eec3ae8c89a0531b698af2e1a2ea76e335982552db4b",
   "https://cybersecuritynews.com/trezor-shipping-data-breach",
-  "slug_trezor_confirms_shipping_partner_data_breach"
+  "slug_trezor_confirms_shipping_partner_data_breach",
+  "b1149635f405707a10095fc357e47a8b21b82fd38537842a7f1d0bb5720e5594",
+  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "slug_2026_cyber_threat_trends_no_soc",
+  "0d6e65a4141c6e6094eb7c8b1feade45237c8b5a0534aa705f75152c5137b08a",
+  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds",
+  "slug_phishing_kit_hijacks_2800_microsoft_365",
+  "50f5b6b8d32a2a10c3d6cb258b600a50e6415cf253d8073de6902c6dead46343",
+  "https://cybersecuritynews.com/virtualbox-7-2-24-update",
+  "slug_oracle_virtualbox_7224_released_fixes_security"
 ]
