@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-  "slug_researchers_demonstrate_ghostscript_sandboxescape_rce_via",
-  "55b1f425f0e6c87ea584fb38210f4267655ff33d8bfdf6bdde9538f3f5a67009",
-  "https://cybersecuritynews.com/upload2shell-flaw",
-  "slug_hackers_could_execute_commands_wordpress_email",
-  "CVE_CVE-2026-125396",
-  "c2cce02efbf63d2b99ae584e3f9c6ebb025e2d4d2ee3a5e255f6617a8b40e352",
-  "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services",
-  "slug_european_commission_confirms_aiassisted_cyberattack_disrupted",
   "c0a6118942d1754a835429090ea705c9ff44c96bcd39dc344476297b3bf08cc0",
   "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw",
   "slug_hackers_exploit_microsoft_entra_connect_health",
@@ -998,5 +989,14 @@
   "slug_php_patches_five_critical_including_two",
   "c364de36a41d09c74078832aea026824fb32962fb40ede2d0f8146fb274e6566",
   "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy",
-  "slug_ftc_seeks_1_billion_google_settlement"
+  "slug_ftc_seeks_1_billion_google_settlement",
+  "63680ff5e096b1698ebf2ac94648badc2faf3d6a329723f6e1ac52e105801490",
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "slug_ai_agents_fortune_500_firms_download",
+  "7de5c7f9a180fc8d08b5e3e880cd4d455f1b4e0f790b12b3a4cb5bede511297e",
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
+  "slug_php_fixes_two_critical_rce_apache",
+  "0b6c250ac6d5e6323e03304cd4dd4f9da4f62af99b956696e0e57ff583f97352",
+  "https://cybersecuritynews.com/16-coding-extensions",
+  "slug_hackers_hide_malware_16_coding_extensions"
 ]
