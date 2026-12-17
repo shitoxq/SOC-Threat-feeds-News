@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-  "slug_attackersx27_ai_agents_found_zeroday_medicalimaging",
-  "c2801d1f674464d87baa7fcca643fa625707809307139cfab3607dd71b414069",
-  "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database",
-  "slug_fbi_reportedly_hacked_again_this_time",
-  "2ac19622335dbd7a3c4accf67a9fea784d1cabebcadcb938bf33be1b950ff8f7",
-  "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day",
-  "slug_amazon_chinalinked_hackers_ai_agents_exploited",
-  "18d4ac8f8ecac5a742c8886688eca44bed7b8eaec48f5fc67aa3918dccc1f4e0",
   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "slug_active_exploitation_sap_netweaver_cve202542884",
   "CVE_CVE-2025-42884",
@@ -998,5 +989,14 @@
   "slug_us_justice_department_confirms_cyberattack_amid",
   "d76c8d5a0ac162efd7900ca6e5482c569c8374648ca6522ca1e8917dea1172b4",
   "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027",
-  "slug_59_million_sandbox_analyses_reveal_5"
+  "slug_59_million_sandbox_analyses_reveal_5",
+  "2d18873c0a8c1d40c6cdd42829a63a0b6a0c9007f47c9c4521c97ce4f7530539",
+  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+  "slug_new_pendlock_rust_backdoor_runs_only",
+  "f9e24827a471ee74c9646a99c9afba83a9af58859b1a51a8ba5f813e261965ba",
+  "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers",
+  "slug_luxury_watchmaker_omega_discloses_data_breach",
+  "b8ae94634d9d2f36c98e905d2852a9235e0b8f226b8d38aa177b23ed596ba1ec",
+  "https://cybersecuritynews.com/redis-github-accounts-compromised",
+  "slug_hackers_compromise_two_redis_github_accounts"
 ]
