@@ -1,13 +1,4 @@
 [
-  "slug_gnupg_warns_critical_gpgme_could_expose",
-  "CVE_CVE-2026-129975",
-  "e972e8964cf86a8a3da1d0283c1cc3b032b171a5be12aaf4553aa773605b27f9",
-  "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests",
-  "slug_badbox_botnet_returns_recordbreaking_40_billion",
-  "848f21a0df98dc1cd8558a893da1688d66d01f07179a22b54ea787f4d9a14c11",
-  "https://cybersecuritynews.com/crowdstrike-to-acquire-zscaler",
-  "slug_crowdstrike_talks_acquire_zscaler_one_biggest",
-  "31de93106fde76af067132c2074f35816b81b1994667613fd946e222261ea799",
   "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
   "slug_attackersx27_ai_agents_found_zeroday_medicalimaging",
   "c2801d1f674464d87baa7fcca643fa625707809307139cfab3607dd71b414069",
@@ -998,5 +989,14 @@
   "slug_hostelworld_data_breach_exposes_guest_bookings",
   "7c40aa2f4a11b837b4de8f99ba2aef43f0c13201c069bf7b6e3e036bdeb3e4d2",
   "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu",
-  "slug_oracle_patches_797_vulnerabilities_december_2026"
+  "slug_oracle_patches_797_vulnerabilities_december_2026",
+  "a55e01e3a2a41ea8a86e6d4dea3b834bdb703c208eaa26275333b0f046ff60ba",
+  "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "slug_germany_sends_security_alerts_keenaduinfected_android",
+  "6ebcee1a0fc3ec8a86708ef0b36545c5ccbbeb50db193c738a6db82d0adb5614",
+  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+  "slug_us_justice_department_confirms_cyberattack_amid",
+  "d76c8d5a0ac162efd7900ca6e5482c569c8374648ca6522ca1e8917dea1172b4",
+  "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027",
+  "slug_59_million_sandbox_analyses_reveal_5"
 ]
