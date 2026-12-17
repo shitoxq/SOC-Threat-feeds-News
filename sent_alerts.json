@@ -1,14 +1,4 @@
 [
-  "3f3621acc381dab2e6cfd3098bbc0ed199d5547714f22bd6ad9d385afa245efd",
-  "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says",
-  "slug_fbi_investigating_apparent_hack_its_key",
-  "9b8412e706a0de534e636bbdcb076f8e8945e07a74a044a25222deb2803c3954",
-  "https://www.vulncheck.com/blog/recognition-signals-how-security-teams-are-changing",
-  "slug_what_this_years_recognition_signals_about",
-  "59730e2407b364de01a7249da986087d56b93894626ea4f6f58a09e1f487420d",
-  "https://ipurple.team/2026/09/09/windows-security-center",
-  "slug_windows_security_center",
-  "a3c63e958cb92eef3df0aa513c9e2bcc89f1a4d836647a4f3bac9eefc4d8cd48",
   "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
   "slug_researchers_demonstrate_ghostscript_sandboxescape_rce_via",
   "55b1f425f0e6c87ea584fb38210f4267655ff33d8bfdf6bdde9538f3f5a67009",
@@ -998,5 +988,15 @@
   "slug_hackers_exploit_critical_fortiweb_create_rogue",
   "de8c395d8c9bb5522259fc8726c1cd2aab02f9b73c3931bb605b5d003c824ed6",
   "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day",
-  "slug_gemini_titanium_uncovers_100_zeroday_vulnerabilities"
+  "slug_gemini_titanium_uncovers_100_zeroday_vulnerabilities",
+  "18d4ac8f8ecac5a742c8886688eca44bed7b8eaec48f5fc67aa3918dccc1f4e0",
+  "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+  "slug_active_exploitation_apple_multiple_products_cve202232793",
+  "CVE_CVE-2022-32793",
+  "c833047ec9875b4745e03df7054c06c6e22bd71e3932bc77a7220594dc3ed3f0",
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "slug_php_patches_five_critical_including_two",
+  "c364de36a41d09c74078832aea026824fb32962fb40ede2d0f8146fb274e6566",
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy",
+  "slug_ftc_seeks_1_billion_google_settlement"
 ]
