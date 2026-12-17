@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-123637",
-  "64b20ec1d532f296fe6f0fffb42fec5052f08b70cbe8a8abf5000f036c5ebed1",
-  "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach",
-  "slug_cleverbridge_warns_hackers_stole_credit_card",
-  "2e79b69cd682f6e6f27b5af9e7453688b46793e213070e5c7a3d25e0844baf39",
-  "https://cybersecuritynews.com/virustotal-ransomware-detection",
-  "slug_virustotals_new_ransomware_detection_catches_malware",
-  "43a227e871d32a13c682d4ea34ae41eef2fcee8fbf892d6bdc155e42aa68a1cb",
-  "https://www.vulncheck.com/blog/exploitation-targeting-node-red",
   "slug_exploitation_targeting_nodered_tool_embedded_ics",
   "CVE_CVE-2026-58115",
   "fc690aee93bd492c13e7ad88f12fc6e9527a86fd1930cd619880aa587a90fde0",
@@ -998,5 +989,14 @@
   "slug_germany_sends_android_device_alerts_keenadu",
   "12285b57948ad940670eca5eb11227167bc3baafd8d8480d7f0f46c8aad092a2",
   "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed",
-  "slug_redis_development_systems_hacked_customer_data"
+  "slug_redis_development_systems_hacked_customer_data",
+  "af1fcb95c075e1327ce739e6ae6852dbdcf97ebc0002e9faec9323587539c3f4",
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "slug_critical_nodejs_26_jsonparse_could_allow",
+  "6e210f6f67ae35f7f3d9974ef06f5a9140762559dc0786ecc149b5bd3e6bc72f",
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
+  "slug_bookingcom_warns_thirdparty_breach_exposing_id",
+  "090463151c86160d40edf3682393f6b4e0d1cab1e33b04343890e1976e75752b",
+  "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability",
+  "slug_us_justice_department_reportedly_hacked_via"
 ]
