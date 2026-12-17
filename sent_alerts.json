@@ -1,13 +1,4 @@
 [
-  "c0a6118942d1754a835429090ea705c9ff44c96bcd39dc344476297b3bf08cc0",
-  "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw",
-  "slug_hackers_exploit_microsoft_entra_connect_health",
-  "c61d6923c6958ca1a6fe11279e2797c37e8b32fe2453521e185371dbc69c31d1",
-  "https://www.vulncheck.com/blog/fortigate-firmware-clienthello",
-  "slug_identifying_fortigate_firmware_from_single_clienthelloabout",
-  "bdeee7888de05c4d0d85be5ca67e9ea965c0cfd008afdee53a75c52e19472b42",
-  "https://gbhackers.com/critical-f5-big-ip-stack-buffer-overflow-flaw",
-  "slug_critical_f5_bigip_stack_buffer_overflow",
   "CVE_CVE-2026-123637",
   "64b20ec1d532f296fe6f0fffb42fec5052f08b70cbe8a8abf5000f036c5ebed1",
   "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach",
@@ -998,5 +989,14 @@
   "slug_php_fixes_two_critical_rce_apache",
   "0b6c250ac6d5e6323e03304cd4dd4f9da4f62af99b956696e0e57ff583f97352",
   "https://cybersecuritynews.com/16-coding-extensions",
-  "slug_hackers_hide_malware_16_coding_extensions"
+  "slug_hackers_hide_malware_16_coding_extensions",
+  "68173a704666bd3a12dd5eb2a70239bd6fca20573584c032eab7435151cb97e6",
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "slug_candirulinked_wechat_exploit_enabled_zeroclick_code",
+  "78819e1498b8cdbc93ff67335c80f6a51e50d043dba0801f07ed33babf1d1e47",
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
+  "slug_germany_sends_android_device_alerts_keenadu",
+  "12285b57948ad940670eca5eb11227167bc3baafd8d8480d7f0f46c8aad092a2",
+  "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed",
+  "slug_redis_development_systems_hacked_customer_data"
 ]
