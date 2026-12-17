@@ -1,13 +1,4 @@
 [
-  "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "slug_active_exploitation_sap_netweaver_cve202542884",
-  "CVE_CVE-2025-42884",
-  "9ca347eca23a18a62d23140911a5715786f41127cc304502646056f44201b3c5",
-  "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data",
-  "slug_microsoft_entra_connect_health_exploited_steal",
-  "fd55c66825acffbd3b54c602e70d09616c377c6e0d0862dde655776e65a4ac9f",
-  "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million",
-  "slug_sbc_medical_group_data_breach_impacts",
   "3f3621acc381dab2e6cfd3098bbc0ed199d5547714f22bd6ad9d385afa245efd",
   "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says",
   "slug_fbi_investigating_apparent_hack_its_key",
@@ -998,5 +989,14 @@
   "slug_luxury_watchmaker_omega_discloses_data_breach",
   "b8ae94634d9d2f36c98e905d2852a9235e0b8f226b8d38aa177b23ed596ba1ec",
   "https://cybersecuritynews.com/redis-github-accounts-compromised",
-  "slug_hackers_compromise_two_redis_github_accounts"
+  "slug_hackers_compromise_two_redis_github_accounts",
+  "708f0d816b50c7409ac7476f65ed96ead31eeb3f0f971e0ef5ed2d8d2e044cd5",
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "slug_drupal_warns_actively_exploited_critical_jsonapi",
+  "cb98bfd5adad041d918279a442864edb8c59a36caecd91a2c8a37fe17b899b98",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts",
+  "slug_hackers_exploit_critical_fortiweb_create_rogue",
+  "de8c395d8c9bb5522259fc8726c1cd2aab02f9b73c3931bb605b5d003c824ed6",
+  "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day",
+  "slug_gemini_titanium_uncovers_100_zeroday_vulnerabilities"
 ]
