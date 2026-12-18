@@ -1,13 +1,4 @@
 [
-  "4e31867fcf6f7c84838e390810a80ebb680b1871cea52dbe88aede73005796e6",
-  "https://www.vulncheck.com/blog/integrity-technology-group-advisory",
-  "slug_expanding_visibility_into_chinese_governmentlinked_cyber",
-  "7045228caaf2fad4434c3a923cf6b055207c5c5bc64ee3ff201efc51bc707b9c",
-  "https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies",
-  "slug_googles_semantic_governance_policies_can_block",
-  "ccc11eebb8ec70bcfacc68562e56ccda4476a20c51fd65ab9cfc19809a7a8e69",
-  "https://ipurple.team/2026/08/24/text-template",
-  "slug_text_template",
   "66af9006c5e3cf3f1354d113d57d186fedc5c51d5eef9dba83dd20f86b7b90b1",
   "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited",
   "slug_cisa_flags_critical_cisco_rce_actively",
@@ -998,5 +989,14 @@
   "f40ccacb264bd162be57531dbc3becb67d84ed08a1d2caef8bb6eea3911f1550",
   "https://cybersecuritynews.com/critical-drupal-flaw-expose",
   "slug_hackers_exploit_critical_drupal_expose_private",
-  "CVE_CVE-2026-154269"
+  "CVE_CVE-2026-154269",
+  "5a1980c1988ffc52f923f84c9e692617bafae65cb7c96845d761a914334359dc",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "slug_hackers_exploit_two_more_acronis_backup",
+  "c114c2875fad55be9317047ac5b89375b0bee27e7065858b078580d409929014",
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
+  "slug_1password_links_november_security_breach_fake",
+  "dbf7f4c714a32de1a2791130d970c9671893225ce3447949b03e57d2fac2a313",
+  "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people",
+  "slug_abbott_data_breach_reportedly_impacts_145"
 ]
