@@ -1,14 +1,4 @@
 [
-  "slug_hackers_hide_revstealer_malware_fake_claude",
-  "a75fd36abba0068884a2947b988146ee3b4b275e95cdaa2368a6bb4dda72d713",
-  "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-  "slug_weekly_recap_vmware_0day_java4shell_nginx2root",
-  "a0de9d3c092a62fb4ff38ac8ccc3d2e584f3f95bce1a788b6d95edf0308e1442",
-  "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials",
-  "slug_microsoft_azure_exploited_steal_customersx27_api",
-  "b730210876560af62edc40e598397cb4e676b8095b4ff97aa684108b6d274263",
-  "https://cybersecuritynews.com/vmcloudoor-malware",
-  "slug_vmcloudoor_malware_could_let_hackers_secretly",
   "47c6e40ac66c9d3b81c5f40c195b2b4419709a2d0249484182b879258a330a6a",
   "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
   "slug_microsoft_fixes_azure_api_management_classic",
@@ -998,5 +988,15 @@
   "slug_sonicwall_warns_critical_sma1000_targeted_attacks",
   "9c749735f2e51e6835b2c8992587029aed91a464fb0ac4d1126278d402c98c73",
   "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
-  "slug_other_news_deloitte_breach_affects_390k"
+  "slug_other_news_deloitte_breach_affects_390k",
+  "6842dc17ec396b108aed08124fdd4b723f1762f994b6cdba8c9ebfaffa280ff8",
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "slug_hackers_exploit_eight_mitel_micollab_mivoice",
+  "CVE_CVE-2026-146888",
+  "fcd8bf9322510167f8672c9752f9b72c505fdc9d15bad6921994ffc12a99289a",
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+  "slug_quest_diagnostics_breach_exposes_health_data",
+  "4067513b91da45a3561b43dbbfcb088c5c3df390b34bde8dc7eb37df493ad086",
+  "https://cybersecuritynews.com/deloitte-payroll-data-breach",
+  "slug_deloitte_payroll_breach_exposes_social_security"
 ]
