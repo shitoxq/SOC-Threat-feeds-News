@@ -1,13 +1,4 @@
 [
-  "slug_exploitation_targeting_nodered_tool_embedded_ics",
-  "CVE_CVE-2026-58115",
-  "fc690aee93bd492c13e7ad88f12fc6e9527a86fd1930cd619880aa587a90fde0",
-  "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android",
-  "slug_signal_block_siri_gemini_ai_from",
-  "a7e9303f67b4e15e517082d4a85c111dd75dabde1ffd61f1091855579940b7cb",
-  "https://www.vulncheck.com/blog/initial-access-community",
-  "slug_vulncheck_opens_initial_access_community_edition",
-  "29b50c2ef64e90af2458a3ec30354ccb94d6807361636cc15b01ef9eeac66d5b",
   "https://gbhackers.com/china-linked-webworm-softether-vpn",
   "slug_chinalinked_webworm_hackers_deploy_custom_softether",
   "86d05566c7a214bc432a39da04766658142a1eb8ed7d02ad0e1e382caadd856a",
@@ -998,5 +989,14 @@
   "slug_bookingcom_warns_thirdparty_breach_exposing_id",
   "090463151c86160d40edf3682393f6b4e0d1cab1e33b04343890e1976e75752b",
   "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability",
-  "slug_us_justice_department_reportedly_hacked_via"
+  "slug_us_justice_department_reportedly_hacked_via",
+  "e23978a4067d126565e09e55ee0817fb2a442dd31d43bb404e987b9f152a7b65",
+  "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+  "slug_hackers_abuse_jsdelivr_lowex27s_cdns_deploy",
+  "78ce317c73808e29dc5b1fde8849bd8be3e71d2a8324c1245a9af2231944fe2e",
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware",
+  "slug_nemesiis_exploitation_from_reconnaissance_ransomware",
+  "8731aeaf978ad6ac52127cac62a91106d2025ef59d3f086520d8dfcd7c6c5747",
+  "https://cybersecuritynews.com/hackers-for-hire",
+  "slug_hackersforhire_target_microsoft_365_signal_accounts"
 ]
