@@ -1,13 +1,4 @@
 [
-  "2da724996ccb9ddbf7a504e372055974323de6fbf7e52f1e12aa893c5f1fc6ff",
-  "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-  "slug_hackers_exploit_critical_screenconnect_hijack_msp",
-  "CVE_CVE-2026-84869",
-  "7e0ab8486aa30ee5c283e4a95ed463842f3986d11d1445c08b80d8d14ecfe147",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops",
-  "slug_microsoft_testing_fix_windows_11_bluetooth",
-  "bd12c1cbf27f57cfdb63b0351ae78d4b48b7f98372b1439b3423955265265b94",
-  "https://cybersecuritynews.com/crowdstrike-acquire-zscaler",
   "slug_crowdstrike_acquire_zscaler_massive_439_billion",
   "5495a06dee26529fd91c294dd847c1ac8a7e2598d92424d1ec0956e2c216e645",
   "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
@@ -998,5 +989,14 @@
   "slug_new_barracuda_esg_vulnerability_exploited_zeroday",
   "ba7f5ba518dfcc90cacd44b6a694e092b6bcfd18db482b1398007dfd21af9d03",
   "https://cybersecuritynews.com/self-spreading-xred-malware",
-  "slug_selfspreading_xred_malware_targets_industrial_networks"
+  "slug_selfspreading_xred_malware_targets_industrial_networks",
+  "f2b31041d236f9a1f1e6f63cf71c91d6b79a69dee2be88cc78b9a50a5cadb493",
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "slug_suspected_iranian_hackers_use_fake_atlantic",
+  "d105971ecc83527423d5c32be4068b562078e64a27e4a95f692d42af0bfad249",
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees",
+  "slug_deloitte_data_breach_exposed_info_nearly",
+  "7aff345084dbca92c38fb3b95ae7c058531f806355dc9ccc98069cff27f84d73",
+  "https://cybersecuritynews.com/fake-atlantic-council-meetings",
+  "slug_hackers_use_fake_atlantic_council_meetings"
 ]
