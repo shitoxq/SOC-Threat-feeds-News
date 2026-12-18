@@ -1,13 +1,4 @@
 [
-  "66af9006c5e3cf3f1354d113d57d186fedc5c51d5eef9dba83dd20f86b7b90b1",
-  "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited",
-  "slug_cisa_flags_critical_cisco_rce_actively",
-  "768efa7aaf19bf845a01c0fba6f4e21fdaf08a11a91657125da188664cf86da6",
-  "https://cybersecuritynews.com/openai-gpt-6-2-astra-0-day-vulnerabilities",
-  "slug_openais_gpt62_astra_discovers_0day_vulnerabilities",
-  "1946ff799b3393ee0f7d240d3108e018992d5d5b739e98558543da976a396f36",
-  "https://www.vulncheck.com/blog/virtualizor-billing-hook-unauthenticated-root-rce",
-  "slug_virtualizor_login_parameter_that_skips_loginvulncheckx27s",
   "2da724996ccb9ddbf7a504e372055974323de6fbf7e52f1e12aa893c5f1fc6ff",
   "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
   "slug_hackers_exploit_critical_screenconnect_hijack_msp",
@@ -998,5 +989,14 @@
   "slug_1password_links_november_security_breach_fake",
   "dbf7f4c714a32de1a2791130d970c9671893225ce3447949b03e57d2fac2a313",
   "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people",
-  "slug_abbott_data_breach_reportedly_impacts_145"
+  "slug_abbott_data_breach_reportedly_impacts_145",
+  "cc0805a8f1cfd9953667aa06e20e4c594a73a1244cf6779d88f7a62459105b68",
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "slug_critical_litellm_proxy_enable_admin_takeover",
+  "b5d062c88caff7d0c10dbb75b2704397a45052010a9f748122010f5f10ce513f",
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+  "slug_new_barracuda_esg_vulnerability_exploited_zeroday",
+  "ba7f5ba518dfcc90cacd44b6a694e092b6bcfd18db482b1398007dfd21af9d03",
+  "https://cybersecuritynews.com/self-spreading-xred-malware",
+  "slug_selfspreading_xred_malware_targets_industrial_networks"
 ]
