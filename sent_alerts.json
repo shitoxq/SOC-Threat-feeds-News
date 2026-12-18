@@ -1,13 +1,4 @@
 [
-  "slug_crowdstrike_acquire_zscaler_massive_439_billion",
-  "5495a06dee26529fd91c294dd847c1ac8a7e2598d92424d1ec0956e2c216e645",
-  "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-  "slug_webworm_suspected_modifying_softether_vpn_evade",
-  "11d7d6584ec1d0026c62bd53b066906747335a908c663f55a8814d8cbd256328",
-  "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million",
-  "slug_south_koreas_power_giant_kepco_confirms",
-  "fb18018ad2f4f6e836dc971fb619d72218d39f2ed6b6f17fbc3d8adbcdde7794",
-  "https://cybersecuritynews.com/hackers-hide-revstealer-malware",
   "slug_hackers_hide_revstealer_malware_fake_claude",
   "a75fd36abba0068884a2947b988146ee3b4b275e95cdaa2368a6bb4dda72d713",
   "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
@@ -998,5 +989,14 @@
   "slug_deloitte_data_breach_exposed_info_nearly",
   "7aff345084dbca92c38fb3b95ae7c058531f806355dc9ccc98069cff27f84d73",
   "https://cybersecuritynews.com/fake-atlantic-council-meetings",
-  "slug_hackers_use_fake_atlantic_council_meetings"
+  "slug_hackers_use_fake_atlantic_council_meetings",
+  "0841f86686a722e741f38e34f38e03dcd9624f3794554bae8bffa368799513ae",
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "slug_new_rustbased_suomirat_backdoor_worming_capabilities",
+  "3a6f00abfe707ede43aa556c64974b13e1f7d8f4ed8f334f21780730e3d5c961",
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+  "slug_sonicwall_warns_critical_sma1000_targeted_attacks",
+  "9c749735f2e51e6835b2c8992587029aed91a464fb0ac4d1126278d402c98c73",
+  "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
+  "slug_other_news_deloitte_breach_affects_390k"
 ]
