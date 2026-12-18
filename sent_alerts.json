@@ -1,15 +1,4 @@
 [
-  "https://gbhackers.com/china-linked-webworm-softether-vpn",
-  "slug_chinalinked_webworm_hackers_deploy_custom_softether",
-  "86d05566c7a214bc432a39da04766658142a1eb8ed7d02ad0e1e382caadd856a",
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices",
-  "slug_hackers_exploit_glinet_cloud_infect_routers",
-  "ebba1f4e2733c67859d7cec5339b77f6cc60d556571b1bf743d8f7ee0c885d5d",
-  "https://www.vulncheck.com/blog/xorbits-xoscar-unauth-cloudpickle-rce",
-  "slug_xorbits_xoscar_unauthenticated_rce_via_cloudpickle",
-  "f6eeabc38570842d092f79e57220ec50158475527c4b858ec24b7bac1d4b015b",
-  "https://www.helpnetsecurity.com/2026/11/22/week-in-review-java4shell-proves-tricky-to-exploit-malware-planted-via-optimizely-hits-178-orgs",
-  "slug_week_review_java4shell_proves_tricky_exploit",
   "4e31867fcf6f7c84838e390810a80ebb680b1871cea52dbe88aede73005796e6",
   "https://www.vulncheck.com/blog/integrity-technology-group-advisory",
   "slug_expanding_visibility_into_chinese_governmentlinked_cyber",
@@ -998,5 +987,16 @@
   "slug_nemesiis_exploitation_from_reconnaissance_ransomware",
   "8731aeaf978ad6ac52127cac62a91106d2025ef59d3f086520d8dfcd7c6c5747",
   "https://cybersecuritynews.com/hackers-for-hire",
-  "slug_hackersforhire_target_microsoft_365_signal_accounts"
+  "slug_hackersforhire_target_microsoft_365_signal_accounts",
+  "c2b894121577beff70958242759d2c16ac64543b5cc33c702a247d77b3c7a75a",
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "slug_critical_servicenow_ai_platform_bug_exploited",
+  "CVE_CVE-2026-138442",
+  "e07af92c89139f2d21ca00c1b1bb19cb6196b01ee5ac4f9993063867b55771e4",
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks",
+  "slug_hackers_now_exploit_maxseverity_sap_netweaver",
+  "f40ccacb264bd162be57531dbc3becb67d84ed08a1d2caef8bb6eea3911f1550",
+  "https://cybersecuritynews.com/critical-drupal-flaw-expose",
+  "slug_hackers_exploit_critical_drupal_expose_private",
+  "CVE_CVE-2026-154269"
 ]
