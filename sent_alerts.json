@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-123903",
-  "aed7501519e9304fff184577d3ac897d40b515cd0fee120d3c84616c787260a2",
-  "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits",
-  "slug_police_disrupt_57_illegal_streaming_services",
-  "bcfe961f92745a2ffc61b366f37c512a456a406d2b001057d7817bf63aa071d7",
-  "https://cybersecuritynews.com/vmware-esx-host-vulnerabilities",
-  "slug_critical_vmware_esx_let_remote_attackers",
-  "c4ed564253ff3bb566e8a696af105218d334ad799bf86e224045909db929c35a",
-  "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
   "slug_okta_links_shinyhuntersassociated_vishing_group_new",
   "5259a09a437792203c2628372ae23f1a6d2471444d877c0e34231f566135f9aa",
   "https://cybersecuritynews.com/microsoft-declares-code-red",
@@ -998,5 +989,14 @@
   "slug_microsofts_own_security_scan_triggered_major",
   "7640e09d34fae14581c79b8f09613ec5d966418cc8a3a61ada039181d45071e1",
   "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
-  "slug_microsoft_security_scan_triggered_major_azure"
+  "slug_microsoft_security_scan_triggered_major_azure",
+  "237f9ceaedca1265a4ba401210d38b2d7ce87231cbee8f498aaead91838fcdf6",
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "slug_google_finds_new_way_trigger_critical",
+  "ab9566107a6dece8c05ec540cd063701f5ec8df329803c056e5291aeb413eb8d",
+  "https://cybersecuritynews.com/best-dspm-tools",
+  "slug_top_10_best_data_security_posture",
+  "b4eaabe692a5a6444eebd27c91779f9c00e08c359c14f2fde73aeeb4cd1a892b",
+  "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks",
+  "slug_palo_alto_networks_confirms_clutch_security"
 ]
