@@ -1,13 +1,4 @@
 [
-  "slug_hackers_compromise_24_check_point_management",
-  "e322e54857532fe90476b4fa5d9b7f00cb3876bf41072c83778cb9e7cda36b8e",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates",
-  "slug_microsoft_confirms_authentication_issues_after_november",
-  "b018a12c3f9e06a0c0a93c6c8ba3ec53dcdf681714ec830d44131715fefbcaff",
-  "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library",
-  "slug_hackers_exploit_unpatched_defunct_idunno_anticsrf",
-  "CVE_CVE-2026-131914",
-  "27873297949c895bf89f668a64fdd7de7399eee262e09b5b63ea44c5ebded3af",
   "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
   "slug_hackers_exploit_two_geoserver_researchers_warn",
   "CVE_CVE-2026-120705",
@@ -998,5 +989,14 @@
   "slug_fresh_acronis_cpanel_backup_plugin_exploited",
   "fa3bcd6836c1288a9659970738e92e9cf95a6b88a32010dd9a4a9e2a702d51b9",
   "https://www.vulncheck.com/blog/nspm-19-exploit-intelligence",
-  "slug_nspm19_what_federal_agencies_must_do"
+  "slug_nspm19_what_federal_agencies_must_do",
+  "d1b877ff6878537091279e7d925d1e7e8b87d5000fbcf7ff9110016462bc8128",
+  "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+  "slug_github_x27fixesx27_openai_codex_claude_code",
+  "3a7f4d1ef95737aeee146232b6e4025436e041ae0661cb4e941cebba47af2976",
+  "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+  "slug_critical_ping_identity_vulnerability_exploited_attacks",
+  "9b8412e706a0de534e636bbdcb076f8e8945e07a74a044a25222deb2803c3954",
+  "https://www.vulncheck.com/blog/recognition-signals-how-security-teams-are-changing",
+  "slug_what_this_years_recognition_signals_about"
 ]
