@@ -1,14 +1,4 @@
 [
-  "b72d4a699599c9acdb9f71b4bd6cd2a25824680d37c9ec3550259de1044347f4",
-  "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-  "slug_us_treasuryx27s_financial_crimes_agency_takes",
-  "8318524db78437fcc8e5f94ac7d16ea7a55a6ecfa89cbe540bd444cb3e4a98cb",
-  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances",
-  "slug_infratrust_warns_exploited_supply_chain_network",
-  "4d45f7e1fcdf8a29eeeb10677898824b1666c20d15f2ef065f59c54d3d5dfcb6",
-  "https://cybersecuritynews.com/fincen-confirms-cyberattack",
-  "slug_us_treasurys_fincen_confirms_cyberattack_takes",
-  "f8d0d1935ac4bbfbbe273bf5120c429d9e39607df621762a3b96a72df4367204",
   "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
   "slug_drupal_fail2install_exploit_details_emerge_critical",
   "CVE_CVE-2026-132165",
@@ -998,5 +988,15 @@
   "23bc434d3c5d8b0ed74dc674eb2af91a936168e1f0feab058dfc2092d6e1faab",
   "https://gbhackers.com/apache-traffic-server-hit",
   "slug_apache_traffic_server_hit_39_vulnerabilities",
-  "CVE_CVE-2026-150577"
+  "CVE_CVE-2026-150577",
+  "e525e7ac54448ecd534e3c4305417d69151bf5ab662b3c6f76543c8cd4956301",
+  "https://www.vulncheck.com/blog/exploitation-activity-targeting-japan",
+  "slug_exploitation_flows_targeting_japanlast_week_we",
+  "a217e1d7cd1fa70b9198f29369ccd1603c407a1a0553323e6be266bb0739625d",
+  "https://gbhackers.com/iran-linked-fake-cbs-news-websites",
+  "slug_iranlinked_hackers_use_fake_cbs_news",
+  "aef208a2e5bf668f12d0325d6f7401e90165ace7f1fc30966dc585279d83c485",
+  "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754",
+  "slug_attackers_exploit_barracuda_esg_gain_root",
+  "CVE_CVE-2026-151754"
 ]
