@@ -1,15 +1,4 @@
 [
-  "47c6e40ac66c9d3b81c5f40c195b2b4419709a2d0249484182b879258a330a6a",
-  "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-  "slug_microsoft_fixes_azure_api_management_classic",
-  "6fd89acf9e3aa36a899fa0e436902ffc672bdcfb44c2e7f337556a3dfa9b32b3",
-  "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data",
-  "slug_spanish_laliga_confirms_hackers_stole_soccer",
-  "7c919ae7d76f3f175ee4e61b1c6ba670f0163975f95f5cf839c3972c8ed7e513",
-  "https://cybersecuritynews.com/bypass-mfa-through-phone-scams",
-  "slug_hackers_bypass_mfa_through_phone_scams",
-  "9582e29a3fdc5bee41c2e6a92f9415a2684891ced3082e3757203fc594e7c0b2",
-  "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
   "slug_iranaligned_volant_manticore_uses_ipfsbased_kuboshell",
   "67f9828a0486125710bdced84705f40a2e3e4f87f69e14dd37b2180853a6d924",
   "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations",
@@ -998,5 +987,16 @@
   "slug_quest_diagnostics_breach_exposes_health_data",
   "4067513b91da45a3561b43dbbfcb088c5c3df390b34bde8dc7eb37df493ad086",
   "https://cybersecuritynews.com/deloitte-payroll-data-breach",
-  "slug_deloitte_payroll_breach_exposes_social_security"
+  "slug_deloitte_payroll_breach_exposes_social_security",
+  "45fe1c412d6498bc100c938ce4ec38718abecf5904f83c32f84c4a900ff619ff",
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "slug_apache_traffic_server_patches_39_vulnerabilities",
+  "51be87b8bad915dc7c05a5792d94630bf29e7450be632587690c5ade2ff6ab5c",
+  "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach",
+  "slug_fake_job_interview_led_1password_data",
+  "ff9b5732277a5414d2cbac0100e33d0c6e9de4fb88b69e905f48e15fc722de03",
+  "https://www.vulncheck.com/blog/netgear-d6400-soapaction-prefix-unauth-root",
+  "slug_close_enough_unauthenticated_root_netgear_d6400vulncheckx27s",
+  "CVE_CVE-2026-144208",
+  "CVE_CVE-2025-7407"
 ]
