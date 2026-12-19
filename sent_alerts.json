@@ -1,13 +1,4 @@
 [
-  "slug_okta_links_shinyhuntersassociated_vishing_group_new",
-  "5259a09a437792203c2628372ae23f1a6d2471444d877c0e34231f566135f9aa",
-  "https://cybersecuritynews.com/microsoft-declares-code-red",
-  "slug_microsoft_declares_code_red_after_historic",
-  "735fcd710d408e0a1e1be46a76b9d4ebba2636975e3177d3d4aff7afa4a615ba",
-  "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says",
-  "slug_unclassified_cia_system_was_breached_cyberattack",
-  "d5f3ce6a4d9a56a9ddbb16bc7fa352d7d3db9d7b00faee4765c5b4ec71edc5d1",
-  "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
   "slug_hackers_compromise_24_check_point_management",
   "e322e54857532fe90476b4fa5d9b7f00cb3876bf41072c83778cb9e7cda36b8e",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates",
@@ -998,5 +989,14 @@
   "slug_top_10_best_data_security_posture",
   "b4eaabe692a5a6444eebd27c91779f9c00e08c359c14f2fde73aeeb4cd1a892b",
   "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks",
-  "slug_palo_alto_networks_confirms_clutch_security"
+  "slug_palo_alto_networks_confirms_clutch_security",
+  "712f9ddd456c9f3fb9197e3a6c733622ecb8160e146c6b61f0c4189af11217d9",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "slug_hackers_exploit_two_acronis_backup_plugin",
+  "bd6002d7340a091a4ac21bff70bc471c2fcfece8b1cdab664a1fea30e74a3ed0",
+  "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks",
+  "slug_fresh_acronis_cpanel_backup_plugin_exploited",
+  "fa3bcd6836c1288a9659970738e92e9cf95a6b88a32010dd9a4a9e2a702d51b9",
+  "https://www.vulncheck.com/blog/nspm-19-exploit-intelligence",
+  "slug_nspm19_what_federal_agencies_must_do"
 ]
