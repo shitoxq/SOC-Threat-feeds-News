@@ -1,14 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-  "slug_hackers_exploit_two_geoserver_researchers_warn",
-  "CVE_CVE-2026-120705",
-  "CVE_CVE-2026-129243",
-  "ed35acea853028e5fa8408196233e637ba8fb528fab99653e5efba17731cf3a9",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable",
-  "slug_microsoft_fixes_microsoft_365_bug_blocking",
-  "274f8b23720360586803ce287f0b178ad82a9aef6066e3e3d3b20871776ebbc5",
-  "https://cybersecuritynews.com/hugging-face-ai-phishing-pages",
-  "slug_hackers_use_hugging_face_ai_build",
   "b72d4a699599c9acdb9f71b4bd6cd2a25824680d37c9ec3550259de1044347f4",
   "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
   "slug_us_treasuryx27s_financial_crimes_agency_takes",
@@ -998,5 +988,15 @@
   "slug_critical_ping_identity_vulnerability_exploited_attacks",
   "9b8412e706a0de534e636bbdcb076f8e8945e07a74a044a25222deb2803c3954",
   "https://www.vulncheck.com/blog/recognition-signals-how-security-teams-are-changing",
-  "slug_what_this_years_recognition_signals_about"
+  "slug_what_this_years_recognition_signals_about",
+  "50a4a3512d266476279bea69a5c268cf2161f9317d6ea6687d5f791c84732f30",
+  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+  "slug_fake_fixes_openai_codex_claude_code",
+  "c61d6923c6958ca1a6fe11279e2797c37e8b32fe2453521e185371dbc69c31d1",
+  "https://www.vulncheck.com/blog/fortigate-firmware-clienthello",
+  "slug_identifying_fortigate_firmware_from_single_clienthelloabout",
+  "23bc434d3c5d8b0ed74dc674eb2af91a936168e1f0feab058dfc2092d6e1faab",
+  "https://gbhackers.com/apache-traffic-server-hit",
+  "slug_apache_traffic_server_hit_39_vulnerabilities",
+  "CVE_CVE-2026-150577"
 ]
