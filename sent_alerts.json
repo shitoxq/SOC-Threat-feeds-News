@@ -1,14 +1,4 @@
 [
-  "slug_iranaligned_volant_manticore_uses_ipfsbased_kuboshell",
-  "67f9828a0486125710bdced84705f40a2e3e4f87f69e14dd37b2180853a6d924",
-  "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations",
-  "slug_hackers_compromise_check_point_servers_22",
-  "489a4420ecd430d3a56f148cf05ec679f5edfba60e02e1753a917140977e5eea",
-  "https://cybersecuritynews.com/mcdonalds-japan-data-breach",
-  "slug_mcdonalds_japan_confirms_data_breach_customer",
-  "aa014f4b55f462a96af72e8e2ecc5e5bb0cff4d6097b23678ad6ab20d1bd1122",
-  "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-  "slug_vmware_vcenter_hit_another_critical_98rated",
   "CVE_CVE-2026-123903",
   "aed7501519e9304fff184577d3ac897d40b515cd0fee120d3c84616c787260a2",
   "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits",
@@ -998,5 +988,15 @@
   "https://www.vulncheck.com/blog/netgear-d6400-soapaction-prefix-unauth-root",
   "slug_close_enough_unauthenticated_root_netgear_d6400vulncheckx27s",
   "CVE_CVE-2026-144208",
-  "CVE_CVE-2025-7407"
+  "CVE_CVE-2025-7407",
+  "a7f4d78e53b2dc5d3ed3424d610387215b9d06c4c86fbc59c199de3ea500d7c3",
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+  "slug_cisa_flags_21_under_active_attack",
+  "CVE_CVE-2026-133146",
+  "f8bf93fd2d1f090120dabcb31b05c4528f9518670bb413582aad892534765a1d",
+  "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage",
+  "slug_microsofts_own_security_scan_triggered_major",
+  "7640e09d34fae14581c79b8f09613ec5d966418cc8a3a61ada039181d45071e1",
+  "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
+  "slug_microsoft_security_scan_triggered_major_azure"
 ]
