@@ -1,13 +1,4 @@
 [
-  "5e5b0d3bb248d414374e3a8d55b76caf5cad21992bd3766660657468a247d1a6",
-  "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-  "slug_1password_hacked_customer_data_source_code",
-  "08c326dd24dcd490b8f8e60579f567c05cd00eb5ecab5dddf064de4b6445bbc9",
-  "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins",
-  "slug_fake_paid_expert_interviews_impersonate_brands",
-  "f5e40f0c83d7d76261847e9d6e21d9d83b2582a87cfd5ee2179718ef5a5d6d12",
-  "https://cybersecuritynews.com/bithumb-hacked-for-15-days",
-  "slug_bithumb_hacked_15_days_customer_passport",
   "928a41a9b2193962d67a92d2e58d8ccc72904d394871209b0219e3ae7c4e34fa",
   "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension",
   "slug_remus_malware_steals_gmail_messages_via",
@@ -998,5 +989,14 @@
   "slug_xorbits_xoscar_unauthenticated_rce_via_cloudpickle",
   "535f547c8058190e8a2769e68c4988703f3ab9502b82974202282ec6cc2ec4fa",
   "https://gbhackers.com/best-dspm-compared",
-  "slug_12_best_dspm_tools_compared_2027"
+  "slug_12_best_dspm_tools_compared_2027",
+  "8acc11bb925b76455dc712c412dd2121e68ec196a3671cc991c533923e044756",
+  "https://cybersecuritynews.com/critical-vite-flaw-exploited",
+  "slug_critical_vite_exploited_steal_claude_code",
+  "4e31867fcf6f7c84838e390810a80ebb680b1871cea52dbe88aede73005796e6",
+  "https://www.vulncheck.com/blog/integrity-technology-group-advisory",
+  "slug_expanding_visibility_into_chinese_governmentlinked_cyber",
+  "cbeb60fc1287757438ad0bf55cc930a8dbc4a426d5a5d75115225c21032e28ae",
+  "https://gbhackers.com/abbott-data-breach",
+  "slug_abbott_data_breach_reportedly_impacts_nearly"
 ]
