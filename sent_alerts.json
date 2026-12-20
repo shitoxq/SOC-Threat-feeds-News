@@ -1,13 +1,4 @@
 [
-  "0574110d7d17666e48071c3c326a9c786cb5bc6888a2dad7c05d3cc974fd57ee",
-  "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-  "slug_north_korealinked_polinrider_poisons_over_7600",
-  "92401dca047c23f9523f40c8cf231aacc9b37f7e00656f641ad4aa678c524e94",
-  "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook",
-  "slug_sys010_malware_abuses_browser_management_spy",
-  "ea55dd3e6901c24c01b6268cbc2436d98b783b0437fbe5313900b68bbcc1c540",
-  "https://cybersecuritynews.com/password-stealing-malware",
-  "slug_hackers_hide_passwordstealing_malware_github_code",
   "5e5b0d3bb248d414374e3a8d55b76caf5cad21992bd3766660657468a247d1a6",
   "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
   "slug_1password_hacked_customer_data_source_code",
@@ -998,5 +989,14 @@
   "slug_microsoft_azure_outage_traced_internal_security",
   "dfe4997e89e4ada96271d1ba22b13965d6312018565e7080eadd4c3b810be5e4",
   "https://ipurple.team/2026/10/22/custom-extensions",
-  "slug_custom_extensions"
+  "slug_custom_extensions",
+  "89edf21446b2052bb605a20c4f6c0471e48f0ca933ae1698f2d6d0c11f5cb8dd",
+  "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm",
+  "slug_mitel_details_eight_exploited_micollab_cisa",
+  "ebba1f4e2733c67859d7cec5339b77f6cc60d556571b1bf743d8f7ee0c885d5d",
+  "https://www.vulncheck.com/blog/xorbits-xoscar-unauth-cloudpickle-rce",
+  "slug_xorbits_xoscar_unauthenticated_rce_via_cloudpickle",
+  "535f547c8058190e8a2769e68c4988703f3ab9502b82974202282ec6cc2ec4fa",
+  "https://gbhackers.com/best-dspm-compared",
+  "slug_12_best_dspm_tools_compared_2027"
 ]
