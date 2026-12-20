@@ -1,15 +1,4 @@
 [
-  "CVE_CVE-2026-103406",
-  "27f1645ed04a4e7e9931ae5a0f86eafec12f065f534add389908bc165f68c607",
-  "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-  "slug_unpatched_cacti_zeroday_enables_rce_just",
-  "6d73dccc6d29aa390ec6ca27494f702b20e83e1fb4a1c9178e605e3e17cd38f1",
-  "https://cybersecuritynews.com/malware-against-microsoft-defender",
-  "slug_hackers_test_malware_against_microsoft_defender",
-  "5b03a45cee39b79a58f3de2545b8506e88357f7ed44377f257b86f914ba36822",
-  "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks",
-  "slug_mitel_micollab_zerodays_exploited_suspected_aiassisted",
-  "29c9bd71aeb075289f7dc1c0a1dc2e19f15698023b487262bd5e210adebfeab4",
   "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes",
   "slug_microsoft_pushes_emergency_hotpatch_fix_windows",
   "8d3194681821a5e92f3c1074b20854a9af5a009a782120319f454d6d8ba8d7c1",
@@ -998,5 +987,16 @@
   "slug_virtualizor_login_parameter_that_skips_loginvulncheckx27s",
   "1579f94070009f9c151e9cb10070f6ea5c31485c9e206b497279f7fcd913ba38",
   "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware",
-  "slug_week_review_deloitte_breach_exposes_staff"
+  "slug_week_review_deloitte_breach_exposes_staff",
+  "d18bba63eaa3fbf2ad4b199e33b2c9ac7ecbec3ba550c9d8f22fb4360e61d8b1",
+  "https://cybersecuritynews.com/two-acronis-backup-flaws",
+  "slug_two_acronis_backup_under_attack_could",
+  "CVE_CVE-2026-152070",
+  "CVE_CVE-2026-152079",
+  "0a87e7e2ec15eb138eb8e2eb0de3f302ad71e1fe00ad1b8dd0ee757be6d34748",
+  "https://www.vulncheck.com/blog/pwning-the-ai-stack",
+  "slug_same_target_different_playbooks_two_attackers",
+  "7d96c85341cf3b2bcf45add157d1b01210a93b104ad368ab9759c5426b342365",
+  "https://ipurple.team/2026/09/21/dump-encoding-library",
+  "slug_dump_encoding_library"
 ]
