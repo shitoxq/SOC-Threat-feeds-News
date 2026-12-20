@@ -1,14 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-  "slug_13_malicious_nuget_packages_turn_fake",
-  "1b6ec2368eae77ff8ad7b683728c7166edad8fd6f52bbb424fb0c801e88c57cc",
-  "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach",
-  "slug_1password_customer_data_stolen_after_employee",
-  "047198bd31ac0bdd02fc7c1b2f484e9fd3d508182b5442cdeb8639eb8950623c",
-  "https://cybersecuritynews.com/microsoft-365-white-screen-bug",
-  "slug_microsoft_365_bug_blocked_users_from",
-  "451f3a785e324bf13d51d4b964273dd3e6a14ccdf2a0fe98efcbcc358a416902",
-  "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
   "slug_hackers_exploit_10_vulnerabilities_across_mitel",
   "CVE_CVE-2026-133275",
   "21a19dccacb58acdc884d27b3d719f5cc716b95f1be30ec507b8e78d68ad428e",
@@ -998,5 +988,15 @@
   "slug_new_suomirat_rustbased_backdoor_uses_clickfix",
   "57708bb0143df7faa0b9352141cd28ffa325d755cfa368874958d90814d48550",
   "https://ipurple.team/2026/12/10/ssh-authorized-keys",
-  "slug_ssh_authorized_keys"
+  "slug_ssh_authorized_keys",
+  "a7e9303f67b4e15e517082d4a85c111dd75dabde1ffd61f1091855579940b7cb",
+  "https://www.vulncheck.com/blog/initial-access-community",
+  "slug_vulncheck_opens_initial_access_community_edition",
+  "d04061cecaefefd4b63dbb4a68dc53cff7e86c25cd89bd430e321bd76a2f5eae",
+  "https://gbhackers.com/macos-security-flaw",
+  "slug_macos_security_lets_attackers_steal_wifi",
+  "CVE_CVE-2026-114016",
+  "eb20fd93cfe3be494f41fb84126fe94885fdc4998249e77cf026d6dc00845175",
+  "https://ipurple.team/2026/11/11/scriptblock-smuggling",
+  "slug_scriptblock_smuggling"
 ]
