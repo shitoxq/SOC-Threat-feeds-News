@@ -1,13 +1,4 @@
 [
-  "slug_hackers_exploit_10_vulnerabilities_across_mitel",
-  "CVE_CVE-2026-133275",
-  "21a19dccacb58acdc884d27b3d719f5cc716b95f1be30ec507b8e78d68ad428e",
-  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites",
-  "slug_hackers_now_exploit_critical_drupal_rce",
-  "74032d8181ee5dc79a9a9280e1ace154071d830a7d674a8853bebe7909d9d4cb",
-  "https://cybersecuritynews.com/drupal-website-takeover-flaw",
-  "slug_drupal_warns_active_attacks_exploiting_new",
-  "CVE_CVE-2026-136716",
   "0574110d7d17666e48071c3c326a9c786cb5bc6888a2dad7c05d3cc974fd57ee",
   "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
   "slug_north_korealinked_polinrider_poisons_over_7600",
@@ -998,5 +989,14 @@
   "CVE_CVE-2026-114016",
   "eb20fd93cfe3be494f41fb84126fe94885fdc4998249e77cf026d6dc00845175",
   "https://ipurple.team/2026/11/11/scriptblock-smuggling",
-  "slug_scriptblock_smuggling"
+  "slug_scriptblock_smuggling",
+  "a70632833cc9fc2e3bc0ce493071ee9416ec537d41929c3576fc13a1ae89216e",
+  "https://www.vulncheck.com/blog/what-canaries-see",
+  "slug_what_canary_sees_that_kev_entry",
+  "1a87566f9fa01fa400527020bd44c1715ff9bfba373c20924ada54c0b32b1cb9",
+  "https://gbhackers.com/microsoft-azure-outage",
+  "slug_microsoft_azure_outage_traced_internal_security",
+  "dfe4997e89e4ada96271d1ba22b13965d6312018565e7080eadd4c3b810be5e4",
+  "https://ipurple.team/2026/10/22/custom-extensions",
+  "slug_custom_extensions"
 ]
