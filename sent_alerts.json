@@ -1,14 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-  "slug_drupal_fail2install_exploit_details_emerge_critical",
-  "CVE_CVE-2026-132165",
-  "3668d7ed9e5233055b79e61d45fd6b9e5bea70f8e4c7a078ab6b82f90a9b947d",
-  "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks",
-  "slug_palo_alto_networks_warns_fragnesia_exploited",
-  "5429114753f0ce8df1abd082ad82d74a58ab95e2aa9e5507ad3b0a93529daa39",
-  "https://cybersecuritynews.com/drupal-idunno-anticsrf-optimizely-flaws-exploited",
-  "slug_cisa_warns_drupal_core_rce_idunno",
-  "8720d53f4644220497d09ae0e4fefc30a3d6e059bb517f88c5c8c24437c11a11",
   "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
   "slug_13_malicious_nuget_packages_turn_fake",
   "1b6ec2368eae77ff8ad7b683728c7166edad8fd6f52bbb424fb0c801e88c57cc",
@@ -998,5 +988,15 @@
   "aef208a2e5bf668f12d0325d6f7401e90165ace7f1fc30966dc585279d83c485",
   "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754",
   "slug_attackers_exploit_barracuda_esg_gain_root",
-  "CVE_CVE-2026-151754"
+  "CVE_CVE-2026-151754",
+  "43a227e871d32a13c682d4ea34ae41eef2fcee8fbf892d6bdc155e42aa68a1cb",
+  "https://www.vulncheck.com/blog/exploitation-targeting-node-red",
+  "slug_exploitation_targeting_nodered_tool_embedded_ics",
+  "CVE_CVE-2026-58115",
+  "c004a85909ef3ba368aecb9d2dee32a60bf43282209062129584438771ff5f67",
+  "https://gbhackers.com/new-suomirat-rust-based-backdoor",
+  "slug_new_suomirat_rustbased_backdoor_uses_clickfix",
+  "57708bb0143df7faa0b9352141cd28ffa325d755cfa368874958d90814d48550",
+  "https://ipurple.team/2026/12/10/ssh-authorized-keys",
+  "slug_ssh_authorized_keys"
 ]
