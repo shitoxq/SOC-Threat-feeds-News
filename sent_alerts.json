@@ -1,13 +1,4 @@
 [
-  "928a41a9b2193962d67a92d2e58d8ccc72904d394871209b0219e3ae7c4e34fa",
-  "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension",
-  "slug_remus_malware_steals_gmail_messages_via",
-  "0157fb63f8360aa5e193212798057c80e4aa172ae0be6850ec679916a840bc7f",
-  "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev",
-  "slug_cisa_adds_10_from_danfoss_hpe",
-  "a179a17c70a588b188477f1642e226377ce1687e20e265c2ceecf1ed73f7d085",
-  "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks",
-  "slug_critical_juniper_session_smart_conductor_exploited",
   "CVE_CVE-2026-103406",
   "27f1645ed04a4e7e9931ae5a0f86eafec12f065f534add389908bc165f68c607",
   "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
@@ -998,5 +989,14 @@
   "slug_expanding_visibility_into_chinese_governmentlinked_cyber",
   "cbeb60fc1287757438ad0bf55cc930a8dbc4a426d5a5d75115225c21032e28ae",
   "https://gbhackers.com/abbott-data-breach",
-  "slug_abbott_data_breach_reportedly_impacts_nearly"
+  "slug_abbott_data_breach_reportedly_impacts_nearly",
+  "a5a06637eb761864da22fa39f616e27c01826c99d73d7b5a8e111811d4f7de8f",
+  "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities",
+  "slug_wireshark_501_addresses_17_vulnerabilities_including",
+  "1946ff799b3393ee0f7d240d3108e018992d5d5b739e98558543da976a396f36",
+  "https://www.vulncheck.com/blog/virtualizor-billing-hook-unauthenticated-root-rce",
+  "slug_virtualizor_login_parameter_that_skips_loginvulncheckx27s",
+  "1579f94070009f9c151e9cb10070f6ea5c31485c9e206b497279f7fcd913ba38",
+  "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware",
+  "slug_week_review_deloitte_breach_exposes_staff"
 ]
