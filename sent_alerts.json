@@ -1,13 +1,4 @@
 [
-  "9e1e908954fec7720e5552a07dd32f1e9865b444f6e59b0f0114e7257ceba9d5",
-  "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info",
-  "slug_new_boston_scientific_data_breach_exposes",
-  "0b68c1c81a8ea1e49296adc9fe6d6a88fd21efa6949f2725b5dd7a50efbcf126",
-  "https://cybersecuritynews.com/freezer-control-cyberattack",
-  "slug_hackers_set_freezer_controls_100c_then",
-  "4ccd215b311b434ddde248cdc6e3531ed30d8add3209f76638ce4613ef454222",
-  "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach",
-  "slug_us_air_force_cloud_platform_reportedly",
   "93bc43748736292e8b46ecf9e64f6ef38022731b301ec34b9b6c42f30980d93e",
   "https://cybersecuritynews.com/nfs2root-linux-vulnerability",
   "slug_12yearold_nfs2root_linux_let_hackers_take",
@@ -998,5 +989,14 @@
   "https://www.vulncheck.com/blog/cve-2026-63520-sharepoint-unsafe-type-rce",
   "slug_exploiting_sharepoint_cve202655040_cve202663520_rce_chainbuilding",
   "CVE_CVE-2026-55040",
-  "CVE_CVE-2026-63520"
+  "CVE_CVE-2026-63520",
+  "5a89620d341de05d37aae706894fcf2c7f239f122d6bd780ec3f23e096cd33b3",
+  "https://cybersecuritynews.com/braodo-stealer",
+  "slug_braodo_stealer_uses_githubhosted_python_malware",
+  "42018f616361b5116e9841c9f7232b84c4cd4815263faa62b8b8593381ad08c6",
+  "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records",
+  "slug_konami_data_breach_may_affect_22",
+  "628fc3790860a7c67fa37485106e36c4dd8d31c69e8b63c9fe64e2e7882e73e5",
+  "https://www.vulncheck.com/blog/death-by-20k-pocs",
+  "slug_death_20000_pocsvulnchecks_research_team_shares"
 ]
