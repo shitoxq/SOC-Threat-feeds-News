@@ -1,13 +1,4 @@
 [
-  "93bc43748736292e8b46ecf9e64f6ef38022731b301ec34b9b6c42f30980d93e",
-  "https://cybersecuritynews.com/nfs2root-linux-vulnerability",
-  "slug_12yearold_nfs2root_linux_let_hackers_take",
-  "CVE_CVE-2026-99362",
-  "ebd56ce0aa6042657209da43eb65244531f44a974ac785779505642667fc0462",
-  "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach",
-  "slug_100000_potentially_impacted_colorado_data_breach",
-  "92730a7846c9e40d4a3f005e6259d6e58451e1c210d33a4b2311caed03cb0a5e",
-  "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms",
   "slug_your_firewall_isnx27t_enough_hidden_risk",
   "70e33b564ef7146e0b3a3dc5fbb89c9618784f058b3eec828bd497ed5d7132b8",
   "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud",
@@ -998,5 +989,14 @@
   "slug_konami_data_breach_may_affect_22",
   "628fc3790860a7c67fa37485106e36c4dd8d31c69e8b63c9fe64e2e7882e73e5",
   "https://www.vulncheck.com/blog/death-by-20k-pocs",
-  "slug_death_20000_pocsvulnchecks_research_team_shares"
+  "slug_death_20000_pocsvulnchecks_research_team_shares",
+  "d25667245801918d64180c7937bf29f3dbda143a227ce3dc568f5d1975d203fb",
+  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+  "slug_recap_wechat_0click_microsoft_365_spoofing",
+  "85dc807b1507051d4a6d340b10ecc018e1b25efa706dcf04e3e708cb5fb853f5",
+  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords",
+  "slug_lastpass_warns_new_phishing_attacks_targeting",
+  "ea731dd7b4ecd833eaf0278752e5e01ea4e2c4d6a8ff1f8fc6f26b91f09a8163",
+  "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service",
+  "slug_ivanti_suspends_cloud_it_service_management"
 ]
