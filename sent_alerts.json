@@ -1,13 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes",
-  "slug_microsoft_pushes_emergency_hotpatch_fix_windows",
-  "8d3194681821a5e92f3c1074b20854a9af5a009a782120319f454d6d8ba8d7c1",
-  "https://cybersecuritynews.com/tor-browser-flaw",
-  "slug_tor_browser_could_reveal_users_real",
-  "ae2c9dfba41e1efb8a46ce0c735db2d2082ce865f158d53f87efb53df392cd69",
-  "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach",
-  "slug_hex_package_manager_warns_potential_data",
-  "c60eeeaa334b435fe2df496ffce78876d8c3bf149035e885dc199506a17bc665",
   "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
   "slug_microsoft_store_app_found_delivering_vinci",
   "dc478ba580bb86300247546d0ed671de47f26090ec570d19b1b02acd3659b186",
@@ -998,5 +989,14 @@
   "slug_same_target_different_playbooks_two_attackers",
   "7d96c85341cf3b2bcf45add157d1b01210a93b104ad368ab9759c5426b342365",
   "https://ipurple.team/2026/09/21/dump-encoding-library",
-  "slug_dump_encoding_library"
+  "slug_dump_encoding_library",
+  "05a5a1aee543e61cea3cfbc3a097f7773276c420dcefb48f9381511dd9e2707d",
+  "https://www.vulncheck.com/blog/zbt-darklantern-speakingstone",
+  "slug_chinese_implants_supply_chainin_our_previous",
+  "59730e2407b364de01a7249da986087d56b93894626ea4f6f58a09e1f487420d",
+  "https://ipurple.team/2026/09/09/windows-security-center",
+  "slug_windows_security_center",
+  "930eb6d043b303cc124c21d62d97a707dbc2e61b077560e6c3b1ab53125006c2",
+  "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability",
+  "slug_critical_cisco_vulnerability_under_active_exploitation"
 ]
