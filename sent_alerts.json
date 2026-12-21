@@ -1,13 +1,4 @@
 [
-  "slug_your_firewall_isnx27t_enough_hidden_risk",
-  "70e33b564ef7146e0b3a3dc5fbb89c9618784f058b3eec828bd497ed5d7132b8",
-  "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud",
-  "slug_hackers_break_into_us_air_force",
-  "0434c971935f3bbd7a68f9de6570ff5bca1ad999d70ed55bf0e1e83d44ec632a",
-  "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised",
-  "slug_sap_confirms_cyberattack_source_code_reportedly",
-  "ebebe104d19597b031058de418d68a96264f329c70ef5df8129e5bd746730ddb",
-  "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026",
   "slug_malwarebytes_antivirus_get_50_off_during",
   "201da1957913adc3ce492d1faa858511c3709e3168cd9ad45e0c6a1f6efbe3d8",
   "https://cybersecuritynews.com/new-sys010-malware",
@@ -998,5 +989,14 @@
   "slug_lastpass_warns_new_phishing_attacks_targeting",
   "ea731dd7b4ecd833eaf0278752e5e01ea4e2c4d6a8ff1f8fc6f26b91f09a8163",
   "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service",
-  "slug_ivanti_suspends_cloud_it_service_management"
+  "slug_ivanti_suspends_cloud_it_service_management",
+  "7bc89b367315124300236371d78c8870a3764deac9193244325d474785f0b15c",
+  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "slug_ivanti_takes_cloud_itsm_offline_after",
+  "4ad3fbec0effd55eade9848d426c45860e3d4b3f2bb822d4389e8661d23a11f8",
+  "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
+  "slug_coinbase_discloses_vendor_data_breach_exposing",
+  "ea3cf222c02bdbf8a636534a70034bed416b7f0f8eb6e8ec9d21e827ca3a4eb7",
+  "https://cybersecuritynews.com/ikea-customer-data-breach",
+  "slug_ikea_data_breach_exposes_customers_names"
 ]
