@@ -1,15 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-  "slug_microsoft_store_app_found_delivering_vinci",
-  "dc478ba580bb86300247546d0ed671de47f26090ec570d19b1b02acd3659b186",
-  "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution",
-  "slug_unpatched_cacti_zeroday_public_poc_gives",
-  "71303f180a77ed09bef7f4d4f470bcd194d4fb3f102c381bad354c716316e2d3",
-  "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities",
-  "slug_other_news_tanker_cyberattacks_eu_quantum",
-  "d8fcf47e119ce6e7da51fb26d801cff8ad3d109370bd4bb6db7c1daad4173f4d",
-  "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-  "slug_hackers_trojanize_official_qdir_desktopok_downloads",
   "9e1e908954fec7720e5552a07dd32f1e9865b444f6e59b0f0114e7257ceba9d5",
   "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info",
   "slug_new_boston_scientific_data_breach_exposes",
@@ -998,5 +987,16 @@
   "slug_windows_security_center",
   "930eb6d043b303cc124c21d62d97a707dbc2e61b077560e6c3b1ab53125006c2",
   "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability",
-  "slug_critical_cisco_vulnerability_under_active_exploitation"
+  "slug_critical_cisco_vulnerability_under_active_exploitation",
+  "2ecbe92eda44c5d14f098e4a99ca242cea49116d1e6b8ad7436ca1166302f4a5",
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
+  "slug_critical_keycloak_reportedly_exploited_hijack_accounts",
+  "8686cdc4045215a2436d72e58a121c02bf984e67b42e92b378d024c3e86893b4",
+  "https://cybersecuritynews.com/rolex-australia-data-breach",
+  "slug_rolex_australia_confirms_data_breach_warns",
+  "dc77f70d96e38d2e02192fdf301144e9e3cc261b447a7cae965fe3b202a5d21e",
+  "https://www.vulncheck.com/blog/cve-2026-63520-sharepoint-unsafe-type-rce",
+  "slug_exploiting_sharepoint_cve202655040_cve202663520_rce_chainbuilding",
+  "CVE_CVE-2026-55040",
+  "CVE_CVE-2026-63520"
 ]
