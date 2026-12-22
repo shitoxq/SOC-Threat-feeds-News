@@ -1,13 +1,4 @@
 [
-  "slug_hackers_use_hidden_chrome_extension_read",
-  "5cb40c17d43eb04155282446ee1e735fa37f951f4147c4846900fc4ded8c3277",
-  "https://www.vulncheck.com/blog/ai-has-changed-vulncheck",
-  "slug_ai_has_changed_vulncheckvulncheckx27s_initial_access",
-  "53974b1d055ce07422d706fc08e504e02e2d45c9756598688a68465c8c072e87",
-  "https://gbhackers.com/boston-scientific-data-breach",
-  "slug_boston_scientific_data_breach_hackers_steal",
-  "8a4d4e90c57635d4eb02e5871358f631d07e29ae20539287b8a8341c2a186001",
-  "https://www.vulncheck.com/blog/credential-harvesting",
   "slug_attackers_exploit_cves_harvest_credentialscredentialharvesting_attempts",
   "3ddefc84bfe6b02d65aa73f52e73b966c11beda40a0962b719c60139aafeaafd",
   "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks",
@@ -998,5 +989,14 @@
   "slug_nestl\u00e9_data_breach_exposed_information_1",
   "b37ebe8044e370e8cddd18cc02f77b80a1431a73c61197c9959fddcee250c61a",
   "https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed",
-  "slug_github_warns_thousands_security_could_go"
+  "slug_github_warns_thousands_security_could_go",
+  "333b82c6454640ef9b194e9785623a58f55dc797c7478b892afdb22339d933b3",
+  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+  "slug_anthropic_openai_launch_new_ai_models",
+  "a3135bbcca50f1583899dac500e4cd92e7e73478e7ba894acaa8b16e40979844",
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+  "slug_ivanti_shuts_down_itsm_cloud_services",
+  "cd6ebc1e2b33138deac7684744cccc41ab8e21958ab931404443087bf1b73b01",
+  "https://cybersecuritynews.com/iphone-exploit-kits",
+  "slug_hackers_hide_iphone_exploit_kits_hundreds"
 ]
