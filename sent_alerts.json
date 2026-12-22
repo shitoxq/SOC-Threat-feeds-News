@@ -1,14 +1,4 @@
 [
-  "https://cybersecuritynews.com/critical-erlang-otp-flaw",
-  "slug_critical_erlangotp_could_let_hackers_impersonate",
-  "CVE_CVE-2026-124286",
-  "7143ece2eea88c6c5774d15d173d574f9cc7ea5fdcdb60b477ab048597bec9b6",
-  "https://www.vulncheck.com/blog/coturn-banner-grab-memory-leak",
-  "slug_threat_hunting_using_memory_leaks_banner",
-  "CVE_CVE-2026-104074",
-  "db9e1de7767d7da018c824da6dd57493bd2a40ecd1a8e1ac4b99d5c436a86735",
-  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
-  "slug_college_board_confirms_data_breach_after",
   "20285e4b5762caef17e3ff02ecae7724a051612f8fde11d342549fdb3dacc600",
   "https://cybersecuritynews.com/kenya-ecitizen-data-breach",
   "slug_kenya_ecitizen_data_breach_hackers_reportedly",
@@ -998,5 +988,15 @@
   "https://cybersecuritynews.com/macos-syslogd-vulnerability",
   "slug_macos_syslogd_vulnerability_cve2026113929_allows_local",
   "CVE_CVE-2026-113929",
-  "CVE_CVE-2026-11392"
+  "CVE_CVE-2026-11392",
+  "1275d9a358d9f7db2ddaed1bd6b2241c6f5b4944d216063c4f5b71bfe1ad5237",
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+  "slug_apple_patches_iphone_zeroday_vulnerability_suspected",
+  "CVE_CVE-2026-145459",
+  "bf5a683c994c6d6c054c1e9939671a5017dd14b00f82acd5e7d00803a20e38f4",
+  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection",
+  "slug_why_infostealerstolen_passwords_outlive_infection",
+  "5c87654fc0f30cd2813c7e9e1b7ddc1367537970fd833f8332c96ed527b7c7de",
+  "https://cybersecuritynews.com/iphone-zero-day",
+  "slug_apple_confirms_iphone_zeroday_has_been"
 ]
