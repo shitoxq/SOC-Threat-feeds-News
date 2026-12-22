@@ -1,13 +1,4 @@
 [
-  "slug_same_attacker_different_door_our_canaries",
-  "7dabe43f33be574016f55bb599129aa2e33347a328efdcdd79c3560386f67eb7",
-  "https://gbhackers.com/fake-facebook-ads",
-  "slug_hackers_use_fake_facebook_ads_spread",
-  "bcb2efb976b5b5b212e9eb3044b1100556037afdad1c9c43fbcc42baea5d72a2",
-  "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers",
-  "slug_chinese_north_korean_state_hackers_add",
-  "2f79971f3e529c2227c0e0bf8c317a3ca6eda678e1aff4450204d862ea4b6550",
-  "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
   "slug_hackers_got_into_air_force_cloud",
   "ad61c53a6fad252cf9632a04ce7a98db10c935ce74ac6dc858199728fb0ea805",
   "https://www.vulncheck.com/blog/control-web-panel-pre-auth-module-dispatch-rce",
@@ -998,5 +989,14 @@
   "slug_vercel_removes_9100_malicious_ai_skills",
   "1321f3789d401fa9f0ee6dc0731d2047848d6a1b3d304dc290169aaa1abfac8d",
   "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code",
-  "slug_openais_new_gpt62_cyber_finds_patches"
+  "slug_openais_new_gpt62_cyber_finds_patches",
+  "4ec7d1bac5d1045a9c6abe63a5789f644a132394a57be50a22e7c569e0798e2c",
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "slug_new_demon_cookies_phishing_kit_enables",
+  "bda1902c0f0b20426f11f8ab3b7f9ba116bbf1bf6c487c7fa7a1f78358ca3e2f",
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+  "slug_apple_patches_mobilebackup_zeroday_exploited_attacks",
+  "e8c1a4d40bb9971e7b4f92ed612c3bc56c21420bb005349129ee382bcbc4ec18",
+  "https://cybersecuritynews.com/annual-threat-reports-insights-soc",
+  "slug_annual_threat_reports_finding_insights_that"
 ]
