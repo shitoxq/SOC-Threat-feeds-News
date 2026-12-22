@@ -1,13 +1,4 @@
 [
-  "slug_attackers_exploit_cves_harvest_credentialscredentialharvesting_attempts",
-  "3ddefc84bfe6b02d65aa73f52e73b966c11beda40a0962b719c60139aafeaafd",
-  "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks",
-  "slug_telegram_warns_iphone_users_widespread_cyberattacks",
-  "7ec221399d11acafb0f7514b7da682dff47e8d7f90ed122f38ab05cc8318a363",
-  "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak",
-  "slug_fifa_hacked_cybercriminals_claim_access_sensitive",
-  "09d9323cdfde315a382287ad153001a2c3dd9925bd6a4f212da73ed50e7bbaf8",
-  "https://www.vulncheck.com/blog/microsoft-secret-hunter",
   "slug_same_attacker_different_door_our_canaries",
   "7dabe43f33be574016f55bb599129aa2e33347a328efdcdd79c3560386f67eb7",
   "https://gbhackers.com/fake-facebook-ads",
@@ -998,5 +989,14 @@
   "slug_ivanti_shuts_down_itsm_cloud_services",
   "cd6ebc1e2b33138deac7684744cccc41ab8e21958ab931404443087bf1b73b01",
   "https://cybersecuritynews.com/iphone-exploit-kits",
-  "slug_hackers_hide_iphone_exploit_kits_hundreds"
+  "slug_hackers_hide_iphone_exploit_kits_hundreds",
+  "cff8b466aade372bcc0443c95b2b47678ebb7587263024a5c827267c4998c0c3",
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+  "slug_hackers_abuse_pymilvus_release_pipeline_target",
+  "fd0eed2b0dd45d27e6a79fdb59d7fa3e2403ea027de04463adfd310791956dc9",
+  "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+  "slug_vercel_removes_9100_malicious_ai_skills",
+  "1321f3789d401fa9f0ee6dc0731d2047848d6a1b3d304dc290169aaa1abfac8d",
+  "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code",
+  "slug_openais_new_gpt62_cyber_finds_patches"
 ]
