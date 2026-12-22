@@ -1,13 +1,4 @@
 [
-  "20285e4b5762caef17e3ff02ecae7724a051612f8fde11d342549fdb3dacc600",
-  "https://cybersecuritynews.com/kenya-ecitizen-data-breach",
-  "slug_kenya_ecitizen_data_breach_hackers_reportedly",
-  "37634dacb6d0a53bc4305372deec89ab03e42363dac2addc01e0a29262491117",
-  "https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce",
-  "slug_easy_file_uploader_joomla_itx27s_right",
-  "CVE_CVE-2026-107904",
-  "6f44eddd4b3c382e75f5422dbe67061572287fecc8914334aa1a50d4b63a508f",
-  "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension",
   "slug_hackers_use_hidden_chrome_extension_read",
   "5cb40c17d43eb04155282446ee1e735fa37f951f4147c4846900fc4ded8c3277",
   "https://www.vulncheck.com/blog/ai-has-changed-vulncheck",
@@ -998,5 +989,14 @@
   "slug_why_infostealerstolen_passwords_outlive_infection",
   "5c87654fc0f30cd2813c7e9e1b7ddc1367537970fd833f8332c96ed527b7c7de",
   "https://cybersecuritynews.com/iphone-zero-day",
-  "slug_apple_confirms_iphone_zeroday_has_been"
+  "slug_apple_confirms_iphone_zeroday_has_been",
+  "03e08597edede43fb38fb514d345c2e710a9d382f20478bd8b9851c844e259ae",
+  "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+  "slug_microsoft_links_ivanti_credential_abuse_suspected",
+  "ca0ea7108b07230b2baf13026d729f4576667c3cba7e4bcd88d4f0431305d02c",
+  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts",
+  "slug_nestl\u00e9_data_breach_exposed_information_1",
+  "b37ebe8044e370e8cddd18cc02f77b80a1431a73c61197c9959fddcee250c61a",
+  "https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed",
+  "slug_github_warns_thousands_security_could_go"
 ]
