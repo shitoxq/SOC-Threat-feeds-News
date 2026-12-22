@@ -1,15 +1,4 @@
 [
-  "slug_malwarebytes_antivirus_get_50_off_during",
-  "201da1957913adc3ce492d1faa858511c3709e3168cd9ad45e0c6a1f6efbe3d8",
-  "https://cybersecuritynews.com/new-sys010-malware",
-  "slug_new_sys010_malware_uses_fake_facebook",
-  "56a74088527af9689187a09795e7ecad007bee4958b0859056d2b26c32d53d03",
-  "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting",
-  "slug_drupal_installer_patch_left_gap_attackers",
-  "6be3124bcdc031e194c046feb92e8ffd6f3a4db3127af4c2b8d07b4c777b33f8",
-  "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat",
-  "slug_qdir_desktopok_windows_utilities_compromised_push",
-  "f5bc410ea0a9423e5ab0f539b83395ce33c77030876abe9b281bc77fd9753b47",
   "https://cybersecuritynews.com/critical-erlang-otp-flaw",
   "slug_critical_erlangotp_could_let_hackers_impersonate",
   "CVE_CVE-2026-124286",
@@ -998,5 +987,16 @@
   "slug_coinbase_discloses_vendor_data_breach_exposing",
   "ea3cf222c02bdbf8a636534a70034bed416b7f0f8eb6e8ec9d21e827ca3a4eb7",
   "https://cybersecuritynews.com/ikea-customer-data-breach",
-  "slug_ikea_data_breach_exposes_customers_names"
+  "slug_ikea_data_breach_exposes_customers_names",
+  "337447373090f897e735bc5d34f6a02f42fa968c628eaceb6d5111a0ac02ad0d",
+  "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+  "slug_shinyhunters_suspect_accused_plotting_kill_former",
+  "f417b2d1305f6fab5da4e3a0f7d053d708ab5990235554e6c18633c508a01c61",
+  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+  "slug_yazio_data_breach_exposes_personal_data",
+  "e5c7a819331e6e96998e9440e83faa10ce7590adfc6af41326ea9275939d09bd",
+  "https://cybersecuritynews.com/macos-syslogd-vulnerability",
+  "slug_macos_syslogd_vulnerability_cve2026113929_allows_local",
+  "CVE_CVE-2026-113929",
+  "CVE_CVE-2026-11392"
 ]
