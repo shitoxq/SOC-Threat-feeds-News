@@ -1,13 +1,4 @@
 [
-  "slug_hackers_got_into_air_force_cloud",
-  "ad61c53a6fad252cf9632a04ce7a98db10c935ce74ac6dc858199728fb0ea805",
-  "https://www.vulncheck.com/blog/control-web-panel-pre-auth-module-dispatch-rce",
-  "slug_cwp2shell_login_page_that_never_says",
-  "b0bb8d683e00ecff3aa967e66dc27a8a14d1f37c5ad113d2eb48a59d8016468d",
-  "https://gbhackers.com/secret-gmail-access",
-  "slug_hackers_hide_malware_google_sheets_secretly",
-  "11e970eaa6595aa1514e0236f4da3186e3a38866d38b0f0bc93310e4d70a4fee",
-  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records",
   "slug_new_balance_japan_suffers_breach_exposing",
   "7e6a488670055b698300749d8a6a0f3d3027f54535646cf0d2de7efd1cadc57d",
   "https://cybersecuritynews.com/new-balance-japan-data-breach",
@@ -998,5 +989,14 @@
   "slug_apple_patches_mobilebackup_zeroday_exploited_attacks",
   "e8c1a4d40bb9971e7b4f92ed612c3bc56c21420bb005349129ee382bcbc4ec18",
   "https://cybersecuritynews.com/annual-threat-reports-insights-soc",
-  "slug_annual_threat_reports_finding_insights_that"
+  "slug_annual_threat_reports_finding_insights_that",
+  "02c455e249e08c9af7aa025b65f93861141d77d8abc61613c89c482732d7faf2",
+  "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+  "slug_tophantx27s_mopmonk_security_llm_lifts_deepseek",
+  "cc9af313d444f745a3c4704c7a2a77df3c06c28130362a2e86cb86ec4cddeade",
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
+  "slug_hackers_breach_microsoft_cloud_partner_environments",
+  "9e556084bd27da40f7554185101efd89cb190d8e5edfc6e126a198a96f8702c6",
+  "https://cybersecuritynews.com/malicious-ai-coding-skills",
+  "slug_vercel_warns_10000_malicious_ai_coding"
 ]
