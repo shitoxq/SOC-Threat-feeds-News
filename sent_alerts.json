@@ -1,14 +1,4 @@
 [
-  "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant",
-  "slug_ransomware_hackers_use_ai_assistant_target",
-  "3793a98d4e7298c4a71c509c03dd4fec720b7a03423f199675fe7a03bc1e6998",
-  "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people",
-  "slug_boston_scientific_data_breach_exposes_177000",
-  "0de6e8ffad49ea45dcf9d70a9fef575e283d806bcaeeb7579bf95368d9bb66a8",
-  "https://www.vulncheck.com/blog/zbt-endlessdoors",
-  "slug_endlessdoors_phoning_home_pick_uptwenty_router",
-  "98a346af275e20e12f7cdfeb091548ea75cb5a5e2e3408701c8358511335410b",
-  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
   "slug_new_weight2shell_attack_hides_ai_backdoors",
   "eb8ff9fb39094fde70b1dc6a46591a206bdc29bf79390a1386c3a1303054fa04",
   "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes",
@@ -998,5 +988,15 @@
   "slug_infratrust_warns_exploited_network_device_aipowered",
   "7dba63112e12a2d582bbd42043a7f3d3711b63097610946871d8eb3ab1f06b0f",
   "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities",
-  "slug_552_linux_kernel_security_advisories_two"
+  "slug_552_linux_kernel_security_advisories_two",
+  "a4d4fba3af4d839c90cab6d20b725cc51c2f6b1e097cedd5b5ad60f7be5a9263",
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "slug_critical_mongodb_ops_manager_lets_unauthenticated",
+  "CVE_CVE-2026-155101",
+  "312cd7d4dc96082c0d0f71192ed85d7a4e82396b4ea1808a60b6d1cc44d8134f",
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
+  "slug_w3c_resets_all_account_passwords_after",
+  "ba9bff641160d184b7b8c7f200fc4fa8692a478d97c301905fe76d2a518b802c",
+  "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
+  "slug_cisa_calls_urgent_patching_servicenow_exploited"
 ]
