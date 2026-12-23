@@ -1,13 +1,4 @@
 [
-  "slug_new_balance_japan_suffers_breach_exposing",
-  "7e6a488670055b698300749d8a6a0f3d3027f54535646cf0d2de7efd1cadc57d",
-  "https://cybersecuritynews.com/new-balance-japan-data-breach",
-  "slug_new_balance_japan_data_breach_exposes",
-  "088c90ff4e7dbcd8578e3cbfb8bf229c66dde5bf9a0bf8ccf9770b30e2975ded",
-  "https://www.vulncheck.com/blog/vulnerability-and-exploitation-risks-of-ai",
-  "slug_exploring_risks_impacts_ai_vulnerability_discovery",
-  "bf90a82d9b9573abad89d9aab5ed364c267595bdb588503abca9a098d1647997",
-  "https://www.vulncheck.com/blog/php2shell-vulnerabilities",
   "slug_php2shell_vulnerabilities_cve2026109618_cve2026109619two_critical_vulnerabilities",
   "CVE_CVE-2026-109618",
   "CVE_CVE-2026-109619",
@@ -998,5 +989,14 @@
   "slug_hackers_breach_microsoft_cloud_partner_environments",
   "9e556084bd27da40f7554185101efd89cb190d8e5edfc6e126a198a96f8702c6",
   "https://cybersecuritynews.com/malicious-ai-coding-skills",
-  "slug_vercel_warns_10000_malicious_ai_coding"
+  "slug_vercel_warns_10000_malicious_ai_coding",
+  "d030a487927dd861bd063ebac5ae0640e1756d39a8639b5c794ef215093e9b75",
+  "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach",
+  "slug_hackers_bypass_microsoft_mfa_create_admin",
+  "8cba2b44a643a8e275f4290def901936c7bebaffd9fa7ed0e7d710f3ae1399f6",
+  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach",
+  "slug_1_million_email_addresses_exposed_nestle",
+  "04ca1e4792bd01eef03431d901aac4ebdcaef5406082e7520b2d3b5eff6a7f3f",
+  "https://www.vulncheck.com/blog/canary-pre-exploitation-activity",
+  "slug_seeing_what_attackers_do_before_they"
 ]
