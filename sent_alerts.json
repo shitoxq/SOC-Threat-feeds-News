@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-  "slug_android_malware_targets_182_banks_uses",
-  "615a16f1c20bfe6b021d0d06771afc7717deb9751902c2b638e7993ef60b9291",
-  "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
-  "slug_easydns_data_breach_exposes_customer_personal",
-  "6ddd15b27a265270eb1dd6c985a8f48c51d0d20a7d00d4a82ff6a42c0b57c79d",
-  "https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support",
-  "slug_grapheneos_holds_off_pixel_11_support",
-  "502af0f0f6e25b190e1a0e83970c2f20a7d3742ec3fd3a74aa0b921d3c2b1b90",
   "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant",
   "slug_ransomware_hackers_use_ai_assistant_target",
   "3793a98d4e7298c4a71c509c03dd4fec720b7a03423f199675fe7a03bc1e6998",
@@ -998,5 +989,14 @@
   "1ca0381655c4a73310b7622d6619d25984d3b4924c01f2b247777d4efeadab95",
   "https://cybersecuritynews.com/node-js-json-parse-vulnerability",
   "slug_critical_nodejs_lets_hackers_crash_servers",
-  "CVE_CVE-2026-143945"
+  "CVE_CVE-2026-143945",
+  "b3c8df720cee7c1597497bceae8575142775cef8d1ff5e00941efaad35cf0597",
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+  "slug_new_wa_sync_malware_steals_whatsapp",
+  "793ae5573437cc0b8e355f00e71224a2ca8aabdb25d046bacd68b9ba39ace39e",
+  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
+  "slug_infratrust_warns_exploited_network_device_aipowered",
+  "7dba63112e12a2d582bbd42043a7f3d3711b63097610946871d8eb3ab1f06b0f",
+  "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities",
+  "slug_552_linux_kernel_security_advisories_two"
 ]
