@@ -1,14 +1,4 @@
 [
-  "https://www.vulncheck.com/blog/revenge-of-the-sd-wan-cve-2026-76504",
-  "slug_revenge_sdwan_exploring_exploiting_yet_another",
-  "CVE_CVE-2026-76504",
-  "afb83c8acb83aff4166c5f5468374967c81cc21c11e19116d86385e371ecdd19",
-  "https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system",
-  "slug_flight_centre_travel_group_warns_customer",
-  "30c32e408bf70bc21f42c4302706cea081d8b6d13841cf8f75ab79766499b591",
-  "https://ipurple.team/2026/08/04/provisioning-packages",
-  "slug_provisioning_packages",
-  "f050259bd330d896d46e3a4d7014a05d7ad48136d4fc60cf45691709a64ce81d",
   "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
   "slug_android_malware_targets_182_banks_uses",
   "615a16f1c20bfe6b021d0d06771afc7717deb9751902c2b638e7993ef60b9291",
@@ -998,5 +988,15 @@
   "7143ece2eea88c6c5774d15d173d574f9cc7ea5fdcdb60b477ab048597bec9b6",
   "https://www.vulncheck.com/blog/coturn-banner-grab-memory-leak",
   "slug_threat_hunting_using_memory_leaks_banner",
-  "CVE_CVE-2026-104074"
+  "CVE_CVE-2026-104074",
+  "c15c7b0015660e5af9674b470f2a40d969b3964d92ec0d353c39735c13327189",
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "slug_dnssec_let_attackers_trick_major_dns",
+  "afe66a280596cf9f46fcdfaa3307548bf84a7d9583c6593fe505e366208e37fb",
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users",
+  "slug_game_marketplace_itchio_discloses_data_breach",
+  "1ca0381655c4a73310b7622d6619d25984d3b4924c01f2b247777d4efeadab95",
+  "https://cybersecuritynews.com/node-js-json-parse-vulnerability",
+  "slug_critical_nodejs_lets_hackers_crash_servers",
+  "CVE_CVE-2026-143945"
 ]
