@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-97631",
-  "b05345ef761ced71e781e8ed83f687574e95f0b85f697f01d011364ca0209946",
-  "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history",
-  "slug_google_lets_users_opt_out_ai",
-  "6d6531a65ffe98cce637376320701447ba7c198098b65682a0d11a8cac39d9c5",
-  "https://www.securityweek.com/easydns-data-breach-impacts-customer-information",
-  "slug_easydns_data_breach_impacts_customer_information",
-  "c703e7c4e607a05082b39ace1bca99363184a702dddd25d56beaf93775c0f9b1",
-  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
   "slug_whatsapp_force_iphone_users_update_ios",
   "2edff55d7444571a3c438fe934f06280bc631a4c289cda768b92ebd8df9faa63",
   "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected",
@@ -998,5 +989,14 @@
   "slug_financial_services_giant_voya_discloses_data",
   "d2199428dfe9b4be1c1b4e5009afd811142250ef71074066d13a3e8549105a6d",
   "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears",
-  "slug_xerox_shares_jump_136_ai_cyberattack"
+  "slug_xerox_shares_jump_136_ai_cyberattack",
+  "1d81e82624abee63893b676d1c4affce2779b5756880f793cbdc593370391c80",
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "slug_microsoft_warns_unpatched_smb_that_defeats",
+  "146517d8f7b14e06652866b268634dea303c8b227edaf7a13d88a7a972457bb9",
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+  "slug_servicenow_warns_ai_platform_zeroday_exploited",
+  "d48c1b62a33780e2e87ae1e4a21aa148ced82a35101cb1766505937a9f708ded",
+  "https://cybersecuritynews.com/casio-yotpo-data-breach",
+  "slug_135_million_casio_customers_exposed_thirdparty"
 ]
