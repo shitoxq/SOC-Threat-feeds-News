@@ -1,14 +1,4 @@
 [
-  "slug_whatsapp_force_iphone_users_update_ios",
-  "2edff55d7444571a3c438fe934f06280bc631a4c289cda768b92ebd8df9faa63",
-  "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected",
-  "slug_japanx27s_largest_power_company_jera_hacked",
-  "737f096f6c52ef89434f2036a157607bd56e9bacce793b91037f1febd85b7d69",
-  "https://cybersecuritynews.com/entra-id-mfa-verification",
-  "slug_microsoft_add_extra_validation_step_entra",
-  "3821056ce961c81f0188e71b7c96f27676687e262034725169632eeebb04fd3e",
-  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-  "slug_microsoft_details_aiassisted_isp_attack_that",
   "ac11b4272146420205ec246bbbb9d2a1b49d1ae61c95927f99100224f479788a",
   "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
   "slug_fake_2fa_ai_apps_microsoft_store",
@@ -998,5 +988,15 @@
   "slug_servicenow_warns_ai_platform_zeroday_exploited",
   "d48c1b62a33780e2e87ae1e4a21aa148ced82a35101cb1766505937a9f708ded",
   "https://cybersecuritynews.com/casio-yotpo-data-breach",
-  "slug_135_million_casio_customers_exposed_thirdparty"
+  "slug_135_million_casio_customers_exposed_thirdparty",
+  "ce0a01345b9eb5a20a05eb29b748ca46cde937c8481ff8979724d34db9a57d5f",
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "slug_attackers_exploit_3_critical_trellix_hx",
+  "CVE_CVE-2026-107101",
+  "eb23ca96538ba1398687cd21e05797be849958012d8d6ec968cff48acae07628",
+  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+  "slug_kfc_japan_warns_data_breach_affecting",
+  "a1a41aca8dec9eedc8da0b048d5b588c7a2847c74376757a6a84dada4ba059b8",
+  "https://cybersecuritynews.com/six-malicious-chrome-extensions",
+  "slug_six_malicious_chrome_extensions_target_rust"
 ]
