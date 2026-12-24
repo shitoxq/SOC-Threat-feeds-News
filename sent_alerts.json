@@ -1,13 +1,4 @@
 [
-  "ac11b4272146420205ec246bbbb9d2a1b49d1ae61c95927f99100224f479788a",
-  "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
-  "slug_fake_2fa_ai_apps_microsoft_store",
-  "acbc0f69b57a972542cd179f4f74828c4540eec82b212f8cc1e1ddf1db3803a4",
-  "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw",
-  "slug_cisa_flags_rejetto_hfs_used_hackers",
-  "CVE_CVE-2026-61500",
-  "b2659a44053d01c898ba9ce5744c848bc2db95047c1d8d1ee28e9aacd479df7a",
-  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
   "slug_new_tzrat_android_malware_silently_hijacks",
   "a201ff6868516883ff286b77ac37c371855bae2292fb5c158ace1a1a0fff5082",
   "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions",
@@ -998,5 +989,14 @@
   "slug_kfc_japan_warns_data_breach_affecting",
   "a1a41aca8dec9eedc8da0b048d5b588c7a2847c74376757a6a84dada4ba059b8",
   "https://cybersecuritynews.com/six-malicious-chrome-extensions",
-  "slug_six_malicious_chrome_extensions_target_rust"
+  "slug_six_malicious_chrome_extensions_target_rust",
+  "d99f24c7d7d13030b48c91392be88056b0d1d0b5c18955c7d220c7d536bd6306",
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "slug_papercut_warns_aigenerated_attacks_targeting_internetfacing",
+  "6abdb8cfb1c801715785e2b13a7eb41f41aa38883018eb93005c8d27ec4c3c11",
+  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+  "slug_papercut_ng_mf_servers_targeted_aiassisted",
+  "7cb655444537a8f1269452e2a263c3894f45b16317197bd4539afab78ecb9c8f",
+  "https://cybersecuritynews.com/hackers-target-trucking-firms",
+  "slug_hackers_target_trucking_firms_android_spyware"
 ]
