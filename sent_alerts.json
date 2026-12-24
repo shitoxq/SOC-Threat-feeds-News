@@ -1,13 +1,4 @@
 [
-  "slug_new_weight2shell_attack_hides_ai_backdoors",
-  "eb8ff9fb39094fde70b1dc6a46591a206bdc29bf79390a1386c3a1303054fa04",
-  "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes",
-  "slug_new_google_authenticator_update_locks_ios",
-  "ded00584fcba450f66b8bb22a41ae5efd45fad3de8b628141d50381f77b838fb",
-  "https://cybersecuritynews.com/google-confirms-account-suspension-error",
-  "slug_google_confirms_account_suspension_error_expands",
-  "b6dcf4536bc0a74ffe800609cb2b316bc0c5277abce86600d555a88cdc8fa027",
-  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
   "slug_greedyrat_botnet_turns_hijacked_android_tv",
   "e5d498ee3950c6d4f30730ee7e42923694787e1613a908e883c0ea88408e17f5",
   "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
@@ -998,5 +989,14 @@
   "slug_w3c_resets_all_account_passwords_after",
   "ba9bff641160d184b7b8c7f200fc4fa8692a478d97c301905fe76d2a518b802c",
   "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
-  "slug_cisa_calls_urgent_patching_servicenow_exploited"
+  "slug_cisa_calls_urgent_patching_servicenow_exploited",
+  "97dd3880847afd9a35e3aa4d061070e403e6963f1b45fe969e17e5d9d90b42e9",
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "slug_anthropic_says_opensource_maintainers_patched_21337",
+  "b6b1573ad697341274fa910b8d2cef2062fc20e55454530225ce43bcaee01e07",
+  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+  "slug_casio_says_yotpo_breach_exposed_135",
+  "3eb5b268333410701dc4cf3e67cd00d0db90e9b71017255f642aa46de2951623",
+  "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands",
+  "slug_voya_financial_discloses_data_breach_impacting"
 ]
