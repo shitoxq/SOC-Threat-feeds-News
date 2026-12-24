@@ -1,14 +1,4 @@
 [
-  "slug_greedyrat_botnet_turns_hijacked_android_tv",
-  "e5d498ee3950c6d4f30730ee7e42923694787e1613a908e883c0ea88408e17f5",
-  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
-  "slug_turnitin_confirms_student_data_exposed_education",
-  "f426a482b0e64e374cbee0a3eca70b9e219db1e8d4599bae83fa78d6a4944711",
-  "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw",
-  "slug_hackers_could_exploit_critical_rabbitmq_gain",
-  "8fa00f315dca2190f908c5822e0f3e838213e2ecdfae4911269ec60c4819164e",
-  "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-  "slug_google_anthropic_ai_found_18yearold_uefi",
   "CVE_CVE-2026-97631",
   "b05345ef761ced71e781e8ed83f687574e95f0b85f697f01d011364ca0209946",
   "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history",
@@ -998,5 +988,15 @@
   "slug_casio_says_yotpo_breach_exposed_135",
   "3eb5b268333410701dc4cf3e67cd00d0db90e9b71017255f642aa46de2951623",
   "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands",
-  "slug_voya_financial_discloses_data_breach_impacting"
+  "slug_voya_financial_discloses_data_breach_impacting",
+  "345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "slug_hackers_exploit_two_quantum_catdv_zerodays",
+  "CVE_CVE-2026-156441",
+  "4270f7b19581c110a1fd78bf483df4d343e785bac69b3dca670f41805212203a",
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info",
+  "slug_financial_services_giant_voya_discloses_data",
+  "d2199428dfe9b4be1c1b4e5009afd811142250ef71074066d13a3e8549105a6d",
+  "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears",
+  "slug_xerox_shares_jump_136_ai_cyberattack"
 ]
