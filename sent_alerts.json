@@ -1,13 +1,4 @@
 [
-  "22d9284f36ddf391b97b1ef08d0b3d8ec5d69ad395f68afad7dde47b2d45789d",
-  "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
-  "slug_woolworths_discloses_data_breach_affecting_14",
-  "2e7de590978fab97178a47def1a7fe573dde286d40a8b4010e2e32db3b691036",
-  "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws",
-  "slug_critical_veeam_backup_replication_let_hackers",
-  "aed08a179ce440aa9683a516983a2f48e505716bede0ff91fb799b1fe284ea61",
-  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-  "slug_hackers_target_russia_belarus_eagerbee_backdoor",
   "033c4846d81a1b377099840acae3aed40eb9e7c4798ffbee8ed4c897881b6cd8",
   "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware",
   "slug_hackers_use_820_youtube_videos_spread",
@@ -998,5 +989,14 @@
   "slug_kfc_japan_data_breach_exposes_potentially",
   "d8d54d19e3c4c636eff67577aca8101207ae1ea1ed961b09e2c2fc3a7b5d7fab",
   "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw",
-  "slug_other_news_rsa_quantum_research_polish"
+  "slug_other_news_rsa_quantum_research_polish",
+  "6db379bbc81eb79d467da42aced22624be66a50d4d77dea66233ccd6c5bc77d2",
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "slug_adminer_fixes_critical_preauth_rce_but",
+  "70af9ebc88de0d38f3e88e19662b11942e36187f473775a6fe8d250bd62e2987",
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+  "slug_google_finds_yearold_anacron_backdoor_affecting",
+  "ebf02190115de9dd3369ca26f695568611c09243b06365123b5be20de9e46f88",
+  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+  "slug_scylladb_cloud_breach_exposes_customer_data"
 ]
