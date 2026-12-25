@@ -1,14 +1,4 @@
 [
-  "bd8b221d65ad4468cab58b3349ae0412d0fc14f66f8341a37b950e7e137d7774",
-  "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence",
-  "slug_reclaiming_soc_capacity_how_get_more",
-  "2ae17f797359b78309773d95d3db8ec8acdb79f52b9e0e1e16828d127bebe99c",
-  "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders",
-  "slug_github_history_exposes_two_years_chinese",
-  "dcfb10888b4cb3bf10dc726d5d94de87266c05f079eaa11270f805aa830693b5",
-  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-  "slug_critical_21yearold_linux_kernel_lets_attackers",
-  "CVE_CVE-2026-139281",
   "31511d391d9f2540c81a41b762021ecd6c2e0e255bc8daefab03093275ff717c",
   "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
   "slug_doordash_discloses_data_breach_caused_aipowered",
@@ -998,5 +988,15 @@
   "https://www.vulncheck.com/blog/php2shell-package-intelligence",
   "slug_from_one_sbom_line_patch_plan",
   "CVE_CVE-2026-109618",
-  "CVE_CVE-2026-109619"
+  "CVE_CVE-2026-109619",
+  "959925edd58a103761fdf212817470293ff52b9d13098b646b9cb07ab7e4f353",
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "slug_ios_certificate_could_let_nearby_attackers",
+  "CVE_CVE-2026-114015",
+  "13e705d8010815d058e8ad5b62df0aad0cac23acdfb0e836547589f155eed07f",
+  "https://cybersecuritynews.com/new-sourcekit",
+  "slug_new_sourcekit_browserinthemiddle_phishing_kit_targets",
+  "786920cbb41cdb2eb2f325c2d4e2c86f08dfcf6ddfc70346d3f8aadf4d5766c9",
+  "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+  "slug_three_movable_type_vulnerabilities_exploited_attacks"
 ]
