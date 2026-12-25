@@ -1,15 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-  "slug_patches_take_weeks_herex27s_what_do",
-  "8f2edfabdc100619d41804815875b674d68ac96068783a8f8e0a53471337f4b9",
-  "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs",
-  "slug_uk_announces_ransomware_payment_ban_public",
-  "92638475d7d41766c2a1f2afc4eda3a7736871fe9b90ed9a1240a074caa88f49",
-  "https://cybersecuritynews.com/russian-apt29-linked-hackers",
-  "slug_russian_apt29linked_hackers_turn_hotel_wifi",
-  "9065187bebf123cfbc2bddebaebb232e9e5cb9b66401039d7c2cc49e3687bb73",
-  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-  "slug_lunex_stealer_targets_european_hospitality_firms",
   "bd8b221d65ad4468cab58b3349ae0412d0fc14f66f8341a37b950e7e137d7774",
   "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence",
   "slug_reclaiming_soc_capacity_how_get_more",
@@ -998,5 +987,16 @@
   "slug_singapore_healthcare_data_breach_impacts_11",
   "0ccba8ff78be0f92677af18fdc9a95b3e5f2ff22a0713b4c23dd9c93d83e1fb9",
   "https://cybersecuritynews.com/microsoft-finds-artex-hackers",
-  "slug_microsoft_finds_artex_hackers_exfiltrated_1925"
+  "slug_microsoft_finds_artex_hackers_exfiltrated_1925",
+  "df5d3ae2f986e3ee2001a77958a5abc912a821ddfb08b4e5fae5cae8e2177e52",
+  "https://cybersecuritynews.com/debian-anacron-backdoor",
+  "slug_google_uncovers_yearold_backdoor_debians_anacron",
+  "02d1d1242688b5b2c5c1bc3dda44b6e268b8ecbfbd25fc55dd9977f1b118ab7d",
+  "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+  "slug_cisa_orders_urgent_fixes_two_quantum",
+  "8789ec2562a1c389f08a0ceca4acf1c9a33d7e1aad849077d40f1510fc872b1d",
+  "https://www.vulncheck.com/blog/php2shell-package-intelligence",
+  "slug_from_one_sbom_line_patch_plan",
+  "CVE_CVE-2026-109618",
+  "CVE_CVE-2026-109619"
 ]
