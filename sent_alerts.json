@@ -1,13 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents",
-  "slug_critical_jetbrains_teamcity_exploited_hijack_build",
-  "CVE_CVE-2026-136858",
-  "52c2bb33996ebaf08439d17d59fda03d7588e5b2851262e2bc3b029d2e1cfe1a",
-  "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models",
-  "slug_deepseek_may_restrict_opensource_ai_models",
-  "6dcd4befc65ad7fc3c854e3cc617ae1fdbf2d52c721ae7d165c5c2de1f51704c",
-  "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-  "slug_artex_was_taken_down_but_7596",
   "dc6c0bc0d480b26c0b943c9ee1cc9ad2bad26581c938287ec4d6f2e986552672",
   "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads",
   "slug_gskill_website_hacked_distribute_malware_software",
@@ -998,5 +989,14 @@
   "37634dacb6d0a53bc4305372deec89ab03e42363dac2addc01e0a29262491117",
   "https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce",
   "slug_easy_file_uploader_joomla_itx27s_right",
-  "CVE_CVE-2026-107904"
+  "CVE_CVE-2026-107904",
+  "b1b86a7fbec937cba901c49591780aa14d46f2223a5cfd29f0e5f40a705c866b",
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+  "slug_interpolled_cyber_fraud_operation_seizes_142",
+  "74df6f2eea853f16a66ad57f7082653de29f773850b1718c81e25d73f240bc63",
+  "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+  "slug_open_source_projects_fix_21000_issues",
+  "5cb40c17d43eb04155282446ee1e735fa37f951f4147c4846900fc4ded8c3277",
+  "https://www.vulncheck.com/blog/ai-has-changed-vulncheck",
+  "slug_ai_has_changed_vulncheckvulncheckx27s_initial_access"
 ]
