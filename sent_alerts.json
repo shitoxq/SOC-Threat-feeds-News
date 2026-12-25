@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-  "slug_google_fixes_android_video_decoder_ims",
-  "fb83346b4abe235deeeb2909902016ccd3b2aa02a21bdab0368d605289f2beb7",
-  "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens",
-  "slug_new_tzrat_android_malware_silently_livestreams",
-  "660b8aa5205755cf2ab22833604353b9e706c6cd1fb94bc80c54971fa798eafa",
-  "https://cybersecuritynews.com/android-17-security-updates",
-  "slug_google_strengthens_android_17_protect_phones",
-  "51d23bbd57d3e9bb1fbef32216a31a5887d55a050d62efac45360562fb366517",
   "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
   "slug_patches_take_weeks_herex27s_what_do",
   "8f2edfabdc100619d41804815875b674d68ac96068783a8f8e0a53471337f4b9",
@@ -998,5 +989,14 @@
   "slug_microsoft_shares_mitigations_unpatched_windows_smb",
   "5903ef867a4ce719497a37dee8d4b1de2e817639c1ae715c1322c62f7331a092",
   "https://cybersecuritynews.com/csb-bank-cyber-incident",
-  "slug_csb_bank_reports_unauthorized_transactions_after"
+  "slug_csb_bank_reports_unauthorized_transactions_after",
+  "08ed2dd594a42345258aff3e3a8ed1fec76a7f465705d05a02e6cc2f66f178a8",
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+  "slug_threatsday_signal_tip_line_hijack_malicious",
+  "a6fe285158f80e59833dc5737f3201957ecd602b22252ed4bc2a36590ed51c0a",
+  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+  "slug_singapore_healthcare_data_breach_impacts_11",
+  "0ccba8ff78be0f92677af18fdc9a95b3e5f2ff22a0713b4c23dd9c93d83e1fb9",
+  "https://cybersecuritynews.com/microsoft-finds-artex-hackers",
+  "slug_microsoft_finds_artex_hackers_exfiltrated_1925"
 ]
