@@ -1,14 +1,4 @@
 [
-  "033c4846d81a1b377099840acae3aed40eb9e7c4798ffbee8ed4c897881b6cd8",
-  "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware",
-  "slug_hackers_use_820_youtube_videos_spread",
-  "6300a6cf7d7c2c73a064d30e4c7b3c92e0555c5753cfd36b52e934de350a2d7f",
-  "https://cybersecuritynews.com/4everable2shell-flaw",
-  "slug_hackers_exploit_nable_ncentral_4everable2shell_gain",
-  "b28747164e9327a58aaa6e8da94e3d161e31468b6f32ce3983b380aa66f3b0c4",
-  "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-  "slug_github_commit_history_exposes_80409_espionage",
-  "4d6752de58a46c4544adc8049d108613bda513af796ea0c97b0f7cbee0f00929",
   "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents",
   "slug_critical_jetbrains_teamcity_exploited_hijack_build",
   "CVE_CVE-2026-136858",
@@ -998,5 +988,15 @@
   "slug_google_finds_yearold_anacron_backdoor_affecting",
   "ebf02190115de9dd3369ca26f695568611c09243b06365123b5be20de9e46f88",
   "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
-  "slug_scylladb_cloud_breach_exposes_customer_data"
+  "slug_scylladb_cloud_breach_exposes_customer_data",
+  "b06e0d0936265cd6b40d2c6ee48dc7727858091b257269b46692d163fff6e358",
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "slug_attacker_abuses_universitys_firewall_wordpress_campaign",
+  "1e83e81b4385ddae066ec8a65e288af32f3d44cd1a30b4c6466e7630d2e65e20",
+  "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal",
+  "slug_palo_alto_networks_acquire_terra_security",
+  "37634dacb6d0a53bc4305372deec89ab03e42363dac2addc01e0a29262491117",
+  "https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce",
+  "slug_easy_file_uploader_joomla_itx27s_right",
+  "CVE_CVE-2026-107904"
 ]
