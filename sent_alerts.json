@@ -1,13 +1,4 @@
 [
-  "31511d391d9f2540c81a41b762021ecd6c2e0e255bc8daefab03093275ff717c",
-  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
-  "slug_doordash_discloses_data_breach_caused_aipowered",
-  "3413d9847cca5470e0c0f4053f9dcc21ed289c4499582cc37d8703c479784015",
-  "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested",
-  "slug_gta_vi_pc_port_developer_reportedly",
-  "1d81972618967979a5ac2338f3acd771f76c61387f325987e374e88d28053dc4",
-  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-  "slug_new_unpatched_zimbra_lets_hackers_keep",
   "22d9284f36ddf391b97b1ef08d0b3d8ec5d69ad395f68afad7dde47b2d45789d",
   "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
   "slug_woolworths_discloses_data_breach_affecting_14",
@@ -998,5 +989,14 @@
   "slug_new_sourcekit_browserinthemiddle_phishing_kit_targets",
   "786920cbb41cdb2eb2f325c2d4e2c86f08dfcf6ddfc70346d3f8aadf4d5766c9",
   "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
-  "slug_three_movable_type_vulnerabilities_exploited_attacks"
+  "slug_three_movable_type_vulnerabilities_exploited_attacks",
+  "1a034c3c76a420e8c96fd4e477d8be50db06060b48284455ffb6198e1c880622",
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "slug_lazarus_deploys_rewritten_blindingcan_tools_decrypt",
+  "f3690533aa96c798a052224a0bd796c884250ee0de6dc2fec04a8bc48ce5c922",
+  "https://cybersecuritynews.com/kfc-japan-data-breach",
+  "slug_kfc_japan_data_breach_exposes_potentially",
+  "d8d54d19e3c4c636eff67577aca8101207ae1ea1ed961b09e2c2fc3a7b5d7fab",
+  "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw",
+  "slug_other_news_rsa_quantum_research_polish"
 ]
