@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-80325",
-  "ae222cd99fc68e817d1b123d189432a093e5b736aede6c20ea7accc134cdc463",
-  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
-  "slug_google_chrome_block_ecdsa_p256_ca",
-  "79bb9b9d622f0859fdc4467cc22280c48fe1e8ab27fa1ef0d748879a3d0f9dc1",
-  "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability",
-  "slug_cisa_warns_microsoft_azure_api_authorization",
-  "CVE_CVE-2026-139934",
-  "400e7dc88988082ef9ea701bb68c8b50ee92d8f07e882779f7866ad37d6a1ec6",
   "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
   "slug_google_chrome_distrust_p256_ca_keys",
   "ec6c699e25ddba5f7d120329b4d609a894742eecdc138a5ff9cd65ac207ffdbd",
@@ -998,5 +989,14 @@
   "slug_attackers_exploit_cves_harvest_credentialscredentialharvesting_attempts",
   "de583f2263264c2cfe482d74c8725aeab6a445b0b1a08e771ebd78bf5aa83cac",
   "https://gbhackers.com/kfc-japan-data-breach",
-  "slug_kfc_japan_data_breach_could_impact"
+  "slug_kfc_japan_data_breach_could_impact",
+  "ae7e46dbea821d3fb7302c592acd7eec5ccda7eaff5b10685ed11059e1db61b0",
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "slug_webrtc_skimmer_may_have_stolen_32000",
+  "09d9323cdfde315a382287ad153001a2c3dd9925bd6a4f212da73ed50e7bbaf8",
+  "https://www.vulncheck.com/blog/microsoft-secret-hunter",
+  "slug_same_attacker_different_door_our_canaries",
+  "43f6be1c1521843ed33f16621edba0977ef9242df52f2145cf56db37438b1bfc",
+  "https://gbhackers.com/rekoobe-backdoor-linux-systems-2",
+  "slug_new_rekoobe_backdoor_targets_linux_systems"
 ]
