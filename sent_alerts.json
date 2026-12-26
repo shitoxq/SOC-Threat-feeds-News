@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-  "slug_google_chrome_distrust_p256_ca_keys",
-  "ec6c699e25ddba5f7d120329b4d609a894742eecdc138a5ff9cd65ac207ffdbd",
-  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
-  "slug_openemr_healthcare_software_bugs_exploited_credential",
-  "152587f3aae15581833a41bd5352385e801673a13ddfff22af58916bb4b3902f",
-  "https://cybersecuritynews.com/g-skills-official-website-hacked",
-  "slug_gskills_official_website_hacked_deliver_windows",
-  "c35a2012f81e600195b31b8ad8407a81c655006195a31f4b2ed5503d267bce35",
   "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
   "slug_state_cybersecurity_age_ai",
   "67437944d09646a51f053b95e8f2bfc2a29f82d271ea2bddf8af7a95814f6ee0",
@@ -998,5 +989,14 @@
   "slug_same_attacker_different_door_our_canaries",
   "43f6be1c1521843ed33f16621edba0977ef9242df52f2145cf56db37438b1bfc",
   "https://gbhackers.com/rekoobe-backdoor-linux-systems-2",
-  "slug_new_rekoobe_backdoor_targets_linux_systems"
+  "slug_new_rekoobe_backdoor_targets_linux_systems",
+  "ad61c53a6fad252cf9632a04ce7a98db10c935ce74ac6dc858199728fb0ea805",
+  "https://www.vulncheck.com/blog/control-web-panel-pre-auth-module-dispatch-rce",
+  "slug_cwp2shell_login_page_that_never_says",
+  "de1d912a517a27a2e3d315bec8b611576a2a24deeb02f77b73ba2c5d320f27f5",
+  "https://gbhackers.com/agentic-ai-frameworks",
+  "slug_hackers_combine_agentic_ai_frameworks_traditional",
+  "577891462602df93bb3b67b16a0a4490e740675bbb6b89d5c5fe1414241df78a",
+  "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report",
+  "slug_cybercriminals_find_new_ways_weaponize_ai"
 ]
