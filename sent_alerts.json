@@ -1,13 +1,4 @@
 [
-  "dc6c0bc0d480b26c0b943c9ee1cc9ad2bad26581c938287ec4d6f2e986552672",
-  "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads",
-  "slug_gskill_website_hacked_distribute_malware_software",
-  "9dabed8d79f2b915046c558689c267efdf09e50462d9ad8c35124f1d9f589c6d",
-  "https://cybersecuritynews.com/phantomscan-malware",
-  "slug_phantomscan_malware_abuses_signed_canon_utility",
-  "161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd",
-  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-  "slug_cisa_warns_3_critical_pingidm_azure",
   "CVE_CVE-2026-80325",
   "ae222cd99fc68e817d1b123d189432a093e5b736aede6c20ea7accc134cdc463",
   "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
@@ -998,5 +989,14 @@
   "slug_open_source_projects_fix_21000_issues",
   "5cb40c17d43eb04155282446ee1e735fa37f951f4147c4846900fc4ded8c3277",
   "https://www.vulncheck.com/blog/ai-has-changed-vulncheck",
-  "slug_ai_has_changed_vulncheckvulncheckx27s_initial_access"
+  "slug_ai_has_changed_vulncheckvulncheckx27s_initial_access",
+  "29356c40f4d45a359bb0c119b54725a566914082d1b249efa94a4749358fdcca",
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "slug_hackers_exploit_coinbase_deposit_processing_bug",
+  "8a4d4e90c57635d4eb02e5871358f631d07e29ae20539287b8a8341c2a186001",
+  "https://www.vulncheck.com/blog/credential-harvesting",
+  "slug_attackers_exploit_cves_harvest_credentialscredentialharvesting_attempts",
+  "de583f2263264c2cfe482d74c8725aeab6a445b0b1a08e771ebd78bf5aa83cac",
+  "https://gbhackers.com/kfc-japan-data-breach",
+  "slug_kfc_japan_data_breach_could_impact"
 ]
