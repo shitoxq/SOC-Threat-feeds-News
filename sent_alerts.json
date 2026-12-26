@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-  "slug_state_cybersecurity_age_ai",
-  "67437944d09646a51f053b95e8f2bfc2a29f82d271ea2bddf8af7a95814f6ee0",
-  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams",
-  "slug_ctm360_fake_google_play_app_store",
-  "2a061ab754e9d6561c25be3d6b07f797278a3291510c8833def2a0478a21eb4e",
-  "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities",
-  "slug_other_news_exploited_veeam_bugs_aiassisted",
-  "3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1",
   "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
   "slug_fbi_warns_hackers_using_autonomous_ai",
   "ae099fd7257aee448983623248a9640a9f703e6a5f7b610d976c8f8239cfe856",
@@ -998,5 +989,14 @@
   "slug_hackers_combine_agentic_ai_frameworks_traditional",
   "577891462602df93bb3b67b16a0a4490e740675bbb6b89d5c5fe1414241df78a",
   "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report",
-  "slug_cybercriminals_find_new_ways_weaponize_ai"
+  "slug_cybercriminals_find_new_ways_weaponize_ai",
+  "7139de57a9bedc751e57a57dc7301042ab3523fd2bc6031cd6f553763685f378",
+  "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+  "slug_coinbase_confirms_christmas_day_exploit_after",
+  "088c90ff4e7dbcd8578e3cbfb8bf229c66dde5bf9a0bf8ccf9770b30e2975ded",
+  "https://www.vulncheck.com/blog/vulnerability-and-exploitation-risks-of-ai",
+  "slug_exploring_risks_impacts_ai_vulnerability_discovery",
+  "f1cee2d8ad97e11a3e5019459b1bc73b1a03463c7a2fcc5cd90edf366aaa27cc",
+  "https://gbhackers.com/coinbase-confirms-christmas-day-exploit",
+  "slug_coinbase_confirms_christmas_day_exploit_estimated"
 ]
