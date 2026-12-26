@@ -1,14 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-  "slug_fbi_warns_hackers_using_autonomous_ai",
-  "ae099fd7257aee448983623248a9640a9f703e6a5f7b610d976c8f8239cfe856",
-  "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk",
-  "slug_acquia_data_breach_puts_customer_credentials",
-  "08897543409bb26104e4a7a4d44892ae1cf7fca62702c2ade4598e2482fa360a",
-  "https://www.vulncheck.com/blog/openemr-under-siege",
-  "slug_openemr_electronic_health_record_platform_under",
-  "c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15",
-  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
   "slug_hackers_exploit_10_veeam_openemr_vulnerabilities",
   "CVE_CVE-2026-58072",
   "90ab452b86fb6579ed1b6d216d510d555bbca5f1c26b8b5a3fbe8ded75d3e325",
@@ -998,5 +988,15 @@
   "slug_exploring_risks_impacts_ai_vulnerability_discovery",
   "f1cee2d8ad97e11a3e5019459b1bc73b1a03463c7a2fcc5cd90edf366aaa27cc",
   "https://gbhackers.com/coinbase-confirms-christmas-day-exploit",
-  "slug_coinbase_confirms_christmas_day_exploit_estimated"
+  "slug_coinbase_confirms_christmas_day_exploit_estimated",
+  "4eab40438d6eb0bac93ad121257e671cb57d5944249a9ed82ffa0a67e1d195ba",
+  "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+  "slug_orlando_health_confirms_disruption_caused_aipowered",
+  "180b7269a390e96408f3caecd58f9e5dfa0578642befc687911c8ef6122f7bbd",
+  "https://www.vulncheck.com/blog/revenge-of-the-sd-wan-cve-2026-76504",
+  "slug_revenge_sdwan_exploring_exploiting_yet_another",
+  "CVE_CVE-2026-76504",
+  "e939eb427ca12444fc111bd15ba1447c7c9050bf285f8816bf8dadf6fd38e7d1",
+  "https://gbhackers.com/microsoft-iis-vulnerability",
+  "slug_hackers_exploit_microsoft_iis_vulnerability_compromise"
 ]
