@@ -1,13 +1,4 @@
 [
-  "slug_hackers_exploit_10_veeam_openemr_vulnerabilities",
-  "CVE_CVE-2026-58072",
-  "90ab452b86fb6579ed1b6d216d510d555bbca5f1c26b8b5a3fbe8ded75d3e325",
-  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers",
-  "slug_mixpanel_discloses_new_security_breach_impacting",
-  "d8ddb310c8c2e11a00cd2987b07273df5ac5935fc2412ef7063bd930049667c0",
-  "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban",
-  "slug_uk_advances_targeted_ransomware_payment_ban",
-  "3b5794ee90db264ced630a6fa807b9f9f3c3d113d93a7065eb67ad1ec5513597",
   "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
   "slug_f5_bets_700_million_ai_agent",
   "1eb7892752fbb3017096d90ce76f720cc285d3b8edb6570a7c9a54243005190b",
@@ -998,5 +989,14 @@
   "CVE_CVE-2026-76504",
   "e939eb427ca12444fc111bd15ba1447c7c9050bf285f8816bf8dadf6fd38e7d1",
   "https://gbhackers.com/microsoft-iis-vulnerability",
-  "slug_hackers_exploit_microsoft_iis_vulnerability_compromise"
+  "slug_hackers_exploit_microsoft_iis_vulnerability_compromise",
+  "c16b5a12d18b4f18d01b7669eafa5809527d0733123c5666d4a8f6bf03d1cf2d",
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
+  "slug_kali_linux_20264_released_5_new",
+  "08897543409bb26104e4a7a4d44892ae1cf7fca62702c2ade4598e2482fa360a",
+  "https://www.vulncheck.com/blog/openemr-under-siege",
+  "slug_openemr_electronic_health_record_platform_under",
+  "dcc0cfeddacdb2b849b978db214a69d7f1408134139f304dd01741157788221d",
+  "https://gbhackers.com/lazarus-hackers-deploy-rewritten-blindingcan-backdoor",
+  "slug_lazarus_hackers_deploy_rewritten_blindingcan_backdoor"
 ]
