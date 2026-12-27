@@ -1,13 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
-  "slug_artexpot_honeypot_exploits_artex_ai_hack",
-  "2b1a51c62db6caf6b7980237937255c7fdd673a7ce146660ea91c5356da2a01a",
-  "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
-  "slug_after_7months_glasswing_overwelms_maintainers_underwhelming",
-  "3819a84b8e355b9b4d88594ace88d07c848fc44b88f91cb0d13fb103e22d7c80",
-  "https://gbhackers.com/exploit-geovision-camera-software",
-  "slug_hackers_exploit_geovision_camera_software_deploy",
-  "afb17754f4a0037092da9bd62ff24899fbba581652471ec18de5468dd8d97cc9",
   "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers",
   "slug_liberty_mutual_investigates_data_breach_after",
   "94d85e4faa2d21490e46f75ac0ab9e79e381819b4acc4d394cb92d44d7b17690",
@@ -998,5 +989,14 @@
   "CVE_CVE-2026-63030",
   "ecba78726ab717ccb77b204561f47edac598d796d170a44e40f94ac00821d0a0",
   "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign",
-  "slug_demon_cookies_kit_fakes_adobe_sign"
+  "slug_demon_cookies_kit_fakes_adobe_sign",
+  "5eefcfe0036f26229ed097aa61cb16eeb953d9ea11325e67afb8e629b1325b46",
+  "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+  "slug_rogers_warns_data_breach_impacting_internet",
+  "48a33f8641e9710d839606ee9bd7b9134f5c5677dad779fec9855e746f43acef",
+  "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws",
+  "slug_cisa_warns_four_actively_exploited_movable",
+  "da6a6aee817912704e114f1fe3180ca2780138d792350e8422282bf81be84c76",
+  "https://www.vulncheck.com/blog/nvidia-gen3c-unauth-pickle-rce",
+  "slug_nvidia_gen3c_unauthenticated_rce_via_pickle"
 ]
