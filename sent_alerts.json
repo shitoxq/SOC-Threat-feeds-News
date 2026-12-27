@@ -1,13 +1,4 @@
 [
-  "https://www.vulncheck.com/blog/wp2shell",
-  "slug_wp2shell_vulnerabilities_cve202660137_cve202663030two_new_wordpress",
-  "CVE_CVE-2026-60137",
-  "CVE_CVE-2026-63030",
-  "0708f600701c20b1118f6698b60f3f7409893c6f7c6e3733f7a4c0a1af5c91cc",
-  "https://gbhackers.com/aws-launches-open-source-credential-daemon",
-  "slug_aws_launches_opensource_credential_daemon_protect",
-  "0f352410e4015c0015992d2374951fc5ca9a5176312c0c18cba267b6ff53c377",
-  "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast",
   "slug_week_review_sap_tightlipped_its_github",
   "47bb5fe1e9f7122c3949600ec72c668fe5ce0498164ea482115e3c0d0969c950",
   "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
@@ -998,5 +989,14 @@
   "slug_google_deepmind_adds_security_checks_between",
   "25722a03df89a0848c034e06ffa87304c86980dd79c4a1edc4674903ba75c3da",
   "https://ipurple.team/2026/08/11/mandatory-user-profile",
-  "slug_mandatory_user_profile"
+  "slug_mandatory_user_profile",
+  "cb62f7559c4f6ae9494e1cf1ef6167f30e7079f6f738aa3d9caf2f53c36b1820",
+  "https://www.vulncheck.com/blog/state-of-exploitation-1h-2026",
+  "slug_vulncheck_state_exploitation_1h2026key_trends_findings",
+  "631f28fae6c39360f12abebcf814d00a82a32a6b3d7940c58d67a5c410a291c7",
+  "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks",
+  "slug_defending_against_agentic_attacks_without_replacing",
+  "30c32e408bf70bc21f42c4302706cea081d8b6d13841cf8f75ab79766499b591",
+  "https://ipurple.team/2026/08/04/provisioning-packages",
+  "slug_provisioning_packages"
 ]
