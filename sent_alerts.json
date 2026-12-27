@@ -1,13 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers",
-  "slug_liberty_mutual_investigates_data_breach_after",
-  "94d85e4faa2d21490e46f75ac0ab9e79e381819b4acc4d394cb92d44d7b17690",
-  "https://cybersecuritynews.com/ddos-protection-for-small-game-servers",
-  "slug_ddos_protection_how_pingplayers_defends_small",
-  "08b01f91df934d0dbfc541ad1d2e60675253f6ae11563d8c0308f21783681182",
-  "https://www.vulncheck.com/blog/cache-me-if-you-can",
-  "slug_cache_me_if_you_can_unpacking",
-  "CVE_CVE-2026-42589",
   "3b2f098769486fa452fcaa5fbb6f77413222e298542add72028bbeaca5b08d93",
   "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
   "slug_patchwork_hackers_target_123_organizations_espionage",
@@ -998,5 +989,14 @@
   "slug_cisa_warns_four_actively_exploited_movable",
   "da6a6aee817912704e114f1fe3180ca2780138d792350e8422282bf81be84c76",
   "https://www.vulncheck.com/blog/nvidia-gen3c-unauth-pickle-rce",
-  "slug_nvidia_gen3c_unauthenticated_rce_via_pickle"
+  "slug_nvidia_gen3c_unauthenticated_rce_via_pickle",
+  "2b1a51c62db6caf6b7980237937255c7fdd673a7ce146660ea91c5356da2a01a",
+  "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
+  "slug_after_7months_glasswing_overwelms_maintainers_underwhelming",
+  "19a1af08e97ecc6a8bcc55835f8e322156998ce5e9a35bb71c21acb71478b789",
+  "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes",
+  "slug_mott_botnet_targets_exposed_android_devices",
+  "b3576d4816150d9d8e5d3f7a7c438b97f6c6acb402586e8d1ba83f2f304436fd",
+  "https://cisoseries.com/cybersecurity-news-haechi-cybercrime-takedown-mongodb-flaw-warning-trellix-hx-flaws",
+  "slug_cybersecurity_news_haechi_cybercrime_takedown_mongodb"
 ]
