@@ -1,15 +1,4 @@
 [
-  "slug_week_review_sap_tightlipped_its_github",
-  "47bb5fe1e9f7122c3949600ec72c668fe5ce0498164ea482115e3c0d0969c950",
-  "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
-  "slug_monash_ivf_data_breach_exposes_fertility",
-  "da6a6aee817912704e114f1fe3180ca2780138d792350e8422282bf81be84c76",
-  "https://www.vulncheck.com/blog/nvidia-gen3c-unauth-pickle-rce",
-  "slug_nvidia_gen3c_unauthenticated_rce_via_pickle",
-  "c1cf02f582aea1a81a38e5d801e4f67be64235ea6b0ee72e9d622f48a6654295",
-  "https://gbhackers.com/microsoft-edge-merkle-tree-certificates",
-  "slug_microsoft_edge_introduce_merkle_tree_certificates",
-  "b7db315819e26481f40aafa5194ffd837f4569ed83c511c4df4ea79090ff5830",
   "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
   "slug_artexpot_honeypot_exploits_artex_ai_hack",
   "2b1a51c62db6caf6b7980237937255c7fdd673a7ce146660ea91c5356da2a01a",
@@ -998,5 +987,16 @@
   "slug_defending_against_agentic_attacks_without_replacing",
   "30c32e408bf70bc21f42c4302706cea081d8b6d13841cf8f75ab79766499b591",
   "https://ipurple.team/2026/08/04/provisioning-packages",
-  "slug_provisioning_packages"
+  "slug_provisioning_packages",
+  "2d4b25cc824eeaca9289c77bc0c3324805a3e905d4e9242eb8d49860e5c321d9",
+  "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+  "slug_vodafone_data_breach_exposes_banking_details",
+  "081f991a134abbe52bc59369ba427be63d27024dcb731b2756ec578cd3233abf",
+  "https://www.vulncheck.com/blog/wp2shell",
+  "slug_wp2shell_vulnerabilities_cve202660137_cve202663030two_new_wordpress",
+  "CVE_CVE-2026-60137",
+  "CVE_CVE-2026-63030",
+  "ecba78726ab717ccb77b204561f47edac598d796d170a44e40f94ac00821d0a0",
+  "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign",
+  "slug_demon_cookies_kit_fakes_adobe_sign"
 ]
