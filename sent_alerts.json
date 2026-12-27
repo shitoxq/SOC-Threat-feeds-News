@@ -1,13 +1,4 @@
 [
-  "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
-  "slug_f5_bets_700_million_ai_agent",
-  "1eb7892752fbb3017096d90ce76f720cc285d3b8edb6570a7c9a54243005190b",
-  "https://www.vulncheck.com/blog/aimy-captcha-less-form-guard-object-injection",
-  "slug_aimy_captchaless_form_guard_antibot_plugin",
-  "33c5a962288cf32baef50ff18947ee12b9610919632c71e2e54c557f505927a6",
-  "https://gbhackers.com/new-phantomnet-backdoor",
-  "slug_hackers_deploy_new_phantomnet_backdoor_target",
-  "abeb774025fb08b32367329469e21e1eb0c6008f316ce51b084f8043c9feafbb",
   "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks",
   "slug_fbi_warns_hackers_using_artex_ai",
   "cb62f7559c4f6ae9494e1cf1ef6167f30e7079f6f738aa3d9caf2f53c36b1820",
@@ -998,5 +989,14 @@
   "slug_openemr_electronic_health_record_platform_under",
   "dcc0cfeddacdb2b849b978db214a69d7f1408134139f304dd01741157788221d",
   "https://gbhackers.com/lazarus-hackers-deploy-rewritten-blindingcan-backdoor",
-  "slug_lazarus_hackers_deploy_rewritten_blindingcan_backdoor"
+  "slug_lazarus_hackers_deploy_rewritten_blindingcan_backdoor",
+  "0de6e8ffad49ea45dcf9d70a9fef575e283d806bcaeeb7579bf95368d9bb66a8",
+  "https://www.vulncheck.com/blog/zbt-endlessdoors",
+  "slug_endlessdoors_phoning_home_pick_uptwenty_router",
+  "80f317bc50e41477daf635f7cf785c22560c092fcf6b3bf810e282ded5f9d130",
+  "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
+  "slug_aidriven_attack_forces_ivanti_shut_down",
+  "ccc11eebb8ec70bcfacc68562e56ccda4476a20c51fd65ab9cfc19809a7a8e69",
+  "https://ipurple.team/2026/08/24/text-template",
+  "slug_text_template"
 ]
