@@ -1,13 +1,4 @@
 [
-  "940dbabdc7e32f79e8401170efca59cea046ce4cdd0775f71968642e36f0294b",
-  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-  "slug_recap_exchange_0day_iphone_exploit_kits",
-  "900f3d1f311fe0aa02ca3ec4c527635311da40b4525b334e2b5de7eb8cd8c1df",
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
-  "slug_hackers_exploit_nvidia_driver_nhn_cloud",
-  "ed877d209c2ead2872346060a66544cd5221f8284971ba85819a7fd3523d7255",
-  "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand",
-  "slug_nestl\u00e9_faces_80_million_ransom_demand",
   "5f3a79a9483b4e39487718ed14577b947cfb06026eb53ffd91c29c61a197f71d",
   "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
   "slug_detection_gap_aidriven_attackers_exploitingand_how",
@@ -998,5 +989,14 @@
   "slug_halo2shell_zeroday_exploit_allows_unauthenticated_system",
   "e5ddf76ec7b093b043cbe64a1a16e8618d2ab2c44237a6cdbe9dd8641f89af09",
   "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
-  "slug_canadian_telecom_giant_rogers_discloses_second"
+  "slug_canadian_telecom_giant_rogers_discloses_second",
+  "38d99e058ae2809964c2550bdb4ecf7b3d3ce59cd3bd042c1364a0994141219e",
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+  "slug_recap_iphone_0day_halo2shell_uncensored_ai",
+  "b97ad33d208085b4d5afa5fe8a01afa2742da24420cc5cc1fc02ae3fe52afefc",
+  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+  "slug_anthropic_removes_claude_app_system_scanner",
+  "375a2db91b4e421662ec7ee2b2a273c939a4dae8aace5822257d123c318062b8",
+  "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+  "slug_mistral_ai_discloses_security_breach_affecting"
 ]
