@@ -1,14 +1,4 @@
 [
-  "3b2f098769486fa452fcaa5fbb6f77413222e298542add72028bbeaca5b08d93",
-  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-  "slug_patchwork_hackers_target_123_organizations_espionage",
-  "f4cd269b76c4346f62b4338f7666d0f8d61ea0b79fc1f245f55db83c3a56d830",
-  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
-  "slug_microsoft_warns_exchange_server_zeroday_exploited",
-  "e5ed90565a4d1ffa3b91018d829786c1b83eee76f9f268b574203d80fb50d9cb",
-  "https://cybersecuritynews.com/parrot-os-7-5-released",
-  "slug_parrot_os_75_released_new_hacking",
-  "7ba5cdccf5e30270126459cf4b6dec175037f066a5bfc1ac0837ce61b457aff0",
   "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
   "slug_new_microsoft_exchange_zeroday_cve2026145693_under",
   "CVE_CVE-2026-145693",
@@ -998,5 +988,15 @@
   "slug_mott_botnet_targets_exposed_android_devices",
   "b3576d4816150d9d8e5d3f7a7c438b97f6c6acb402586e8d1ba83f2f304436fd",
   "https://cisoseries.com/cybersecurity-news-haechi-cybercrime-takedown-mongodb-flaw-warning-trellix-hx-flaws",
-  "slug_cybersecurity_news_haechi_cybercrime_takedown_mongodb"
+  "slug_cybersecurity_news_haechi_cybercrime_takedown_mongodb",
+  "08b01f91df934d0dbfc541ad1d2e60675253f6ae11563d8c0308f21783681182",
+  "https://www.vulncheck.com/blog/cache-me-if-you-can",
+  "slug_cache_me_if_you_can_unpacking",
+  "CVE_CVE-2026-42589",
+  "f2fa2044b85e9531aea481e92ebd2b71a1b13520e0c4323cbbdabee4cdf2e9be",
+  "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow",
+  "slug_cisa_sets_christmas_day_deadline_servicenow",
+  "c21507036e51fea369a14a85e07c7e7ef8b78bb3bb8f49450f9297a3b81aceb4",
+  "https://cisoseries.com/cybersecurity-news-december-24-2026",
+  "slug_cybersecurity_news_mott_botnet_targets_android"
 ]
