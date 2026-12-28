@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-  "slug_new_microsoft_exchange_zeroday_cve2026145693_under",
-  "CVE_CVE-2026-145693",
-  "8386c7726849126c1f4eac732f1fefd878894439bb37e8b511281795767d9b68",
-  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
-  "slug_teamviewer_urges_customers_patch_max_severity",
-  "3231376088f0b837364b771b8db10c366786466ebb8dc2478be00c44bfe59ced",
-  "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
-  "slug_mixpanel_resets_credentials_response_cyberattack",
   "c70e756845d948e9cdbc32106a7b38e2f34615654df41b85fe9073daabb2788f",
   "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
   "slug_aiassisted_hacker_breaches_apereo_cas_servers",
@@ -998,5 +989,14 @@
   "slug_cisa_sets_christmas_day_deadline_servicenow",
   "c21507036e51fea369a14a85e07c7e7ef8b78bb3bb8f49450f9297a3b81aceb4",
   "https://cisoseries.com/cybersecurity-news-december-24-2026",
-  "slug_cybersecurity_news_mott_botnet_targets_android"
+  "slug_cybersecurity_news_mott_botnet_targets_android",
+  "c9236509423e6aa4a46ed0621d40f396762b17738c93c72b067b63f230642332",
+  "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "slug_intruder_breached_mistral_aix27s_vibe_sandboxes",
+  "899df5089b3ee03b128456c99e7568dc5a719528a150d37472099266db7bece8",
+  "https://cybersecuritynews.com/new-zr-agent-malware",
+  "slug_new_zr_agent_malware_lets_hackers",
+  "73350049cdf0b984625caea71b773a558ff8d08d78620a2cc8dc036f926b8c8c",
+  "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+  "slug_papercut_ngmf_zerodays_exploited_aiassisted_attacks"
 ]
