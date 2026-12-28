@@ -1,13 +1,4 @@
 [
-  "c70e756845d948e9cdbc32106a7b38e2f34615654df41b85fe9073daabb2788f",
-  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-  "slug_aiassisted_hacker_breaches_apereo_cas_servers",
-  "8e3ff0d3df948cf949517e90aa0c71117ad44d1686a20cd3807548069d942fc9",
-  "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
-  "slug_hackers_flood_github_fake_windows_apps",
-  "ee1cd3a8b6ace67354eb011d4b6cbb1103113497d37979acc34aa971c9160bf5",
-  "https://cybersecuritynews.com/payment-certificate",
-  "slug_hackers_use_stolen_payment_certificate_process",
   "940dbabdc7e32f79e8401170efca59cea046ce4cdd0775f71968642e36f0294b",
   "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
   "slug_recap_exchange_0day_iphone_exploit_kits",
@@ -998,5 +989,14 @@
   "slug_new_zr_agent_malware_lets_hackers",
   "73350049cdf0b984625caea71b773a558ff8d08d78620a2cc8dc036f926b8c8c",
   "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
-  "slug_papercut_ngmf_zerodays_exploited_aiassisted_attacks"
+  "slug_papercut_ngmf_zerodays_exploited_aiassisted_attacks",
+  "7554ecbe47e372d1516c610cdbfb08a7076ab168f093c008027abe195b52a444",
+  "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+  "slug_critical_apache_activemq_allows_unauthenticated_rce",
+  "271999815f4681f066d5e6dcade97094f15c749263eb92359d0250f846d4e6d3",
+  "https://cybersecuritynews.com/halo2shell-zero-day-exploit",
+  "slug_halo2shell_zeroday_exploit_allows_unauthenticated_system",
+  "e5ddf76ec7b093b043cbe64a1a16e8618d2ab2c44237a6cdbe9dd8641f89af09",
+  "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+  "slug_canadian_telecom_giant_rogers_discloses_second"
 ]
