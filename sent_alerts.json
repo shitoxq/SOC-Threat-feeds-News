@@ -1,13 +1,4 @@
 [
-  "5f3a79a9483b4e39487718ed14577b947cfb06026eb53ffd91c29c61a197f71d",
-  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-  "slug_detection_gap_aidriven_attackers_exploitingand_how",
-  "56e86a91b08b26541fe241f4d73156a96cf77a80473a5aa0a70ff8985d67308b",
-  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday",
-  "slug_cisa_orders_feds_mitigate_exploited_exchange",
-  "c1424b4f696c665a19927017d74a1a35914fcda51c85820092a9a14ac1415991",
-  "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027",
-  "slug_10_leading_microsoft_defender_xdr_alternatives",
   "b0cc228482dbf0935c83fd1084fabbfd5272dccf695cc9ecdc5899f44f3aeb8c",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
   "slug_5_ai_attacks_2026_what_test",
@@ -998,5 +989,14 @@
   "slug_anthropic_removes_claude_app_system_scanner",
   "375a2db91b4e421662ec7ee2b2a273c939a4dae8aace5822257d123c318062b8",
   "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
-  "slug_mistral_ai_discloses_security_breach_affecting"
+  "slug_mistral_ai_discloses_security_breach_affecting",
+  "25cd586db4c24d284fe037c84aa08dfa8c4784c5c8e43c028679e70458b12dac",
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "slug_react2shell_attacker_steals_litellm_master_key",
+  "a202cce9e88f9be6602481a114251faf5092d5ab22a654e73bd6b1e153c808b0",
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+  "slug_halopsa_urges_selfhosted_users_go_offline",
+  "7272266bbcfbeba8563d70e82c738654862f6d4c9e13b101ce12a1bc6da9f1cd",
+  "https://cybersecuritynews.com/fake-teams-meetings",
+  "slug_north_korean_hackers_use_fake_teams"
 ]
