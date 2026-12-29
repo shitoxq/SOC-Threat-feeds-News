@@ -1,13 +1,4 @@
 [
-  "cb0be675e5d0824c4dfacb6cc1b331832997426b1fb403ca5084a2844eeb7e38",
-  "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-  "slug_linux_issues_2300_cve_notices_2",
-  "CVE_CVE-2026-143532",
-  "4d2292de07735eda09eb149a6f3c80e53e3bbd572b6565b8fdf50b8cd8e5ab60",
-  "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
-  "slug_extendthemes_supply_chain_attack_creates_rogue",
-  "05c3327daa22798ed084b60091d145692f20c9a1c02ea9c1592ee8e9c03ee699",
-  "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday",
   "slug_microsoft_december_2026_patch_tuesday_fixes",
   "7fdfd15714b3131790e38c457e47381965a323fd12c855f3a9df670137c1d6ce",
   "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
@@ -998,5 +989,14 @@
   "slug_microsoft_disable_exchange_online_basic_auth",
   "4090a3312fcc4e35b0c8d4fde1d6987fba44f3591bab8e3bf7c62846b6fe2e0d",
   "https://cybersecuritynews.com/silver-fox-hackers-2",
-  "slug_silver_fox_hackers_spread_valleyrat_malware"
+  "slug_silver_fox_hackers_spread_valleyrat_malware",
+  "456897b9712a47f61416af4fd0e4a00dc6c1ee5514b82041ff5e113b6434ccf7",
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+  "slug_halo_confirms_hackers_exploiting_halo2shell_unpatched",
+  "ea4d217117676b446bbf15f0a8f287cb5afd1d3d1412ccba7bd8ca1cab4c6b96",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
+  "slug_microsoft_teams_now_lets_admins_block",
+  "44fee63a4ab83317c6f36a080473675a8d47cb3e12fa49a4ed96748d9460d48c",
+  "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day",
+  "slug_hackers_exploit_ansible_galaxy_zeroday_target"
 ]
