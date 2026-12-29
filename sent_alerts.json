@@ -1,13 +1,4 @@
 [
-  "b0cc228482dbf0935c83fd1084fabbfd5272dccf695cc9ecdc5899f44f3aeb8c",
-  "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-  "slug_5_ai_attacks_2026_what_test",
-  "66e45b108d3df6ff46003575e702870109d302ef4c6780ef49cc22d86080b90a",
-  "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers",
-  "slug_australia_post_discloses_data_breach_affecting",
-  "733d6a3a53a5f808c505586ff0bdcb1f8ac1337d746e41ab33c9f9bff8c666d5",
-  "https://cybersecuritynews.com/fake-pdf-reader",
-  "slug_hackers_use_fake_pdf_reader_steal",
   "cb0be675e5d0824c4dfacb6cc1b331832997426b1fb403ca5084a2844eeb7e38",
   "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
   "slug_linux_issues_2300_cve_notices_2",
@@ -998,5 +989,14 @@
   "slug_halopsa_urges_selfhosted_users_go_offline",
   "7272266bbcfbeba8563d70e82c738654862f6d4c9e13b101ce12a1bc6da9f1cd",
   "https://cybersecuritynews.com/fake-teams-meetings",
-  "slug_north_korean_hackers_use_fake_teams"
+  "slug_north_korean_hackers_use_fake_teams",
+  "4f0ea43b164b5f1a292c949bd9f908bc3c4ccf7f7402777aef5d3c92034491bb",
+  "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "slug_hackers_backdoor_9_adalflow_releases_pypi",
+  "3c772d695f20526e7000d4a47f16e7825e69b4d7761c982f20837f649b274ef1",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
+  "slug_microsoft_disable_exchange_online_basic_auth",
+  "4090a3312fcc4e35b0c8d4fde1d6987fba44f3591bab8e3bf7c62846b6fe2e0d",
+  "https://cybersecuritynews.com/silver-fox-hackers-2",
+  "slug_silver_fox_hackers_spread_valleyrat_malware"
 ]
