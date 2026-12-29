@@ -1,13 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-  "slug_top_5_predictions_ai_penetration_testing",
-  "9903682a66cc9f4ddf0567f28a5b3178fce0a8c0836276fe8ec308a3bc1113ee",
-  "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
-  "slug_emperador_ransomware_uses_new_systemkiller_tool",
-  "a5674862fea2f7b4f0c26a4905fff67c8121c4611f29ca01e3a991209a4ff45b",
-  "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce",
-  "slug_nemesiis_microsoft_iis_rce_exploitation_observed",
-  "CVE_CVE-2026-142748",
   "73e283f9ebc992674afa9769d0fcdf9f277146c945336056b19881effe01e66d",
   "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
   "slug_hackers_poison_wordpress_plugin_notification_feeds",
@@ -998,5 +989,14 @@
   "a0a7f8f7e197583dd75251d7d2a470fa9f56c62d3a2f4aeafd95aa83b80950b4",
   "https://cybersecuritynews.com/citrix-xenmobile-flaw",
   "slug_hackers_exploit_critical_citrix_xenmobile_take",
-  "CVE_CVE-2026-90436"
+  "CVE_CVE-2026-90436",
+  "c31ad91e91a569819124a5016afbe59115b5be8fbe61f5bfba182d4c3e72c250",
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "slug_google_confirms_hackers_stole_gemini_4",
+  "010c955254f23d3f82ac52b9cb93e9d24b1d1688a0474741b36a599d9125629c",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones",
+  "slug_microsoft_defender_fails_block_malicious_sites",
+  "4162c52f2127fe0628ac8c57752ff1e600158ea9458fc645a5258c020f987c67",
+  "https://cybersecuritynews.com/google-gemini-hacked",
+  "slug_google_gemini_hacked_attackers_steal_data"
 ]
