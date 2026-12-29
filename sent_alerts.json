@@ -1,14 +1,4 @@
 [
-  "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-  "slug_russialinked_caspian_raven_hackers_target_36",
-  "67cd38fafcd474881c7396311ec766d44a0b400419bfe18638407ff13f6b9c6d",
-  "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
-  "slug_hashicorp_confirms_terraform_cloud_breach_suspends",
-  "ff7088f64647d8515444d0a064c92bc179b0086fdfe03a59eeb707ac8b40c1ef",
-  "https://cybersecuritynews.com/nemesiis-flaw-under-attack",
-  "slug_critical_nemesiis_under_widespread_attack_hackers",
-  "7e27685ee0760e88e6eb9ccfdafdc650787eb76ca163bf48e52e3ca9a058eeab",
-  "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
   "slug_hackerx27s_toolkit_already_your_endpoints_this",
   "40b940b71921c36d27ee6d8cb2f080f6f85607cfde852943a81273188414290c",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates",
@@ -998,5 +988,15 @@
   "CVE_CVE-2026-149118",
   "ca562bb92b6c2649afb5c5a82c8e03eedb7aa8392d74aadcfaff27a31e053bce",
   "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
-  "slug_google_working_identify_hacker_who_stole"
+  "slug_google_working_identify_hacker_who_stole",
+  "de7af41a0586752a55a125cfb780c9511ff09cb73c6377cdbc334fdcab89687d",
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "slug_new_quotbunkerbusterquot_linux_kernel_lets_attackers",
+  "CVE_CVE-2026-157642",
+  "b4a47073b45a46f023bfe00659419f139e158bef8213701a1e802fcad401890b",
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+  "slug_papercut_patches_seven_exploited_zeroday_attacks",
+  "4a8b21ea7af73d4a5d784d2d708c1b7db9683726e106175ff9c71257b008afb9",
+  "https://cybersecuritynews.com/halo2shell-0-day-exploit",
+  "slug_halo_confirms_hackers_actively_exploiting_halo2shell"
 ]
