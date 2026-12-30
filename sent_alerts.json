@@ -1,14 +1,4 @@
 [
-  "slug_hackerx27s_toolkit_already_your_endpoints_this",
-  "40b940b71921c36d27ee6d8cb2f080f6f85607cfde852943a81273188414290c",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates",
-  "slug_microsoft_fixes_printing_issues_triggered_security",
-  "c1f5cc24809c4c4a16e8c1d857d7a625891ef22ee81ef6f88059866fc5f573e6",
-  "https://cybersecuritynews.com/nestle-data-breach",
-  "slug_nestl\u00e9_confirms_data_breach_affecting_employee",
-  "6c191db69bb73537d7d6294eb10153d0e760ac4b6ecc451202799ff03c8512f2",
-  "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-  "slug_two_new_linux_tcpip_bugs_give",
   "478d622510d4f8900dc6b3831dff556390ca3e1129a3a3aa3639ea9f5f7dcafa",
   "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks",
   "slug_fortinet_warns_critical_fortimanager_exploited_attacks",
@@ -998,5 +988,15 @@
   "slug_papercut_patches_seven_exploited_zeroday_attacks",
   "4a8b21ea7af73d4a5d784d2d708c1b7db9683726e106175ff9c71257b008afb9",
   "https://cybersecuritynews.com/halo2shell-0-day-exploit",
-  "slug_halo_confirms_hackers_actively_exploiting_halo2shell"
+  "slug_halo_confirms_hackers_actively_exploiting_halo2shell",
+  "fcefd9a3dd7ae26d76b076be3127ff2358057494c5f286a6d9a8345be71de035",
+  "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "slug_apache_software_foundation_breached_via_public",
+  "01cfba8a441efb52cd296ff83ee0614ca5acecda313dfaa41a17ceec17c4e0aa",
+  "https://cybersecuritynews.com/linux-glibc-privilege-escalation",
+  "slug_26yearold_linux_glibc_lets_users_gain",
+  "CVE_CVE-2026-136270",
+  "b58a4491fed078c44f30362c903c36c7254da66e25a2bf14599843b29bd128ab",
+  "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
+  "slug_red_hat_investigating_ansible_galaxy_hack"
 ]
