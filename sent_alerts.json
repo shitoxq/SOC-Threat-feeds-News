@@ -1,14 +1,4 @@
 [
-  "478d622510d4f8900dc6b3831dff556390ca3e1129a3a3aa3639ea9f5f7dcafa",
-  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks",
-  "slug_fortinet_warns_critical_fortimanager_exploited_attacks",
-  "CVE_CVE-2026-147577",
-  "8ddf9245466f83daea7b7b09ceab1d20ca216660caad8c561a28449e7de82d95",
-  "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges",
-  "slug_exploitation_nemesiis_net_framework_surges",
-  "7439ef6d511e00b43fa8f060faf2e6760e6bdde7cc8a0bb38c76883908363bea",
-  "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-  "slug_palo_alto_networks_warns_exploited_panos",
   "CVE_CVE-2026-0342",
   "52b9d112bf64b3248136ed027eeb500be563cc5c82c80de0f1c0301e0bf78315",
   "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
@@ -998,5 +988,15 @@
   "CVE_CVE-2026-136270",
   "b58a4491fed078c44f30362c903c36c7254da66e25a2bf14599843b29bd128ab",
   "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
-  "slug_red_hat_investigating_ansible_galaxy_hack"
+  "slug_red_hat_investigating_ansible_galaxy_hack",
+  "08226f8f9e109994c25a71fbda91f929f8ace548245893306104ee400256cb82",
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+  "slug_cisa_flags_4_actively_exploited_glpi",
+  "CVE_CVE-2020-15175",
+  "d340133cececb3f2d3ec1863b928ef1b82735bf80c15035ddfff4f16d540a158",
+  "https://cybersecuritynews.com/apache-software-foundation-breach",
+  "slug_apache_software_foundation_hacked_via_public",
+  "9563a1f9067f5582c334314d8fdc8f7b9264eeb6e432febc2e6308573eed68da",
+  "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
+  "slug_eztaxreturn_data_breach_impacts_26_million"
 ]
