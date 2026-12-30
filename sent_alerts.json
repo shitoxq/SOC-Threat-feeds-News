@@ -1,14 +1,4 @@
 [
-  "CVE_CVE-2026-0342",
-  "52b9d112bf64b3248136ed027eeb500be563cc5c82c80de0f1c0301e0bf78315",
-  "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
-  "slug_exposed_ransomware_server_reveals_238_compromised",
-  "9da5ccc5469444613c2435680eceed2aa49d7462e7ea9dfa31da7362158af713",
-  "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws",
-  "slug_cisa_warns_hackers_exploiting_six_security",
-  "92816ec7acd8d8489e004f0cfb25e98a22c1dca06f43a2fb4a7ef633f363e0ff",
-  "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-  "slug_citrix_patches_six_critical_netscaler_that",
   "8312c799c9d3b160a8473a3f358c4a01e1dea03d5b2682a3e52cfab92da2d7b2",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates",
   "slug_microsoft_confirms_windows_hello_issues_after",
@@ -998,5 +988,15 @@
   "slug_apache_software_foundation_hacked_via_public",
   "9563a1f9067f5582c334314d8fdc8f7b9264eeb6e432febc2e6308573eed68da",
   "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
-  "slug_eztaxreturn_data_breach_impacts_26_million"
+  "slug_eztaxreturn_data_breach_impacts_26_million",
+  "66b76588d56088e32edaaefe15b85053339c8008442bcdb54b901da4a857e5d3",
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "slug_thousands_iphones_infected_malware_that_reads",
+  "17ad2f1bdbf6c18ae63229f4bdb0d75442019139cb70ea3de34a84b6e7d9c648",
+  "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+  "slug_coinbase_says_christmas_day_hack_didnx27t",
+  "e84ebc326305e2875a7ecffc249f16cde50d7f13bb4564af010b3911e8a7c5b5",
+  "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass",
+  "slug_critical_ubiquiti_unifi_os_lets_hackers",
+  "CVE_CVE-2026-162357"
 ]
