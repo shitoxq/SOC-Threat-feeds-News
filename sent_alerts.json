@@ -1,13 +1,4 @@
 [
-  "slug_github_confirms_enterprise_customer_data_exposure",
-  "fc447ed0d236572b07cd70d3463c7819b35b6a63e8f1ff39d7c3edb0bc00efbd",
-  "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution",
-  "slug_unpatched_critical_orjson_python_library_allow",
-  "bb7db1dde36a164bd7118171ce39ffe672e6b1933fe9190bbc73c1e0a89d776b",
-  "https://cybersecuritynews.com/pgadmin-4",
-  "slug_pgadmin_4_discloses_14_security_including",
-  "4e897eff3b0ce097e305dcd1682f7c34f49910d1bbd12d9524f1dc5864e09770",
-  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
   "slug_hashicorp_confirms_hcp_terraform_breach_impacted",
   "f103eedf879afb15de54d59a57577ce8fa44205c798e97df046fe4d3a2967874",
   "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
@@ -998,5 +989,14 @@
   "slug_apache_software_foundation_discloses_breach_resets",
   "852549fc67695d1ea75549ad2efda1779155af82573c72054f9e09786678ce0c",
   "https://cybersecuritynews.com/cacti-zero-day-vulnerability",
-  "slug_critical_cacti_zeroday_could_give_hackers"
+  "slug_critical_cacti_zeroday_could_give_hackers",
+  "153918d6176a89fe97497bc097bc87f9bb77ae66470953e7d2b9a1c4608e90d8",
+  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "slug_nsa_cisa_urge_immediate_action_3",
+  "1ce9c63233bb0ebaa7f1091cb046e269ba27ceef5a9c2bf73e4e21abe0572694",
+  "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+  "slug_26yearold_linux_glibc_gives_hackers_root",
+  "6eec0689172fa4c18384f845b238adf3df0701c1caaad0baf369474b440c62bf",
+  "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
+  "slug_cisa_urges_immediate_patching_seven_exploited"
 ]
