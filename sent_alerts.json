@@ -1,13 +1,4 @@
 [
-  "CVE_CVE-2026-140097",
-  "4a7d4242ceb4b10303de54ecc5e72ca7c4ea05134e74fbeecb22041e9d4b02d0",
-  "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers",
-  "slug_ryanair_data_breach_payment_provider_impacts",
-  "6928b3b4aa515f69f432069bd434d01f83d95ec33090b08e76dc72ef34cea494",
-  "https://cybersecuritynews.com/phantompulse-rat",
-  "slug_phantompulse_rat_adds_inprocess_powershell_encrypted",
-  "b9586032f91b190c7dc3a52e4a365d2f70e85518948986de205c481de1b89a34",
-  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
   "slug_github_confirms_enterprise_customer_data_exposure",
   "fc447ed0d236572b07cd70d3463c7819b35b6a63e8f1ff39d7c3edb0bc00efbd",
   "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution",
@@ -998,5 +989,14 @@
   "slug_fake_it_support_hackers_moved_44",
   "5e17a6d5a788b49609f2258179e2a6e9be02ffec29ad3004542a8aa698a298d5",
   "https://cybersecuritynews.com/mistral-ai-breach",
-  "slug_hackers_breach_mistral_ai_coding_workspaces"
+  "slug_hackers_breach_mistral_ai_coding_workspaces",
+  "ffd98c4b9480cf0ba3a42ea1a199f887b5337ef262c6f802baa0b2d0caee58e7",
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+  "slug_new_macos_rpg_stealer_poses_chrome",
+  "81b408cf79fd5db463cce975eb6919165fb4e9666168355bf6512599a0bd11b9",
+  "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+  "slug_apache_software_foundation_discloses_breach_resets",
+  "852549fc67695d1ea75549ad2efda1779155af82573c72054f9e09786678ce0c",
+  "https://cybersecuritynews.com/cacti-zero-day-vulnerability",
+  "slug_critical_cacti_zeroday_could_give_hackers"
 ]
