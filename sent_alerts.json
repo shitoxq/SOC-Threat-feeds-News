@@ -1,13 +1,4 @@
 [
-  "6f49c27b88ccdff0fcbf855b5e40230eaf8374c6f5aae490ded976566e1dd425",
-  "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban",
-  "slug_other_news_cyber_command_hack_celebrity",
-  "b6da537a97750e0f28e1ff528bc56e6b5e2d7d05e968b07227bcc276b4279f68",
-  "https://www.vulncheck.com/blog/exploitation-on-the-rise",
-  "slug_2026_rise_known_exploited_vulnerabilitiesexploring_rise",
-  "2cc53d96aef583b959b7de3e75423069be08372d551f00ad33b2a35c413463fd",
-  "https://gbhackers.com/weaponize-artex-ai-framework",
-  "slug_hackers_weaponize_artex_ai_framework_breach",
   "69e168621df9b11b8fb1f7cf595951690b1f2ecf862332d9ac12cbfb02b60f4f",
   "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
   "slug_chinalinked_hackers_use_nepaltibet_flood_lures",
@@ -998,5 +989,14 @@
   "slug_anthropic_confirms_failed_cyberattacks_amid_google",
   "25f422ea84b53cead5de665e542a360284ef3204a4ec89b46f1db8510de0cf21",
   "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown",
-  "slug_france_shuts_down_passport_id_tax"
+  "slug_france_shuts_down_passport_id_tax",
+  "561b229bfefdece7c63497b574c3b45455f7f991f9bd46a3f791c441e6941198",
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "slug_anthropic_also_faced_cyberattack_similar_one",
+  "12909d20e172f3441852863237850e0f1706f4c2b583b6540434bec77737ca2b",
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
+  "slug_vail_resorts_data_breach_exposed_personal",
+  "37606d98cfaa75c4991bef97b71d4ddb4d5e14d673f39762f0d76b4c2a59daa8",
+  "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor",
+  "slug_other_news_anthropic_foils_cyberattacks_100k"
 ]
