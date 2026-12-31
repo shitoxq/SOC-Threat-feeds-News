@@ -1,13 +1,4 @@
 [
-  "slug_microsoft_details_shadowwraith_windows_backdoor_that",
-  "cbda86b3e5946192e7664c60e3419f1fbfdeef8df962aaddae6d3c4875cd72c4",
-  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
-  "slug_eve_online_data_breach_exposes_playersx27",
-  "c95550e2238b42ca4909c767e83d17454f4aa9f29392ac9bc66526e48c355fba",
-  "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws",
-  "slug_critical_citrix_netscaler_console_could_let",
-  "CVE_CVE-2026-141122",
-  "CVE_CVE-2026-141123",
   "6f49c27b88ccdff0fcbf855b5e40230eaf8374c6f5aae490ded976566e1dd425",
   "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban",
   "slug_other_news_cyber_command_hack_celebrity",
@@ -998,5 +989,14 @@
   "slug_new_vim_allows_linux_macos_command",
   "7ea41b43a072d1400ea192fc4725a62a1e7177caf783bf1f9d717a79c6b7adcb",
   "https://cybersecuritynews.com/android-post-quantum-secure",
-  "slug_google_secure_android_12_app_connections"
+  "slug_google_secure_android_12_app_connections",
+  "dfc2bca2489a669a86071044631049bd31dd6b0770d113e42b68b94b1401d14f",
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "slug_zerotier_discloses_breach_linked_suspected_zeroday",
+  "543b938e5a4318a0f9602ec92beeaff76a8de096bc5f8355d771259f53caa617",
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+  "slug_anthropic_confirms_failed_cyberattacks_amid_google",
+  "25f422ea84b53cead5de665e542a360284ef3204a4ec89b46f1db8510de0cf21",
+  "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown",
+  "slug_france_shuts_down_passport_id_tax"
 ]
