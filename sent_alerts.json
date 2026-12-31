@@ -1,13 +1,4 @@
 [
-  "slug_nemesiis_hackers_use_artex_ai_hunt",
-  "87ab1ad6eb468abc6d67b5392210a5ce9c5e572a3e6c949799155b0556943148",
-  "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
-  "slug_police_seize_chaos_ransomware_sites_confirm",
-  "32cbb410e537d5e03f3cd0fcc9c634e1e764eec3337917a68fa6b1b7b495b0dc",
-  "https://cybersecuritynews.com/deloitte-confirms-data-breach",
-  "slug_deloitte_confirms_data_breach_exposing_us",
-  "1522aea5f2ad1804d47fb3661078734198e44e1e3d179f3681b8134276530daa",
-  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
   "slug_microsoft_details_shadowwraith_windows_backdoor_that",
   "cbda86b3e5946192e7664c60e3419f1fbfdeef8df962aaddae6d3c4875cd72c4",
   "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
@@ -998,5 +989,14 @@
   "slug_new_bunkerbuster_linux_kernel_lets_attackers",
   "af2d4e4d43c5d07bc7e90f3e749e99f630dd6b33f5879eb850532d21eb001b77",
   "https://cybersecuritynews.com/clearfake-amatera-stealer",
-  "slug_clearfake_amatera_stealer_deploys_hidden_chrome"
+  "slug_clearfake_amatera_stealer_deploys_hidden_chrome",
+  "03d57a6186f15125a605129e785d5a42d67347e730e8105cb9be33c5b56a53cb",
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "slug_github_rushes_fix_that_could_compromise",
+  "31df50fb06e6dfcd251bd1e6b89da879c0602cb6fd3da7193cf69d931a8ca94a",
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+  "slug_new_vim_allows_linux_macos_command",
+  "7ea41b43a072d1400ea192fc4725a62a1e7177caf783bf1f9d717a79c6b7adcb",
+  "https://cybersecuritynews.com/android-post-quantum-secure",
+  "slug_google_secure_android_12_app_connections"
 ]
