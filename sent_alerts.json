@@ -1,13 +1,4 @@
 [
-  "slug_hashicorp_confirms_hcp_terraform_breach_impacted",
-  "f103eedf879afb15de54d59a57577ce8fa44205c798e97df046fe4d3a2967874",
-  "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
-  "slug_aipowered_cyberattacks_can_be_disrupted_tetris",
-  "898a9e6a3901848ed7143064258f7a8dc5f1d3838d468d6be03d14441c5a9643",
-  "https://cybersecuritynews.com/ryanair-confirms-data-breach",
-  "slug_ryanair_confirms_data_breach_exposing_personal",
-  "483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
-  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
   "slug_nemesiis_hackers_use_artex_ai_hunt",
   "87ab1ad6eb468abc6d67b5392210a5ce9c5e572a3e6c949799155b0556943148",
   "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
@@ -998,5 +989,14 @@
   "slug_26yearold_linux_glibc_gives_hackers_root",
   "6eec0689172fa4c18384f845b238adf3df0701c1caaad0baf369474b440c62bf",
   "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
-  "slug_cisa_urges_immediate_patching_seven_exploited"
+  "slug_cisa_urges_immediate_patching_seven_exploited",
+  "04d40ad366e0b0aff18e07a45f244c2f804cba51584a3db361e1d469bc07cff7",
+  "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "slug_zoho_confirms_hackers_stole_customer_data",
+  "dfe1a84a66537888a7ff23417d3a315a93343b290c8916b58d7d8476ecc0ee39",
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+  "slug_new_bunkerbuster_linux_kernel_lets_attackers",
+  "af2d4e4d43c5d07bc7e90f3e749e99f630dd6b33f5879eb850532d21eb001b77",
+  "https://cybersecuritynews.com/clearfake-amatera-stealer",
+  "slug_clearfake_amatera_stealer_deploys_hidden_chrome"
 ]
