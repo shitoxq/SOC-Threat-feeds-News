@@ -1,13 +1,4 @@
 [
-  "89f4fff0c56d76b67676dbf4cd17bf9095d25dd081ac90a04c692d8d666acdf8",
-  "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-  "slug_microsoft_365_let_attackers_spoof_over",
-  "10191d5734cea8cb399f0ba78dd445e9d564b9f52a2d3de6b581843786bd07da",
-  "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info",
-  "slug_barnes_amp_noble_discloses_data_breach",
-  "169ae6acd2979a854964f0c6403316fdb0402848a3a16fa4173128f52ff1ceb1",
-  "https://cybersecuritynews.com/10-leading-microsoft-sentinel-alternatives-for-2027-power-rankings",
-  "slug_10_leading_microsoft_sentinel_alternatives_2027",
   "8c8f2f3fb2bf405bf19f5661489c7080e0e60f449f708dc0c30cecab51034d2a",
   "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
   "slug_police_seize_over_300_servers_domains",
@@ -998,5 +989,14 @@
   "slug_hackers_exploit_ios_27_safari_using",
   "5e6124fca3158a3779221688c0971cbda93e87a41cd7311e4101c1dd7ec35720",
   "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
-  "slug_oscar_health_data_breaches_impact_81"
+  "slug_oscar_health_data_breaches_impact_81",
+  "466411540763a744c4f829c43c1479f5fb76e0096e46fdb7cd919ef8f077d27b",
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+  "slug_threatsday_fbi_data_breach_record_openssh",
+  "5c5de397d6da6c7b96eb8269d76ad2c4cc44cfb08bd322e7255cd01bf472772c",
+  "https://cybersecuritynews.com/zapier-data-breach",
+  "slug_zapier_confirms_data_breach_affecting_customer",
+  "0a02926d14723ee29bae36e09a95de2f1e4853e4668fc46c2427c9fa9ccdbb9c",
+  "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+  "slug_critical_bytedance_ai_agent_vulnerability_exploited"
 ]
