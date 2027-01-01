@@ -1,13 +1,4 @@
 [
-  "61c2d53483995818eb8f66d8bd9710825cc3ef5fc3f6bda58cf7467b9b83e9f9",
-  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-  "slug_mitel_issues_revised_micollab_hardening_script",
-  "bbb5f9d765aee0325026069458ba7003c68d139d44eafbd38b371cd435d48e35",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues",
-  "slug_microsoft_releases_emergency_fix_windows_bluetooth",
-  "d45b8e88ebacf164f5e4fce914d11d189a6b8e58a897d9baa81f637d7967df3f",
-  "https://cybersecuritynews.com/10-leading-soar-tools-for-financial-services-in-2027-power-rankings",
-  "slug_10_leading_soar_tools_financial_services",
   "dfe1632f6631d0b22e7902ea7ae6039ee45afcd9b5d03da8b82eca042bb82b75",
   "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
   "slug_researchers_identify_kryptos_logic_supplier_zerodays",
@@ -998,5 +989,14 @@
   "slug_zoho_customer_data_exfiltrated_social_engineering",
   "b6da537a97750e0f28e1ff528bc56e6b5e2d7d05e968b07227bcc276b4279f68",
   "https://www.vulncheck.com/blog/exploitation-on-the-rise",
-  "slug_2026_rise_known_exploited_vulnerabilitiesexploring_rise"
+  "slug_2026_rise_known_exploited_vulnerabilitiesexploring_rise",
+  "f70d61ed017db5a848fbb191ec5b977109cb2392b47f5a0205372cfb6a08e9aa",
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+  "slug_aipowered_autonomous_pentesting_2027_why_proof",
+  "c19813e491e1338a0e0ddc6e45973a2678f05fe23cc2e6ec6d9e3b0f09febe08",
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+  "slug_new_ios_exploit_kit_quotd0wnp0urquot_targets",
+  "fd5e5eed7a08ffc344fd774914eaad9c42fe263d7d7ed26b869a01a1a61d1e03",
+  "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach",
+  "slug_hackers_breach_foxit_use_stolen_credentials"
 ]
