@@ -1,13 +1,4 @@
 [
-  "dfe1632f6631d0b22e7902ea7ae6039ee45afcd9b5d03da8b82eca042bb82b75",
-  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-  "slug_researchers_identify_kryptos_logic_supplier_zerodays",
-  "0f408e0e4b01e5d43db42953bc2340146337cfd0f04c7e33c924178cf3261b39",
-  "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails",
-  "slug_microsoft_365_let_hackers_spoof_100",
-  "c5b0a7a1cdb6f5be190afb18fb2c47d78b20a1cc12ff1e70eda42885ddddced7",
-  "https://cybersecuritynews.com/sanctioned-cryptomus",
-  "slug_sanctioned_cryptomus_builds_botnetlike_network_automatically",
   "89f4fff0c56d76b67676dbf4cd17bf9095d25dd081ac90a04c692d8d666acdf8",
   "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
   "slug_microsoft_365_let_attackers_spoof_over",
@@ -998,5 +989,14 @@
   "slug_new_ios_exploit_kit_quotd0wnp0urquot_targets",
   "fd5e5eed7a08ffc344fd774914eaad9c42fe263d7d7ed26b869a01a1a61d1e03",
   "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach",
-  "slug_hackers_breach_foxit_use_stolen_credentials"
+  "slug_hackers_breach_foxit_use_stolen_credentials",
+  "11c38d95ae146e62bf03fd87b8c0e457668c2587ca36b76086950bfbb0d0136d",
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+  "slug_projectdiscoverys_own_ai_agents_push_credentialstealing",
+  "3222945852e61988496832736f0ab6b63cbaef734b49697b95ba4fcb1df8ed5d",
+  "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit",
+  "slug_hackers_exploit_ios_27_safari_using",
+  "5e6124fca3158a3779221688c0971cbda93e87a41cd7311e4101c1dd7ec35720",
+  "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+  "slug_oscar_health_data_breaches_impact_81"
 ]
