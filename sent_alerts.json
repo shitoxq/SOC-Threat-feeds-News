@@ -1,13 +1,4 @@
 [
-  "69e168621df9b11b8fb1f7cf595951690b1f2ecf862332d9ac12cbfb02b60f4f",
-  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-  "slug_chinalinked_hackers_use_nepaltibet_flood_lures",
-  "080271c49ac434a427bed1fa4c3f26ccecf7485dd47bcdbeaafbeb3a970a9770",
-  "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops",
-  "slug_microsoft_365_outage_leaves_users_stuck",
-  "e84b3f00f96165ca36ce600ab84c724716fc17820ec2e2e3b3a1c4f6d28ce72c",
-  "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption",
-  "slug_ibm_eyes_30_billion_quantum_business",
   "04a7fa8c539cb096096eb4548eb896a2977762ecde4c6d9eece48d1a724ccb9c",
   "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
   "slug_cloudflare_stop_its_1111_dns_service",
@@ -998,5 +989,14 @@
   "slug_vail_resorts_data_breach_exposed_personal",
   "37606d98cfaa75c4991bef97b71d4ddb4d5e14d673f39762f0d76b4c2a59daa8",
   "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor",
-  "slug_other_news_anthropic_foils_cyberattacks_100k"
+  "slug_other_news_anthropic_foils_cyberattacks_100k",
+  "1bbd46d3c8145f3f81534187ed603c9f525b7880a65f9d008478b2162a0ab02a",
+  "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "slug_google_rolls_out_postquantum_tls_protection",
+  "4b4aabca1a71a8aa1253bf03470b17eac2ce822be9efb521ae6bb4f3ce8fafa8",
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+  "slug_zoho_confirms_data_breach_after_hackers",
+  "a1dfe34354e65b20a5d0de1224dc04c48705ceebdd42b2e816dccfbc493664e1",
+  "https://cybersecuritynews.com/hackers-pose-as-it-support",
+  "slug_hackers_pose_it_support_steal_438gb"
 ]
