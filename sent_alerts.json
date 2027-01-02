@@ -1,13 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates",
-  "slug_microsoft_fixes_windows_hello_issues_caused",
-  "1150d8e79625337cda49c93be81a67ba8a40121bfaec2046d02f03a007762277",
-  "https://cybersecuritynews.com/firewall-solutions-for-startups-2027",
-  "slug_firewall_solutions_startups_10_leading_options",
-  "25fccf9df3fabbff63b66e4a3c6b770b59f1236be2b99f50f873d6c73f148dd1",
-  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-  "slug_two_redis_engineersx27_github_accounts_hijacked",
-  "cb1f02828cd5bd7572f8689fd9c0ee9c4eb81d071c4b0fc9be27cc50a9d21643",
   "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks",
   "slug_cisa_ransomware_gangs_now_exploiting_vmware",
   "c69be4079c1efb081d644e397857a467e80c603384d1a0b6287db45a5bf95edf",
@@ -998,5 +989,14 @@
   "slug_roblox_warns_malicious_games_that_can",
   "9730aec36bbae970797f4d38a9aaf79ef32867a242c3f5906e8625cedfca3471",
   "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash",
-  "slug_microsofts_mai_cyber_2_flash_ai"
+  "slug_microsofts_mai_cyber_2_flash_ai",
+  "c46a6744e9853886eac0d09c769dd748d68db9d712f1f15b5de8dbf7e89c90e0",
+  "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026",
+  "slug_biggest_cybersecurity_cyberattack_stories_2026",
+  "fe55035feea095620141b5e7a1307dd4bc10684deaa94e9e1791bea2521eaedb",
+  "https://gbhackers.com/microsoft-launches-mai-cyber-2-flash-ai-model",
+  "slug_microsoft_launches_mai_cyber_2_flash",
+  "97c902fd49d76d10e6e10567b730d4099582c12ae63bc3dc00e19cbfaaae0237",
+  "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026",
+  "slug_hottest_cybersecurity_opensource_tools_month_december"
 ]
