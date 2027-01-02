@@ -1,14 +1,4 @@
 [
-  "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
-  "slug_hackers_breach_redsys_payment_gateway_500000",
-  "d55b7e91ecb618d4bde2eec3ae8c89a0531b698af2e1a2ea76e335982552db4b",
-  "https://cybersecuritynews.com/trezor-shipping-data-breach",
-  "slug_trezor_confirms_shipping_partner_data_breach",
-  "b1149635f405707a10095fc357e47a8b21b82fd38537842a7f1d0bb5720e5594",
-  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-  "slug_2026_cyber_threat_trends_no_soc",
-  "0d6e65a4141c6e6094eb7c8b1feade45237c8b5a0534aa705f75152c5137b08a",
-  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds",
   "slug_phishing_kit_hijacks_2800_microsoft_365",
   "50f5b6b8d32a2a10c3d6cb258b600a50e6415cf253d8073de6902c6dead46343",
   "https://cybersecuritynews.com/virtualbox-7-2-24-update",
@@ -998,5 +988,15 @@
   "CVE_CVE-2026-137719",
   "c0e8e73149670b759e9951ba17a45d5dbb350e107303032f853a30e0ed902648",
   "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers",
-  "slug_chicane_opensource_deception_proxy_ai_attackers"
+  "slug_chicane_opensource_deception_proxy_ai_attackers",
+  "faf1412add842a70fe5a3f5b4532272f0b1b7a33d38c0a091eb7445ca19e8cb6",
+  "https://www.vulncheck.com/blog/java4shell",
+  "slug_java4shell_cve2026114938_fine_i_guess_well",
+  "CVE_CVE-2026-114938",
+  "c7b01e6feba7ed5821e6fafa7e25f9ea832e8f9fc04ba90125983a75eac6a878",
+  "https://gbhackers.com/hide-malware-command-and-control-servers",
+  "slug_hackers_hide_malware_commandandcontrol_servers_blockchain",
+  "7a3db0868f7d55970912c8ff0bffe2fb3ebde6b543f7ad0da6b7668c217b37ad",
+  "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report",
+  "slug_phishers_favor_free_services_provided_google"
 ]
