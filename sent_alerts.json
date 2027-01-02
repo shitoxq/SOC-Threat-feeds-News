@@ -1,15 +1,4 @@
 [
-  "slug_bex_supply_chain_attack_dumps_production",
-  "bcf8c83f3ddda0cbf97b587a2095b8ee55936fdad716b2e465da4d31d7526d6f",
-  "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
-  "slug_aipowered_attack_hijacked_deutz_serdia_updates",
-  "333ff6613b5bd838a48ea6422d3432498ab34a477162e7251514593917385429",
-  "https://cybersecuritynews.com/171-fake-github-repositories",
-  "slug_hackers_create_171_fake_github_repositories",
-  "d4fc128c885de35c35c481d3d602d064adacba4f78c30dd9ff2882b27e0ed5c5",
-  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-  "slug_apple_ios_273_brings_back_icloud",
-  "73a16a05118eaec89ce6dee188443be6260f034ae215026aadbd6abd0d2e582e",
   "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
   "slug_hackers_breach_redsys_payment_gateway_500000",
   "d55b7e91ecb618d4bde2eec3ae8c89a0531b698af2e1a2ea76e335982552db4b",
@@ -998,5 +987,16 @@
   "CVE_CVE-2018-14010",
   "9b71ad9c1f7bc84dbad0053773af89252289e389a8979ac285f5a9f32274cd24",
   "https://gbhackers.com/projectdiscovery-nuclei-attack",
-  "slug_hackers_compromise_projectdiscovery_nuclei_templates_deploy"
+  "slug_hackers_compromise_projectdiscovery_nuclei_templates_deploy",
+  "8aa9bb35f82ea61bdc61f57676e22200a1c0dbd5a1f820d9345ab4d9601d8a8d",
+  "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis",
+  "slug_cve2026142748_microsoft_net_framework_rce_analysisa",
+  "CVE_CVE-2026-142748",
+  "52f6d141c009bd2add25954109e3a6e84a7a241ad5e07b5ab9195957e7cc7e7d",
+  "https://gbhackers.com/asus-touchpad-driver-flaw",
+  "slug_asus_touchpad_driver_lets_attackers_execute",
+  "CVE_CVE-2026-137719",
+  "c0e8e73149670b759e9951ba17a45d5dbb350e107303032f853a30e0ed902648",
+  "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers",
+  "slug_chicane_opensource_deception_proxy_ai_attackers"
 ]
