@@ -1,15 +1,4 @@
 [
-  "8c8f2f3fb2bf405bf19f5661489c7080e0e60f449f708dc0c30cecab51034d2a",
-  "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-  "slug_police_seize_over_300_servers_domains",
-  "476bc72df5865c9622c27e7512b841f7814576eb8a12a79ef47022a66d518c37",
-  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
-  "slug_hackers_poison_popup_maker_plugin_feed",
-  "69b342848c5d257b7cde3b7999a81d83720faf78ccdd355f6092d307196d6972",
-  "https://cybersecuritynews.com/microsoft-365-softseal-flaw",
-  "slug_microsoft_365_softseal_lets_hackers_spoof",
-  "4697d64897f313bef5b501c9340fe28b53900dfd68bb47c215028526c23be64c",
-  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
   "slug_bex_supply_chain_attack_dumps_production",
   "bcf8c83f3ddda0cbf97b587a2095b8ee55936fdad716b2e465da4d31d7526d6f",
   "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
@@ -998,5 +987,16 @@
   "slug_zapier_confirms_data_breach_affecting_customer",
   "0a02926d14723ee29bae36e09a95de2f1e4853e4668fc46c2427c9fa9ccdbb9c",
   "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
-  "slug_critical_bytedance_ai_agent_vulnerability_exploited"
+  "slug_critical_bytedance_ai_agent_vulnerability_exploited",
+  "139acd1180ef1a2e4efb63c30caac7dd5cc96e624ba6e5ae1a8414a4c1311b50",
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+  "slug_new_d0wnp0ur_exploit_kit_targets_ios",
+  "CVE_CVE-2026-132519",
+  "5b6aee217180bf1a0c6f6616d5149f37b17ca305e99f34cb90a735068ff6169d",
+  "https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root",
+  "slug_pass_hash_unauthenticated_root_xiaomi_mi",
+  "CVE_CVE-2018-14010",
+  "9b71ad9c1f7bc84dbad0053773af89252289e389a8979ac285f5a9f32274cd24",
+  "https://gbhackers.com/projectdiscovery-nuclei-attack",
+  "slug_hackers_compromise_projectdiscovery_nuclei_templates_deploy"
 ]
