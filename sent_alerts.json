@@ -1,13 +1,4 @@
 [
-  "slug_phishing_kit_hijacks_2800_microsoft_365",
-  "50f5b6b8d32a2a10c3d6cb258b600a50e6415cf253d8073de6902c6dead46343",
-  "https://cybersecuritynews.com/virtualbox-7-2-24-update",
-  "slug_oracle_virtualbox_7224_released_fixes_security",
-  "060ccb7239dabcea1159c1f9e5fd7867d3641852a8d7104b5d53ece813fb9f39",
-  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-  "slug_gitlab_patches_critical_exiftool_that_could",
-  "CVE_CVE-2026-151084",
-  "afd732399c1ceb7471f617d3d57941a74b5e19c295d039af03d61f11c578cc3c",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates",
   "slug_microsoft_fixes_windows_hello_issues_caused",
   "1150d8e79625337cda49c93be81a67ba8a40121bfaec2046d02f03a007762277",
@@ -998,5 +989,14 @@
   "slug_hackers_hide_malware_commandandcontrol_servers_blockchain",
   "7a3db0868f7d55970912c8ff0bffe2fb3ebde6b543f7ad0da6b7668c217b37ad",
   "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report",
-  "slug_phishers_favor_free_services_provided_google"
+  "slug_phishers_favor_free_services_provided_google",
+  "9978571e905db47a038d19cb5ef968182f7e1255fb434cd800ba55f5c867f48e",
+  "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "slug_hackers_breach_almalinux_bug_tracker_via",
+  "beec4eb5b9831a079c4cc9e9e439838de7863dd981c5db2dc2bc4d86336cba99",
+  "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs",
+  "slug_roblox_warns_malicious_games_that_can",
+  "9730aec36bbae970797f4d38a9aaf79ef32867a242c3f5906e8625cedfca3471",
+  "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash",
+  "slug_microsofts_mai_cyber_2_flash_ai"
 ]
